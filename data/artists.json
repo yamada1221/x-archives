@@ -4330,7 +4330,7 @@
           "timestamp": "2026-11-27T13:01:28+00:00",
           "permalink": "https://www.threads.com/@f00744/post/DgPvU9xEcUt",
           "is_reply": true,
-          "like_count": 0,
+          "like_count": 1,
           "reply_count": 0,
           "repost_count": 0,
           "quote_count": 0
@@ -4352,7 +4352,7 @@
           "timestamp": "2026-11-27T12:56:32+00:00",
           "permalink": "https://www.threads.com/@f00744/post/DgPuwxkkTgc",
           "is_reply": true,
-          "like_count": 0,
+          "like_count": 2,
           "reply_count": 0,
           "repost_count": 0,
           "quote_count": 0
@@ -4396,7 +4396,7 @@
           "timestamp": "2026-11-27T12:36:59+00:00",
           "permalink": "https://www.threads.com/@f00744/post/DgPshnrEQwQ",
           "is_reply": true,
-          "like_count": 2,
+          "like_count": 3,
           "reply_count": 1,
           "repost_count": 0,
           "quote_count": 0
@@ -4440,7 +4440,7 @@
           "timestamp": "2026-11-27T12:11:35+00:00",
           "permalink": "https://www.threads.com/@f00744/post/DgPpnouk7UO",
           "is_reply": true,
-          "like_count": 1,
+          "like_count": 2,
           "reply_count": 1,
           "repost_count": 0,
           "quote_count": 0
@@ -4451,7 +4451,7 @@
           "timestamp": "2026-11-27T12:10:26+00:00",
           "permalink": "https://www.threads.com/@f00744/post/DgPpfJREUBq",
           "is_reply": true,
-          "like_count": 2,
+          "like_count": 3,
           "reply_count": 1,
           "repost_count": 0,
           "quote_count": 0
@@ -6364,13 +6364,13 @@
       "fetch_status": "none",
       "threads_fetch_status": "done",
       "threads_profile_url": "https://www.threads.com/@f00744",
-      "threads_profile_fetched_at": "2026-11-27T14:27:16.493380+00:00",
+      "threads_profile_fetched_at": "2026-11-28T13:42:54.417946+00:00",
       "threads_profile_source": "threads_html",
-      "threads_posts_fetched_at": "2026-11-27T14:27:16.493380+00:00",
+      "threads_posts_fetched_at": "2026-11-28T13:42:54.417946+00:00",
       "threads_posts_last_fetch_count": 30,
       "threads_name": "Kazu-O",
       "threads_bio": "フォロワー251人・スレッド28 件・特定したがる人が多いので、プロフ写真を含め、投稿や画像、FBリンクは他所からテキトーに持ってきた画像や内容を適当に貼り付けてます。\nよって記載内容については一切責任を負いません。\nもし「オレの画像使うな！」と仰る方は、オリジナルデータをご提示の上で、直コメントください。\n至急差し替えます。@f00744の最新の会話をチェック。",
-      "threads_avatar_url": "https://scontent-dfw5-2.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=7ShlbU9j4DUQ7kNvwHlgsI1&_nc_oc=AdqhKtVGM1cCDxkTa0jMS9v2RXJgQfZtbzJUfBlHTkkMIlOHtrmxc-zCKRwVySkTlQ8&_nc_zt=24&_nc_ht=scontent-dfw5-2.cdninstagram.com&_nc_ss=7b30f&oh=00_AQVlR67V2WtcdISJiaMu6iOlrsd0zNF_wI6qYEz0z7vZ2A&oe=6B0F6675",
+      "threads_avatar_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=7ShlbU9j4DUQ7kNvwF81frS&_nc_oc=Adr6kLKesvkRndh6xfgKJzNzo4ChUKJPN1Lsad_dUyuFt2xy5Rc4wH4OdG3GbNDx9eg&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ss=7b30f&oh=00_AQUDbvAJU0LdMZWHtumNegFOon0NtjuuLke8UW_ojLBP9g&oe=6B10B7F5",
       "avatar_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=h-R4_sm-vGUQ7kNvwHQIMXh&_nc_oc=AdrbyRTsb3LRxLn94z86gBAWfJowPswjCiziR64yARWn2JySdXC-1VlFEOoz_QnYVD8&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ss=78100&oh=00_AQMpDD_5kTlH8QSFYpbkDJStZZ45iEZnrMaL0Id91EzDwA&oe=6ABFDBF5"
     },
     {
@@ -22470,7 +22470,7 @@
     "unknown": 9
   },
   "threads_refresh_summary": {
-    "checked_at": "2026-11-27T14:27:16.512455+00:00",
+    "checked_at": "2026-11-28T13:42:54.435538+00:00",
     "checked": 1,
     "success": 1,
     "failed": 0

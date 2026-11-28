@@ -22459,6 +22459,21 @@
           "twitter_image": ""
         }
       }
+    },
+    {
+      "id": "mx0l3pgy3cqf",
+      "name": "k2kun3",
+      "x_account": "k2kun3",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "青バッチ",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-11-28",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

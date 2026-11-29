@@ -22547,12 +22547,29 @@
       "added_at": "2026-11-29",
       "fetch_status": "done",
       "threads_fetch_status": "none",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1380074084382351362/G54C9SPq_normal.jpg",
+      "avatar_url": "https://unavatar.io/x/moste121212?fallback=false",
       "x_bio": "ラーメンとその他",
       "x_bio_fetched_at": "2026-11-29T07:00:13.721927+00:00",
       "x_bio_source": "fxtwitter",
       "profile_fetched_at": "2026-11-29",
-      "profile_source": "fxtwitter"
+      "profile_source": "unavatar",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-11-29T07:00:24+00:00",
+        "x_account": "moste121212",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=moste121212",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/moste121212",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

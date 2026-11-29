@@ -17586,18 +17586,32 @@
       },
       "archives": [
         {
-          "url": "https://archive.li/2026.11.10-144716/https://x.com/ansoku_labo/with_replies",
           "provider": "archive.today",
-          "status": "pending",
+          "url": "https://archive.li/2026.11.10-144716/https://x.com/ansoku_labo/with_replies",
           "target_url": "https://x.com/ansoku_labo/with_replies",
-          "saved_at": "2026-11-10T14:50:22.057Z"
+          "requested_target_url": "https://x.com/ansoku_labo/with_replies",
+          "status": "done",
+          "job_id": "da470e72-d316-45b5-b349-654c069bf51c",
+          "event_key": "first:1582477502257061888:replies",
+          "x_user_id": "1582477502257061888",
+          "requested_at": null,
+          "captured_at": "2026-11-10T14:47:16.000Z",
+          "saved_at": "2026-11-29T07:33:50.171Z",
+          "content_verified_at": "2026-11-29T07:33:50.171Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
-      "archive_status": "pending",
+      "archive_status": "done",
       "archive_url": "https://archive.li/2026.11.10-144716/https://x.com/ansoku_labo/with_replies",
       "archive_provider": "archive.today",
       "archive_target_url": "https://x.com/ansoku_labo/with_replies",
-      "archive_checked_at": "2026-11-10T14:50:22.057Z",
+      "archive_checked_at": "2026-11-29T07:33:50.171Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-11-21T12:55:01+00:00",

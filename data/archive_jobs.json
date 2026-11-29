@@ -7035,6 +7035,20 @@
       "next_attempt_at": 1795857045374,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-11-28T09:10:45.374Z"
+    },
+    {
+      "job_id": "7ff9947e-267d-400a-ab82-897f7385aee5",
+      "kind": "profile",
+      "artist_id": "mx1beungt9je",
+      "registered_handle": "user260413_JP",
+      "expected_x_user_id": "",
+      "state": "queued",
+      "provider": "archive.today",
+      "created_at": "2026-11-29T09:10:46.183Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1795943446183,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-29T09:10:46.183Z"
     }
   ],
   "reservations": [

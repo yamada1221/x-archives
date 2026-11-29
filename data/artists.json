@@ -22586,18 +22586,33 @@
       },
       "archives": [
         {
-          "url": "https://archive.li/2026.11.29-070425/https://x.com/moste121212/with_replies",
           "provider": "archive.today",
-          "status": "pending",
+          "url": "https://archive.li/2026.11.29-070425/https://x.com/moste121212/with_replies",
           "target_url": "https://x.com/moste121212/with_replies",
-          "saved_at": "2026-11-29T07:17:05.696Z"
+          "requested_target_url": "https://x.com/moste121212/with_replies",
+          "status": "done",
+          "job_id": "6c0fd51d-5e88-4d86-8e82-6367461029af",
+          "event_key": "first:1380071918745751558:replies",
+          "x_user_id": "1380071918745751558",
+          "requested_at": null,
+          "captured_at": "2026-11-29T07:04:25.000Z",
+          "saved_at": "2026-11-29T10:13:50.278Z",
+          "content_verified_at": "2026-11-29T10:13:50.278Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": true
         }
       ],
-      "archive_status": "pending",
+      "archive_status": "done",
       "archive_url": "https://archive.li/2026.11.29-070425/https://x.com/moste121212/with_replies",
       "archive_provider": "archive.today",
       "archive_target_url": "https://x.com/moste121212/with_replies",
-      "archive_checked_at": "2026-11-29T07:17:05.696Z"
+      "archive_checked_at": "2026-11-29T10:13:50.278Z",
+      "x_user_id": "1380071918745751558"
     }
   ],
   "monitoring_summary": {

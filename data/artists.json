@@ -22654,7 +22654,7 @@
     },
     {
       "id": "mx21xzo7os0m",
-      "name": "LhXQvv8fSHL76cx",
+      "name": "むー",
       "x_account": "LhXQvv8fSHL76cx",
       "threads_account": "",
       "threads_share_url": "",
@@ -22664,8 +22664,14 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-11-29",
-      "fetch_status": "error",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+      "x_bio": "",
+      "x_bio_fetched_at": "2026-11-29T16:28:58.820161+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-11-29",
+      "profile_source": "fxtwitter"
     },
     {
       "id": "mx22005d7cl8",
@@ -22679,8 +22685,11 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-11-29",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://unavatar.io/x/0xTomcat0x?fallback=false",
+      "profile_fetched_at": "2026-11-29",
+      "profile_source": "unavatar"
     }
   ],
   "monitoring_summary": {

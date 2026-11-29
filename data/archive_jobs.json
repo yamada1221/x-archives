@@ -7072,17 +7072,25 @@
       "target_kind": "replies",
       "receipt": "https://archive.li/2026.11.29-070425/https://x.com/moste121212/with_replies",
       "adopted_existing": true,
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1380071918745751558",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-29T09:10:46.184Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795947049709,
+      "next_attempt_at": 1795947053114,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-29T10:10:50.279Z",
+      "updated_at": "2026-11-29T10:10:53.114Z",
       "preflight_failures": 1,
-      "last_error": "プロフィール取得は判定不能です",
-      "resume_state": "queued"
+      "last_error": "",
+      "resume_state": "queued",
+      "identity": {
+        "id": "1380071918745751558",
+        "handle": "moste121212",
+        "name": "うどん",
+        "bio": "ラーメンとその他"
+      },
+      "target_url": "https://x.com/moste121212/with_replies",
+      "event_key": "first:1380071918745751558:replies"
     }
   ],
   "reservations": [

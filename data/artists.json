@@ -22613,6 +22613,21 @@
       "archive_target_url": "https://x.com/moste121212/with_replies",
       "archive_checked_at": "2026-11-29T10:13:50.278Z",
       "x_user_id": "1380071918745751558"
+    },
+    {
+      "id": "mx21tyej2qpa",
+      "name": "Jay19920609",
+      "x_account": "Jay19920609",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-11-29",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

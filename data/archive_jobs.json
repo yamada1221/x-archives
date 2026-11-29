@@ -4590,14 +4590,24 @@
       "receipt": "https://archive.li/2026.11.10-144716/https://x.com/ansoku_labo/with_replies",
       "adopted_existing": true,
       "expected_x_user_id": "1582477502257061888",
-      "state": "needs_review",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-13T03:10:35.053Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794539435053,
+      "next_attempt_at": 1795937550840,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:37:50.149Z",
-      "last_error": "48時間を超えて完了を確認できません。結果URLを確認してください"
+      "updated_at": "2026-11-29T07:32:30.840Z",
+      "last_error": "48時間を超えて完了を確認できません。結果URLを確認してください",
+      "identity": {
+        "id": "1582477502257061888",
+        "handle": "ansoku_labo",
+        "name": "Yoshino,S│An-soku LABO",
+        "bio": "最小の認知負荷で、システムをやさしく同期させる。\nAIアライメント／AIシステム設計を研究中\nLMT（Load Minimization Theory）\nMinimal Cognitive Load, Gentle Synchronization.\n世界のどこかで誰かの負荷を少し減らしたい。\n｜理論｜設計｜実験｜観測｜"
+      },
+      "target_url": "https://x.com/ansoku_labo/with_replies",
+      "event_key": "first:1582477502257061888:replies",
+      "verification_checks": 0,
+      "receipt_recovery_started_at": "2026-11-29T07:32:30.840Z"
     },
     {
       "job_id": "a2bfc5be-6027-48fe-a00e-aa5895758b24",

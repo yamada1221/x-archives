@@ -22710,6 +22710,28 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "mx2gu7wt3je1",
+      "name": "challenger__boy",
+      "x_account": "challenger__boy",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ",
+      "tracking_mode": "record",
+      "works": [
+        {
+          "url": "https://x.com/challenger__boy/status/2127014898375041456",
+          "type": "x_post",
+          "memo": "",
+          "saved_at": "2026-11-29"
+        }
+      ],
+      "threads_posts": [],
+      "added_at": "2026-11-29",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

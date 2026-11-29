@@ -22651,6 +22651,36 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "mx21xzo7os0m",
+      "name": "LhXQvv8fSHL76cx",
+      "x_account": "LhXQvv8fSHL76cx",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-11-29",
+      "fetch_status": "error",
+      "threads_fetch_status": "none"
+    },
+    {
+      "id": "mx22005d7cl8",
+      "name": "0xTomcat0x",
+      "x_account": "0xTomcat0x",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "青バッチ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-11-29",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

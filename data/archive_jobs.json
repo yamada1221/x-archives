@@ -3069,14 +3069,17 @@
       "receipt": "https://archive.li/wip/sZWbd",
       "adopted_existing": true,
       "expected_x_user_id": "1813812160172302336",
-      "state": "needs_review",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-09T16:10:34.827Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794240634827,
+      "next_attempt_at": 1795937009735,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T18:49:50.133Z",
-      "last_error": "48時間を超えて完了を確認できません。結果URLを確認してください"
+      "updated_at": "2026-11-29T07:23:29.735Z",
+      "last_error": "48時間を超えて完了を確認できません。結果URLを確認してください",
+      "receipt_checks": 0,
+      "verification_checks": 0,
+      "receipt_recovery_started_at": "2026-11-29T07:23:29.735Z"
     },
     {
       "job_id": "9f491641-f299-40b6-9bbb-0e68895024aa",

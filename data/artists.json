@@ -22535,7 +22535,7 @@
     },
     {
       "id": "mx1hor1jo9uu",
-      "name": "moste121212",
+      "name": "うどん",
       "x_account": "moste121212",
       "threads_account": "",
       "threads_share_url": "",
@@ -22545,8 +22545,14 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-11-29",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1380074084382351362/G54C9SPq_normal.jpg",
+      "x_bio": "ラーメンとその他",
+      "x_bio_fetched_at": "2026-11-29T07:00:13.721927+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-11-29",
+      "profile_source": "fxtwitter"
     }
   ],
   "monitoring_summary": {

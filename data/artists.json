@@ -22497,6 +22497,21 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "mx1beungt9je",
+      "name": "user260413_JP",
+      "x_account": "user260413_JP",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "ネトウヨ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-11-29",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

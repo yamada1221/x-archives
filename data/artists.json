@@ -22569,7 +22569,21 @@
           "url": "https://x.com/moste121212",
           "error": "HTTPError 403"
         }
-      }
+      },
+      "archives": [
+        {
+          "url": "https://archive.li/2026.11.29-070425/https://x.com/moste121212/with_replies",
+          "provider": "archive.today",
+          "status": "pending",
+          "target_url": "https://x.com/moste121212/with_replies",
+          "saved_at": "2026-11-29T07:17:05.696Z"
+        }
+      ],
+      "archive_status": "pending",
+      "archive_url": "https://archive.li/2026.11.29-070425/https://x.com/moste121212/with_replies",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/moste121212/with_replies",
+      "archive_checked_at": "2026-11-29T07:17:05.696Z"
     }
   ],
   "monitoring_summary": {

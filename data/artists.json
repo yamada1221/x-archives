@@ -22734,7 +22734,24 @@
       "threads_fetch_status": "none",
       "avatar_url": "https://unavatar.io/x/challenger__boy?fallback=false",
       "profile_fetched_at": "2026-11-29",
-      "profile_source": "unavatar"
+      "profile_source": "unavatar",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-11-29T23:24:24+00:00",
+        "x_account": "challenger__boy",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=challenger__boy",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/challenger__boy",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

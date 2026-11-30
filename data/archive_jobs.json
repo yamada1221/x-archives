@@ -1185,9 +1185,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-01T08:26:55.486Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796072056090,
+      "next_attempt_at": 1796072153930,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-30T20:54:50.171Z",
+      "updated_at": "2026-11-30T20:54:53.932Z",
       "identity": {
         "id": "1192082075186126848",
         "handle": "mJng1GGsSaoPBaf",
@@ -1196,7 +1196,7 @@
       },
       "target_url": "https://x.com/mJng1GGsSaoPBaf",
       "event_key": "first:1192082075186126848:profile",
-      "last_error": "signal is aborted without reason",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
       "preflight_failures": 2,
       "resume_state": "opening"
     },

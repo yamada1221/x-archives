@@ -23663,10 +23663,27 @@
       "threads_fetch_status": "none",
       "avatar_url": "https://pbs.twimg.com/profile_images/1338310851002953729/CmaSP1Vr_normal.jpg",
       "x_bio": "ニートのクマです。なんとか楽しく生きてます。そっすね。は、相手にする価値がない時に使います。日本語の通じない人はブロックします。反ワクチンの人は絡んでこないでください。 ※相手の言葉使いや態度に合わせた対応をします。議論をしたい人は予めその旨お伝えください。Ph. D (生物学) 専門RNA、発生生物学など",
-      "x_bio_fetched_at": "2026-12-03T09:28:32.669552+00:00",
+      "x_bio_fetched_at": "2026-12-03T09:28:45.365274+00:00",
       "x_bio_source": "fxtwitter",
       "profile_fetched_at": "2026-12-03",
-      "profile_source": "fxtwitter"
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-03T09:28:45+00:00",
+        "x_account": "iina_kobe",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=iina_kobe",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/iina_kobe",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

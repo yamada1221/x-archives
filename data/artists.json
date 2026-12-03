@@ -23490,6 +23490,21 @@
         "last_source": "x_public",
         "last_reason": ""
       }
+    },
+    {
+      "id": "mx6zgztckar3",
+      "name": "sa4v7ra",
+      "x_account": "sa4v7ra",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "汚言",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-03",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

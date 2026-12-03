@@ -23493,7 +23493,7 @@
     },
     {
       "id": "mx6zgztckar3",
-      "name": "sa4v7ra",
+      "name": "さ4う7ら",
       "x_account": "sa4v7ra",
       "threads_account": "",
       "threads_share_url": "",
@@ -23503,8 +23503,31 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-03",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2122298611111432192/j5RgpRiL_normal.jpg",
+      "x_bio": "#VSBOAT\nTTGとかNBRとかACEとかゴミみてーな支部潰すマン\nあと課金で船強くして勝ちイキリポストしてるやつ潰すマン",
+      "x_bio_fetched_at": "2026-12-03T03:17:10.650173+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-03",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-03T03:17:10+00:00",
+        "x_account": "sa4v7ra",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=sa4v7ra",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/sa4v7ra",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

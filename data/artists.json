@@ -23563,6 +23563,21 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "mx74vqxsiesf",
+      "name": "reserve_sp",
+      "x_account": "reserve_sp",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-03",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

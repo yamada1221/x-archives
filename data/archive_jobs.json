@@ -8176,13 +8176,13 @@
       "artist_id": "mtpkzy9ba15z",
       "registered_handle": "tyuntap",
       "expected_x_user_id": "1929912716577386496",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T10:10:34.252Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796405475549,
+      "next_attempt_at": 1796405589578,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:30:15.549Z",
+      "updated_at": "2026-12-04T17:32:09.578Z",
       "identity": {
         "id": "1929912716577386496",
         "handle": "tyuntap",
@@ -8194,7 +8194,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-04T17:30:12.054Z",
       "operation_id": "8aabe717-2def-44d3-976e-007645b52841",
-      "lease_expires_at": 1796407212054
+      "lease_expires_at": 1796407212054,
+      "receipt": "https://archive.li/wip/R2xON"
     }
   ],
   "reservations": [

@@ -7977,13 +7977,13 @@
       "artist_id": "mtgs6v5ut1nz",
       "registered_handle": "6PZdotrH824Ortv",
       "expected_x_user_id": "1216506043766673408",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-06T22:10:34.502Z",
       "attempt_count": 1,
       "next_attempt_at": 1796403909447,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:04:09.447Z",
+      "updated_at": "2026-12-04T17:06:09.369Z",
       "identity": {
         "id": "1216506043766673408",
         "handle": "6PZdotrH824Ortv",
@@ -7996,7 +7996,32 @@
       "submission_started_at": "2026-12-04T17:02:11.715Z",
       "operation_id": "2bbe3ae1-d799-4ee3-9200-2a441ce00102",
       "lease_expires_at": 1796405531715,
-      "receipt": "https://archive.li/wip/D9NGb"
+      "receipt": "https://archive.li/D9NGb",
+      "receipt_history": [
+        "https://archive.li/wip/D9NGb"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-04T17:02:33.000Z",
+        "verified_at": "2026-12-04T17:06:09.369Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/6pzdotrh824ortv",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2100257933749858460",
+          "2127624538251038838",
+          "2116854376770019374",
+          "2116846388483166308",
+          "2116772506581516359",
+          "2116724495633588684",
+          "2116723270775119915"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "c63b18ca-f87a-4f3b-ac54-f331fa995969",

@@ -7836,13 +7836,13 @@
       "artist_id": "mt56ohjl0dub",
       "registered_handle": "fakeriderV3",
       "expected_x_user_id": "1973937537166229504",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-06T16:10:55.618Z",
       "attempt_count": 1,
       "next_attempt_at": 1796402169312,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T16:35:09.312Z",
+      "updated_at": "2026-12-04T16:36:09.366Z",
       "identity": {
         "id": "1973937537166229504",
         "handle": "fakeriderV3",
@@ -7855,7 +7855,29 @@
       "submission_started_at": "2026-12-04T16:33:10.666Z",
       "operation_id": "6c8e9b7a-6fee-4e7a-90f4-886cee9b5584",
       "lease_expires_at": 1796403790666,
-      "receipt": "https://archive.li/SXnwg"
+      "receipt": "https://archive.li/SXnwg",
+      "verification": {
+        "ok": true,
+        "captured_at": "2025-12-15T02:54:05.000Z",
+        "verified_at": "2026-12-04T16:36:09.366Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/fakeriderv3",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "1986146196948459634",
+          "2000373018431017416",
+          "1999718616376443183",
+          "1999718454765764947",
+          "1999696175793078579",
+          "1998598857761108428",
+          "1998598347641471081"
+        ],
+        "archived_user_id": "1973937537166229504",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

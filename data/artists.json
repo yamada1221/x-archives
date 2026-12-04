@@ -397,9 +397,9 @@
       "avatar_url": "https://pbs.twimg.com/profile_images/2012815106241867776/up49XIIP_200x200.jpg",
       "profile_fetched_at": "2026-08-23",
       "archive_status": "done",
-      "archive_url": "https://archive.md/jXQjh",
-      "archive_target_url": "https://x.com/fakeriderV3/with_replies",
-      "archive_checked_at": "2026-08-23T03:04:24.596Z",
+      "archive_url": "https://archive.li/SXnwg",
+      "archive_target_url": "https://x.com/fakeriderv3",
+      "archive_checked_at": "2026-12-04T16:36:09.366Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -426,7 +426,30 @@
       "threads_posts": [],
       "x_bio": "合わなければ、遠慮なく遮断する。\n\n誰も数えない段差を記録する。\n成功の前夜と失敗の翌朝について書く。\n朝令暮改。経歴非公開。ない袖は振れぬ。",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/SXnwg",
+          "target_url": "https://x.com/fakeriderv3",
+          "requested_target_url": "https://x.com/fakeriderV3",
+          "status": "done",
+          "job_id": "257ce8f4-6121-4a07-a5cf-fecf148e9461",
+          "event_key": "first:1973937537166229504:profile",
+          "x_user_id": "1973937537166229504",
+          "requested_at": "2026-12-04T16:33:10.666Z",
+          "captured_at": "2025-12-15T02:54:05.000Z",
+          "saved_at": "2026-12-04T16:36:09.366Z",
+          "content_verified_at": "2026-12-04T16:36:09.366Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mt5hmmjn5mfv",

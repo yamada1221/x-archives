@@ -14938,7 +14938,34 @@
           "at": "2026-11-05T12:32:23+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1987435365469462533; screen_name=nickolaswdip"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/LaXaZ",
+          "target_url": "https://x.com/nickolaswdip",
+          "requested_target_url": "https://x.com/nickolaswdip",
+          "status": "done",
+          "job_id": "fe95fedb-0b70-42f2-bdd8-50fec8549b4e",
+          "event_key": "first:1987435365469462533:profile",
+          "x_user_id": "1987435365469462533",
+          "requested_at": "2026-12-04T02:54:52.118Z",
+          "captured_at": "2026-12-04T02:55:13.000Z",
+          "saved_at": "2026-12-04T02:58:49.922Z",
+          "content_verified_at": "2026-12-04T02:58:49.922Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/LaXaZ",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/nickolaswdip",
+      "archive_checked_at": "2026-12-04T02:58:49.922Z"
     },
     {
       "id": "mw0ifbi4gowr",

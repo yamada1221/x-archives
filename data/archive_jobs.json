@@ -8088,13 +8088,13 @@
       "registered_handle": "syokusukesuke",
       "target_kind": "replies",
       "expected_x_user_id": "1768247491689066496",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-07T04:10:34.320Z",
       "attempt_count": 1,
       "next_attempt_at": 1796404929408,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:21:09.408Z",
+      "updated_at": "2026-12-04T17:23:09.341Z",
       "identity": {
         "id": "1768247491689066496",
         "handle": "syokusukesuke",
@@ -8107,7 +8107,28 @@
       "submission_started_at": "2026-12-04T17:18:11.008Z",
       "operation_id": "a698e6dd-b367-4463-bdc8-2b2bc9ca6f97",
       "lease_expires_at": 1796406491008,
-      "receipt": "https://archive.li/bzqSl"
+      "receipt": "https://archive.li/bzqSl",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-09-03T09:15:50.000Z",
+        "verified_at": "2026-12-04T17:23:09.341Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/syokusukesuke/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2095386169840419017",
+          "2095380805535346776",
+          "2094938641051381923",
+          "2094793757526761843",
+          "2093665129493909553"
+        ],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     },
     {
       "job_id": "0824a2a9-ffea-41c9-bb03-cea47ae04efe",

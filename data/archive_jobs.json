@@ -7720,13 +7720,13 @@
       "artist_id": "mw1k4dukxnfe",
       "registered_handle": "karako_mori",
       "expected_x_user_id": "1066854790427103232",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-04T08:26:59.757Z",
       "attempt_count": 1,
       "next_attempt_at": 1796400909835,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T16:14:09.835Z",
+      "updated_at": "2026-12-04T16:16:09.799Z",
       "identity": {
         "id": "1066854790427103232",
         "handle": "karako_mori",
@@ -7739,7 +7739,31 @@
       "submission_started_at": "2026-12-04T10:12:11.561Z",
       "operation_id": "3524a42b-02e5-4a5e-8dff-c26e7417c4c5",
       "lease_expires_at": 1796380931561,
-      "receipt": "https://archive.li/wip/mEGfa"
+      "receipt": "https://archive.li/mEGfa",
+      "receipt_history": [
+        "https://archive.li/wip/mEGfa"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-04T16:12:01.000Z",
+        "verified_at": "2026-12-04T16:16:09.799Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/karako_mori",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2072116960373166355",
+          "2128758857677861342",
+          "2128731036385460559",
+          "2128443168568045958",
+          "2128408729049870411",
+          "2128408211330138578"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "d19b7ddc-eb29-443d-be1d-284e9f4b1a9e",

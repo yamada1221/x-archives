@@ -7688,13 +7688,13 @@
       "artist_id": "mw10gdri3h6f",
       "registered_handle": "hillowworld",
       "expected_x_user_id": "895276038812426240",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-03T20:26:55.752Z",
       "attempt_count": 1,
       "next_attempt_at": 1796353669782,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T03:06:49.782Z",
+      "updated_at": "2026-12-04T03:07:49.960Z",
       "identity": {
         "id": "895276038812426240",
         "handle": "hillowworld",
@@ -7707,7 +7707,27 @@
       "submission_started_at": "2026-12-04T03:04:51.791Z",
       "operation_id": "697c54a4-4798-49bd-860d-98bed62532e9",
       "lease_expires_at": 1796355291791,
-      "receipt": "https://archive.li/7jw0x"
+      "receipt": "https://archive.li/7jw0x",
+      "verification": {
+        "ok": true,
+        "captured_at": "2025-10-19T05:52:26.000Z",
+        "verified_at": "2026-12-04T03:07:49.960Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/hillowworld",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "1973676663180550237",
+          "1979759961359126867",
+          "1979531895844241512",
+          "1979517264203509892",
+          "1979454887835635999"
+        ],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

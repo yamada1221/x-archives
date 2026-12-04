@@ -1364,29 +1364,6 @@
       "last_error": ""
     },
     {
-      "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",
-      "kind": "profile",
-      "artist_id": "mtucpojm8czc",
-      "registered_handle": "hensinsimasen",
-      "expected_x_user_id": "1932010345704706048",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-07T22:10:34.107Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794783890991,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T23:03:50.991Z",
-      "identity": {
-        "id": "1932010345704706048",
-        "handle": "hensinsimasen",
-        "name": ".",
-        "bio": "- 旧帝卒上場大手持家50坪\n- 話し合えば分かり合えると思う事が1番の時間の無駄\n- 常に誰かを攻撃や否定しないと気が済まない人ネタにマジレスする人はNPD、ASDの特徴と恐ろしく一致します\n- 故に返信する価値のあるリプは少ない"
-      },
-      "target_url": "https://x.com/hensinsimasen",
-      "event_key": "first:1932010345704706048:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "eb7ebec1-679b-41e7-8dff-2adaf7f7d7ec",
       "kind": "profile",
       "artist_id": "mtucpojm8czc",
@@ -8385,6 +8362,32 @@
       "submission_started_at": "2026-12-04T18:12:10.844Z",
       "operation_id": "78711638-6ba1-4e63-b6cc-10a88ba3f369",
       "lease_expires_at": 1796409730844
+    },
+    {
+      "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",
+      "kind": "profile",
+      "artist_id": "mtucpojm8czc",
+      "registered_handle": "hensinsimasen",
+      "expected_x_user_id": "1932010345704706048",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-07T22:10:34.107Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794783890991,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T23:03:50.991Z",
+      "identity": {
+        "id": "1932010345704706048",
+        "handle": "hensinsimasen",
+        "name": ".",
+        "bio": "- 旧帝卒上場大手持家50坪\n- 話し合えば分かり合えると思う事が1番の時間の無駄\n- 常に誰かを攻撃や否定しないと気が済まない人ネタにマジレスする人はNPD、ASDの特徴と恐ろしく一致します\n- 故に返信する価値のあるリプは少ない"
+      },
+      "target_url": "https://x.com/hensinsimasen",
+      "event_key": "first:1932010345704706048:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-04T18:13:11.591Z",
+      "operation_id": "4e1fecf9-dde3-4afc-9ec5-696f88df6842",
+      "lease_expires_at": 1796409791591
     }
   ],
   "reservations": [
@@ -8571,6 +8574,11 @@
     {
       "job_id": "36f3bffc-09c6-4c68-84f5-ebbc71764c46",
       "at": 1796407930844,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",
+      "at": 1796407991591,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

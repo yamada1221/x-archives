@@ -15148,7 +15148,34 @@
           "at": "2026-11-04T12:18:16+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=895276038812426240; screen_name=hillowworld"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/7jw0x",
+          "target_url": "https://x.com/hillowworld",
+          "requested_target_url": "https://x.com/hillowworld",
+          "status": "done",
+          "job_id": "cd6259c4-0b86-4b9e-9aea-125f9528b500",
+          "event_key": "first:895276038812426240:profile",
+          "x_user_id": "895276038812426240",
+          "requested_at": "2026-12-04T03:04:51.791Z",
+          "captured_at": "2025-10-19T05:52:26.000Z",
+          "saved_at": "2026-12-04T03:07:49.960Z",
+          "content_verified_at": "2026-12-04T03:07:49.960Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/7jw0x",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/hillowworld",
+      "archive_checked_at": "2026-12-04T03:07:49.960Z"
     },
     {
       "id": "mw10liljmyp5",

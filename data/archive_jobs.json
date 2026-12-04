@@ -8207,13 +8207,13 @@
       "registered_handle": "tyuntap",
       "target_kind": "replies",
       "expected_x_user_id": "1929912716577386496",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-07T10:10:34.252Z",
       "attempt_count": 1,
       "next_attempt_at": 1796405889756,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:37:09.756Z",
+      "updated_at": "2026-12-04T17:38:10.252Z",
       "identity": {
         "id": "1929912716577386496",
         "handle": "tyuntap",
@@ -8226,7 +8226,28 @@
       "submission_started_at": "2026-12-04T17:35:11.549Z",
       "operation_id": "e5f26011-e883-43a0-8eb2-e8344e83a099",
       "lease_expires_at": 1796407511549,
-      "receipt": "https://archive.li/2T9V0"
+      "receipt": "https://archive.li/2T9V0",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-09-06T09:01:41.000Z",
+        "verified_at": "2026-12-04T17:38:10.252Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/tyuntap/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2096493989981823257",
+          "2095772024669196539",
+          "2094717103286911366",
+          "2094694603249328240",
+          "2086391671298949423"
+        ],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

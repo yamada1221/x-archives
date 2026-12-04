@@ -739,13 +739,13 @@
       "artist_id": "mvqmw8rwn9uv",
       "registered_handle": "tamika47488",
       "expected_x_user_id": "1808120200296124418",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-10-27T14:27:21.290Z",
       "attempt_count": 1,
       "next_attempt_at": 1796348690195,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T01:43:50.195Z",
+      "updated_at": "2026-12-04T01:48:50.198Z",
       "identity": {
         "id": "1808120200296124418",
         "handle": "tamika47488",
@@ -761,7 +761,27 @@
       "receipt_checks": 0,
       "receipt_recovery_started_at": "2026-12-04T01:43:37.000Z",
       "receipt": "https://archive.li/ItK3b",
-      "verification_checks": 0
+      "verification_checks": 0,
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-11-03T07:34:15.000Z",
+        "verified_at": "2026-12-04T01:48:50.198Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/tamika47488",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2117520080519188884",
+          "2117519727170040128",
+          "2117519578427461717",
+          "2117519198754865186",
+          "2117519178236383394"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "9a736083-d839-4886-b82c-1f0165f12ad4",

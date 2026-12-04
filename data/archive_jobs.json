@@ -1190,13 +1190,13 @@
       "artist_id": "mvwfw117yr6f",
       "registered_handle": "raymond_supdev",
       "expected_x_user_id": "1925187899299127296",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-10-31T14:26:54.110Z",
       "attempt_count": 1,
       "next_attempt_at": 1796348870149,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T01:46:50.149Z",
+      "updated_at": "2026-12-04T01:54:50.181Z",
       "identity": {
         "id": "1925187899299127296",
         "handle": "raymond_supdev",
@@ -1212,7 +1212,29 @@
       "receipt_checks": 0,
       "receipt_recovery_started_at": "2026-12-04T01:43:37.000Z",
       "receipt": "https://archive.li/Mveil",
-      "verification_checks": 0
+      "verification_checks": 0,
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-11-07T12:15:37.000Z",
+        "verified_at": "2026-12-04T01:54:50.181Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/raymond_supdev",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2113199158748409941",
+          "2113179344575373423",
+          "2113174970100846692",
+          "2113163832927699245",
+          "2112207507590635528",
+          "2110201998796611886",
+          "2109559376537145606"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "61c26a3b-08fc-461c-9574-78828257fa5f",

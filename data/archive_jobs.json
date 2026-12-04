@@ -7555,13 +7555,13 @@
       "artist_id": "mvxuaz0kunbm",
       "registered_handle": "medaka003",
       "expected_x_user_id": "1583702149590298624",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-01T14:26:55.960Z",
       "attempt_count": 1,
       "next_attempt_at": 1796352529806,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T02:47:49.806Z",
+      "updated_at": "2026-12-04T02:49:50.309Z",
       "identity": {
         "id": "1583702149590298624",
         "handle": "medaka003",
@@ -7574,7 +7574,24 @@
       "submission_started_at": "2026-12-04T02:43:51.270Z",
       "operation_id": "b209567f-dd99-4747-bae6-01f14ab3b2b5",
       "lease_expires_at": 1796354031270,
-      "receipt": "https://archive.li/wip/NjN8z"
+      "receipt": "https://archive.li/NjN8z",
+      "receipt_history": [
+        "https://archive.li/wip/NjN8z"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-04T02:47:48.000Z",
+        "verified_at": "2026-12-04T02:49:50.309Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/medaka003",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "306bc699-9dcd-436a-9c75-a0d844c6ffc6",

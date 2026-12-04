@@ -697,9 +697,9 @@
       "avatar_url": "https://pbs.twimg.com/profile_images/2078102288204476418/GgiqH0Ob_200x200.jpg",
       "profile_fetched_at": "2026-08-25",
       "archive_status": "done",
-      "archive_url": "https://archive.md/SoPES",
-      "archive_target_url": "https://x.com/canary777so/with_replies",
-      "archive_checked_at": "2026-08-25T04:16:01.021Z",
+      "archive_url": "https://archive.li/yKPqK",
+      "archive_target_url": "https://x.com/canary777so",
+      "archive_checked_at": "2026-12-04T16:42:09.384Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -726,7 +726,30 @@
       "threads_posts": [],
       "x_bio": "",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/yKPqK",
+          "target_url": "https://x.com/canary777so",
+          "requested_target_url": "https://x.com/canary777so",
+          "status": "done",
+          "job_id": "49c7bdd6-01ac-4559-83c8-3da02a5b5129",
+          "event_key": "first:2804681816:profile",
+          "x_user_id": "2804681816",
+          "requested_at": "2026-12-04T16:38:10.823Z",
+          "captured_at": "2026-12-04T16:38:31.000Z",
+          "saved_at": "2026-12-04T16:42:09.384Z",
+          "content_verified_at": "2026-12-04T16:42:09.384Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mt8yvfee0772",

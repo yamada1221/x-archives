@@ -8030,13 +8030,13 @@
       "registered_handle": "6PZdotrH824Ortv",
       "target_kind": "replies",
       "expected_x_user_id": "1216506043766673408",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T04:10:34.319Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796403973578,
+      "next_attempt_at": 1796404089729,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:05:13.578Z",
+      "updated_at": "2026-12-04T17:07:09.729Z",
       "identity": {
         "id": "1216506043766673408",
         "handle": "6PZdotrH824Ortv",
@@ -8045,10 +8045,11 @@
       },
       "target_url": "https://x.com/6PZdotrH824Ortv/with_replies",
       "event_key": "first:1216506043766673408:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-04T17:05:10.676Z",
       "operation_id": "5c83d8f0-7bc5-42bc-967b-9c9ae4c01f40",
-      "lease_expires_at": 1796405710676
+      "lease_expires_at": 1796405710676,
+      "receipt": "https://archive.li/qXJro"
     }
   ],
   "reservations": [

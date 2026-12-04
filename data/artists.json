@@ -2852,6 +2852,27 @@
           "content_verified_at": "2026-10-17",
           "verification_method": "browser_profile_confirmed",
           "verification_note": "プロフィールと投稿本文の表示を確認。全投稿・画像・動画の完全保存は未検証。"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/REwk9",
+          "target_url": "https://x.com/hoskr1pn2w90427/with_replies",
+          "requested_target_url": "https://x.com/hOsKR1Pn2W90427/with_replies",
+          "status": "done",
+          "job_id": "5eb7e0b7-38c3-4015-8f49-a9a2fb0c4892",
+          "event_key": "first:1688573337176592385:replies",
+          "x_user_id": "1688573337176592385",
+          "requested_at": "2026-12-04T17:49:10.999Z",
+          "captured_at": "2026-12-04T17:49:25.000Z",
+          "saved_at": "2026-12-04T17:53:09.490Z",
+          "content_verified_at": "2026-12-04T17:53:09.490Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

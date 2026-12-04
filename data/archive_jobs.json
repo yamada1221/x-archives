@@ -7888,13 +7888,13 @@
       "artist_id": "mtbgo0c83ri9",
       "registered_handle": "ririkukurikuku",
       "expected_x_user_id": "1867113668594503680",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-06T16:10:55.618Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796402534024,
+      "next_attempt_at": 1796402649442,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T16:41:14.024Z",
+      "updated_at": "2026-12-04T16:43:09.442Z",
       "identity": {
         "id": "1867113668594503680",
         "handle": "ririkukurikuku",
@@ -7903,10 +7903,11 @@
       },
       "target_url": "https://x.com/ririkukurikuku",
       "event_key": "first:1867113668594503680:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-04T16:41:10.918Z",
       "operation_id": "9a511ca3-67af-4688-98e1-9ad3184631d6",
-      "lease_expires_at": 1796404270918
+      "lease_expires_at": 1796404270918,
+      "receipt": "https://archive.li/zHtUp"
     }
   ],
   "reservations": [

@@ -2029,7 +2029,30 @@
       "threads_posts": [],
       "x_bio": "",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/1vY6g",
+          "target_url": "https://x.com/b721882353447/with_replies",
+          "requested_target_url": "https://x.com/b721882353447/with_replies",
+          "status": "done",
+          "job_id": "87f54c29-203b-44a1-b23c-84b12278e448",
+          "event_key": "first:1876837739259420672:replies",
+          "x_user_id": "1876837739259420672",
+          "requested_at": "2026-12-04T17:12:10.936Z",
+          "captured_at": "2026-09-04T16:34:10.000Z",
+          "saved_at": "2026-12-04T17:17:09.630Z",
+          "content_verified_at": "2026-12-04T17:17:09.630Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ]
     },
     {
       "id": "mtns9xvug2ff",

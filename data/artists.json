@@ -1300,9 +1300,9 @@
       "avatar_url": "https://pbs.twimg.com/profile_images/2061048962648616960/qRfkixPf_200x200.jpg",
       "profile_fetched_at": "2026-08-30",
       "archive_status": "done",
-      "archive_url": "https://archive.md/2026.08.30-050240/https://x.com/ringa_hakuchi/with_replies",
-      "archive_target_url": "https://x.com/ringa_hakuchi/with_replies",
-      "archive_checked_at": "2026-08-30T05:41:48.451Z",
+      "archive_url": "https://archive.li/x7BOW",
+      "archive_target_url": "https://x.com/ringa_hakuchi",
+      "archive_checked_at": "2026-12-04T16:53:10.269Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -1329,7 +1329,30 @@
       "threads_posts": [],
       "x_bio": "アイコンはい異常 い異常と霜月はいい加減働け\n亀正会 常任右大臣 兼 横浜本部長 世論総括官\n (元常任右幹事)",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/x7BOW",
+          "target_url": "https://x.com/ringa_hakuchi",
+          "requested_target_url": "https://x.com/ringa_hakuchi",
+          "status": "done",
+          "job_id": "15d3acf4-3491-40c4-a368-41cb82a9a0cd",
+          "event_key": "first:1189464155670994944:profile",
+          "x_user_id": "1189464155670994944",
+          "requested_at": "2026-12-04T16:45:11.793Z",
+          "captured_at": "2026-12-04T16:45:42.000Z",
+          "saved_at": "2026-12-04T16:53:10.269Z",
+          "content_verified_at": "2026-12-04T16:53:10.269Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtfdoz5e8ks2",

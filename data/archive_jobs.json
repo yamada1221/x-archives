@@ -3157,14 +3157,14 @@
       "receipt": "https://archive.li/sZWbd",
       "adopted_existing": true,
       "expected_x_user_id": "1813812160172302336",
-      "state": "processing",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-09T16:10:34.827Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796349170503,
+      "next_attempt_at": 1796349770626,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T01:51:50.503Z",
-      "last_error": "",
+      "updated_at": "2026-12-04T01:57:50.626Z",
+      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
       "receipt_checks": 1,
       "verification_checks": 0,
       "receipt_recovery_started_at": "2026-12-04T01:46:09.000Z",
@@ -3178,7 +3178,8 @@
         "bio": ""
       },
       "target_url": "https://x.com/IyXNTgoAgk45598",
-      "event_key": "first:1813812160172302336:profile"
+      "event_key": "first:1813812160172302336:profile",
+      "access_wait": "human"
     },
     {
       "job_id": "9f491641-f299-40b6-9bbb-0e68895024aa",

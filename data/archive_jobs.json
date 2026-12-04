@@ -8328,13 +8328,13 @@
       "registered_handle": "Marldr0y",
       "target_kind": "replies",
       "expected_x_user_id": "2018838132414930944",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T16:10:34.376Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796407394634,
+      "next_attempt_at": 1796407509729,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T18:02:14.634Z",
+      "updated_at": "2026-12-04T18:04:09.729Z",
       "identity": {
         "id": "2018838132414930944",
         "handle": "Marldr0y",
@@ -8343,10 +8343,11 @@
       },
       "target_url": "https://x.com/Marldr0y/with_replies",
       "event_key": "first:2018838132414930944:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-04T18:02:11.275Z",
       "operation_id": "bb3b4229-0d5e-41bc-bc8e-9bd7898eba82",
-      "lease_expires_at": 1796409131275
+      "lease_expires_at": 1796409131275,
+      "receipt": "https://archive.li/u5D1G"
     }
   ],
   "reservations": [

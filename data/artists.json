@@ -1394,6 +1394,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Rr2BD",
+          "target_url": "https://x.com/ringa_hakuchi/with_replies",
+          "requested_target_url": "https://x.com/ringa_hakuchi/with_replies",
+          "status": "done",
+          "job_id": "2b214718-3c61-4663-a6b3-692b78913a56",
+          "event_key": "first:1189464155670994944:replies",
+          "x_user_id": "1189464155670994944",
+          "requested_at": "2026-12-04T16:58:11.379Z",
+          "captured_at": "2026-08-30T05:02:40.000Z",
+          "saved_at": "2026-12-04T17:01:09.918Z",
+          "content_verified_at": "2026-12-04T17:01:09.918Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

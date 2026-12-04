@@ -8141,13 +8141,13 @@
       "artist_id": "mtp5yhnuyorb",
       "registered_handle": "99sLEHWL2e0Al2e",
       "expected_x_user_id": "3681637711",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T10:10:34.252Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796405174260,
+      "next_attempt_at": 1796405289570,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:25:14.261Z",
+      "updated_at": "2026-12-04T17:27:09.570Z",
       "identity": {
         "id": "3681637711",
         "handle": "99sLEHWL2e0Al2e",
@@ -8159,7 +8159,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-04T17:25:10.828Z",
       "operation_id": "cd146380-7e18-4eed-8c1b-38878248510e",
-      "lease_expires_at": 1796406910828
+      "lease_expires_at": 1796406910828,
+      "receipt": "https://archive.li/wip/PGgb9"
     }
   ],
   "reservations": [

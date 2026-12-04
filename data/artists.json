@@ -14789,7 +14789,34 @@
           "at": "2026-11-03T12:04:37+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1944679050947280896; screen_name=churadacco"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/zieEt",
+          "target_url": "https://x.com/churadacco",
+          "requested_target_url": "https://x.com/churadacco",
+          "status": "done",
+          "job_id": "306bc699-9dcd-436a-9c75-a0d844c6ffc6",
+          "event_key": "first:1944679050947280896:profile",
+          "x_user_id": "1944679050947280896",
+          "requested_at": "2026-12-04T02:46:51.513Z",
+          "captured_at": "2026-12-04T02:47:17.000Z",
+          "saved_at": "2026-12-04T02:52:49.876Z",
+          "content_verified_at": "2026-12-04T02:52:49.876Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/zieEt",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/churadacco",
+      "archive_checked_at": "2026-12-04T02:52:49.876Z"
     },
     {
       "id": "mw04lyy9cx1n",

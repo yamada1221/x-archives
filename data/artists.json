@@ -13109,7 +13109,34 @@
           "at": "2026-10-28T10:40:38+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1808120200296124418; screen_name=tamika47488"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/ItK3b",
+          "target_url": "https://x.com/tamika47488",
+          "requested_target_url": "https://x.com/tamika47488",
+          "status": "done",
+          "job_id": "3636d100-6816-41e8-9f8a-56f578b3a49f",
+          "event_key": "first:1808120200296124418:profile",
+          "x_user_id": "1808120200296124418",
+          "requested_at": "2026-10-27T14:42:01.742Z",
+          "captured_at": "2026-11-03T07:34:15.000Z",
+          "saved_at": "2026-12-04T01:48:50.198Z",
+          "content_verified_at": "2026-12-04T01:48:50.198Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/ItK3b",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/tamika47488",
+      "archive_checked_at": "2026-12-04T01:48:50.198Z"
     },
     {
       "id": "mvqn4hajzc43",

@@ -14877,7 +14877,34 @@
           "at": "2026-11-03T12:04:37+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1923566048529481731; screen_name=cCrTS3qTmN50836"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Kq1eE",
+          "target_url": "https://x.com/ccrts3qtmn50836",
+          "requested_target_url": "https://x.com/cCrTS3qTmN50836",
+          "status": "done",
+          "job_id": "c58abef8-257e-4268-9214-a49a7004cd54",
+          "event_key": "first:1923566048529481731:profile",
+          "x_user_id": "1923566048529481731",
+          "requested_at": "2026-12-04T02:53:51.582Z",
+          "captured_at": "2026-12-04T02:56:01.000Z",
+          "saved_at": "2026-12-04T02:59:49.795Z",
+          "content_verified_at": "2026-12-04T02:59:49.795Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/Kq1eE",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/ccrts3qtmn50836",
+      "archive_checked_at": "2026-12-04T02:59:49.795Z"
     },
     {
       "id": "mw0c7kw24cwj",

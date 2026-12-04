@@ -1925,6 +1925,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/bzqSl",
+          "target_url": "https://x.com/syokusukesuke/with_replies",
+          "requested_target_url": "https://x.com/syokusukesuke/with_replies",
+          "status": "done",
+          "job_id": "d7d27fb1-d377-45c8-8e10-83639b4a840f",
+          "event_key": "first:1768247491689066496:replies",
+          "x_user_id": "1768247491689066496",
+          "requested_at": "2026-12-04T17:18:11.008Z",
+          "captured_at": "2026-09-03T09:15:50.000Z",
+          "saved_at": "2026-12-04T17:23:09.341Z",
+          "content_verified_at": "2026-12-04T17:23:09.341Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

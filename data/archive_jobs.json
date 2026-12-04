@@ -1340,29 +1340,6 @@
       "resume_state": "queued"
     },
     {
-      "job_id": "6f89c810-aa4f-4e14-a8f5-40bbb5c2c4b9",
-      "kind": "profile",
-      "artist_id": "mtp5yhnuyorb",
-      "registered_handle": "99sLEHWL2e0Al2e",
-      "expected_x_user_id": "3681637711",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-07T10:10:34.252Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794782390581,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T22:38:50.581Z",
-      "identity": {
-        "id": "3681637711",
-        "handle": "99sLEHWL2e0Al2e",
-        "name": "85h",
-        "bio": "世直しします\n反論できなくなったらブロックするの敗北宣言だからね笑\n訴訟4件係争中"
-      },
-      "target_url": "https://x.com/99sLEHWL2e0Al2e",
-      "event_key": "first:3681637711:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "bccaa042-8667-417a-88ae-5a5ea728038e",
       "kind": "profile",
       "artist_id": "mtp5yhnuyorb",
@@ -8156,6 +8133,32 @@
       "operation_id": "b19088e4-e167-46b9-950a-04f135e5f6ab",
       "lease_expires_at": 1796406731080,
       "receipt_checks": 1
+    },
+    {
+      "job_id": "6f89c810-aa4f-4e14-a8f5-40bbb5c2c4b9",
+      "kind": "profile",
+      "artist_id": "mtp5yhnuyorb",
+      "registered_handle": "99sLEHWL2e0Al2e",
+      "expected_x_user_id": "3681637711",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-07T10:10:34.252Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794782390581,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T22:38:50.581Z",
+      "identity": {
+        "id": "3681637711",
+        "handle": "99sLEHWL2e0Al2e",
+        "name": "85h",
+        "bio": "世直しします\n個人情報特定業務代行(特殊解析技術).\n反論できなくなったらブロックするの敗北宣言だからね笑\n訴訟4件係争中"
+      },
+      "target_url": "https://x.com/99sLEHWL2e0Al2e",
+      "event_key": "first:3681637711:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-04T17:25:10.828Z",
+      "operation_id": "cd146380-7e18-4eed-8c1b-38878248510e",
+      "lease_expires_at": 1796406910828
     }
   ],
   "reservations": [
@@ -8292,6 +8295,11 @@
     {
       "job_id": "0824a2a9-ffea-41c9-bb03-cea47ae04efe",
       "at": 1796404931080,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "6f89c810-aa4f-4e14-a8f5-40bbb5c2c4b9",
+      "at": 1796405110828,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

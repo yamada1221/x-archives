@@ -2398,9 +2398,9 @@
       "avatar_url": "https://unavatar.io/x/99sLEHWL2e0Al2e?fallback=false",
       "profile_fetched_at": "2026-09-06",
       "archive_status": "done",
-      "archive_url": "https://archive.md/2026.09.06-092742/https://x.com/99sLEHWL2e0Al2e/with_replies",
-      "archive_target_url": "https://x.com/99sLEHWL2e0Al2e/with_replies",
-      "archive_checked_at": "2026-09-06T09:30:17.653Z",
+      "archive_url": "https://archive.li/PGgb9",
+      "archive_target_url": "https://x.com/99slehwl2e0al2e",
+      "archive_checked_at": "2026-12-04T17:29:10.244Z",
       "status_history": [
         {
           "from": "unknown",
@@ -2413,7 +2413,30 @@
       "threads_posts": [],
       "x_bio": "世直しします\n個人情報特定業務代行(特殊解析技術).\n反論できなくなったらブロックするの敗北宣言だからね笑\n訴訟4件係争中",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/PGgb9",
+          "target_url": "https://x.com/99slehwl2e0al2e",
+          "requested_target_url": "https://x.com/99sLEHWL2e0Al2e",
+          "status": "done",
+          "job_id": "6f89c810-aa4f-4e14-a8f5-40bbb5c2c4b9",
+          "event_key": "first:3681637711:profile",
+          "x_user_id": "3681637711",
+          "requested_at": "2026-12-04T17:25:10.828Z",
+          "captured_at": "2026-12-04T17:26:52.000Z",
+          "saved_at": "2026-12-04T17:29:10.244Z",
+          "content_verified_at": "2026-12-04T17:29:10.244Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtp8purbkfnt",

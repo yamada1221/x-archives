@@ -7776,13 +7776,13 @@
       "artist_id": "mw2qs08k0ujt",
       "registered_handle": "aonboaonbo",
       "expected_x_user_id": "2811217682",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-05T02:26:55.248Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796401154209,
+      "next_attempt_at": 1796401269838,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T16:18:14.209Z",
+      "updated_at": "2026-12-04T16:20:09.838Z",
       "identity": {
         "id": "2811217682",
         "handle": "aonboaonbo",
@@ -7794,7 +7794,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-04T16:18:10.947Z",
       "operation_id": "22e14887-cdb2-459b-ae23-2ecfe3687a99",
-      "lease_expires_at": 1796402890947
+      "lease_expires_at": 1796402890947,
+      "receipt": "https://archive.li/DjB13"
     }
   ],
   "reservations": [

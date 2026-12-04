@@ -2508,9 +2508,9 @@
       "avatar_url": "https://unavatar.io/x/tyuntap?fallback=false",
       "profile_fetched_at": "2026-09-06",
       "archive_status": "done",
-      "archive_url": "https://archive.md/2026.09.06-090141/https://x.com/tyuntap/with_replies",
-      "archive_target_url": "https://x.com/tyuntap/with_replies",
-      "archive_checked_at": "2026-09-06T09:06:48.207Z",
+      "archive_url": "https://archive.li/R2xON",
+      "archive_target_url": "https://x.com/tyuntap",
+      "archive_checked_at": "2026-12-04T17:33:10.010Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -2537,7 +2537,30 @@
       "threads_posts": [],
       "x_bio": "あーだこーだ言うけど、絡んでくるやつは許さん",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/R2xON",
+          "target_url": "https://x.com/tyuntap",
+          "requested_target_url": "https://x.com/tyuntap",
+          "status": "done",
+          "job_id": "79f2a15e-6bb2-420d-beda-968b516bc5d3",
+          "event_key": "first:1929912716577386496:profile",
+          "x_user_id": "1929912716577386496",
+          "requested_at": "2026-12-04T17:30:12.054Z",
+          "captured_at": "2026-12-04T17:30:31.000Z",
+          "saved_at": "2026-12-04T17:33:10.010Z",
+          "content_verified_at": "2026-12-04T17:33:10.010Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtpl0nj1m4p9",

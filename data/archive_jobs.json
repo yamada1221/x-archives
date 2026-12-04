@@ -7883,13 +7883,13 @@
       "artist_id": "mtfcea6qcykc",
       "registered_handle": "ringa_hakuchi",
       "expected_x_user_id": "1189464155670994944",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-06T22:10:34.501Z",
       "attempt_count": 1,
       "next_attempt_at": 1796403009442,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T16:49:09.442Z",
+      "updated_at": "2026-12-04T16:53:10.269Z",
       "identity": {
         "id": "1189464155670994944",
         "handle": "ringa_hakuchi",
@@ -7903,7 +7903,28 @@
       "operation_id": "b0b52c2e-c333-48ca-8dce-41fae85b4502",
       "lease_expires_at": 1796404511793,
       "receipt_checks": 1,
-      "receipt": "https://archive.li/x7BOW"
+      "receipt": "https://archive.li/x7BOW",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-04T16:45:42.000Z",
+        "verified_at": "2026-12-04T16:53:10.269Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/ringa_hakuchi",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "1642290029753155585",
+          "2125273920593121707",
+          "2122916559966597152",
+          "2122916243875516593",
+          "2119294388807585875",
+          "2118198909298422066"
+        ],
+        "archived_user_id": "1189464155670994944",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "782b77ad-0fcf-4298-9849-0ba665889520",

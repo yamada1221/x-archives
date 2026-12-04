@@ -1875,9 +1875,9 @@
       "avatar_url": "https://pbs.twimg.com/profile_images/2090976196804907008/wmRblq4h_200x200.jpg",
       "profile_fetched_at": "2026-09-03",
       "archive_status": "done",
-      "archive_url": "https://archive.md/2026.09.03-091550/https://x.com/syokusukesuke/with_replies",
-      "archive_target_url": "https://x.com/syokusukesuke/with_replies",
-      "archive_checked_at": "2026-09-03T09:23:51.617Z",
+      "archive_url": "https://archive.li/PT2o4",
+      "archive_target_url": "https://x.com/syokusukesuke",
+      "archive_checked_at": "2026-12-04T17:13:09.448Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -1904,7 +1904,30 @@
       "threads_posts": [],
       "x_bio": "世界クソリプ五輪で日本一になるために毎日膨大な実践クソリプを投げつけてます。見た人が思わず苦笑いしたりニヤツキながらつい上から目線でリプしたくなるようなクソリプを心掛けてます。※誹謗中傷や人が傷つくようなクソリプはしないように心掛けてます。目指せクソリプで世界平和。",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/PT2o4",
+          "target_url": "https://x.com/syokusukesuke",
+          "requested_target_url": "https://x.com/syokusukesuke",
+          "status": "done",
+          "job_id": "4251be77-5550-4425-8ce7-c31555ec14b6",
+          "event_key": "first:1768247491689066496:profile",
+          "x_user_id": "1768247491689066496",
+          "requested_at": "2026-12-04T17:09:11.597Z",
+          "captured_at": "2026-12-04T17:09:23.000Z",
+          "saved_at": "2026-12-04T17:13:09.448Z",
+          "content_verified_at": "2026-12-04T17:13:09.448Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtn69ziy7c00",

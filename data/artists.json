@@ -2685,6 +2685,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/zlnB2",
+          "target_url": "https://x.com/hakidashi_te/with_replies",
+          "requested_target_url": "https://x.com/hakidashi_te/with_replies",
+          "status": "done",
+          "job_id": "d295c4f9-0ab8-4c5c-b4f2-742e09e650ef",
+          "event_key": "first:1936744121403850753:replies",
+          "x_user_id": "1936744121403850753",
+          "requested_at": "2026-12-04T17:44:11.571Z",
+          "captured_at": "2026-09-06T09:07:51.000Z",
+          "saved_at": "2026-12-04T17:47:09.392Z",
+          "content_verified_at": "2026-12-04T17:47:09.392Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

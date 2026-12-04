@@ -3069,20 +3069,28 @@
       "receipt": "https://archive.li/sZWbd",
       "adopted_existing": true,
       "expected_x_user_id": "1813812160172302336",
-      "state": "needs_review",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-09T16:10:34.827Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795937990130,
+      "next_attempt_at": 1796348769000,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-29T07:39:50.192Z",
-      "last_error": "保存対象のURLを確認できません",
+      "updated_at": "2026-12-04T01:46:09.000Z",
+      "last_error": "",
       "receipt_checks": 1,
-      "verification_checks": 3,
-      "receipt_recovery_started_at": "2026-11-29T07:23:29.735Z",
+      "verification_checks": 0,
+      "receipt_recovery_started_at": "2026-12-04T01:46:09.000Z",
       "receipt_history": [
         "https://archive.li/wip/sZWbd"
-      ]
+      ],
+      "identity": {
+        "id": "1813812160172302336",
+        "handle": "IyXNTgoAgk45598",
+        "name": "いいいい",
+        "bio": ""
+      },
+      "target_url": "https://x.com/IyXNTgoAgk45598",
+      "event_key": "first:1813812160172302336:profile"
     },
     {
       "job_id": "9f491641-f299-40b6-9bbb-0e68895024aa",
@@ -5552,13 +5560,13 @@
       "artist_id": "mvh9pmsgy712",
       "registered_handle": "pdgFaa1kvO33844",
       "expected_x_user_id": "1909881178976624640",
-      "state": "needs_review",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-09T22:10:34.978Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794833870714,
+      "next_attempt_at": 1796348769000,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-16T12:59:20.683Z",
+      "updated_at": "2026-12-04T01:46:09.000Z",
       "identity": {
         "id": "1909881178976624640",
         "handle": "pdgFaa1kvO33844",
@@ -5567,11 +5575,14 @@
       },
       "target_url": "https://x.com/pdgFaa1kvO33844",
       "event_key": "first:1909881178976624640:profile",
-      "last_error": "送信済みの保存先タブを特定できません。「保存先で確認」で保存一覧を開き、個別の保存結果を選んでください",
+      "last_error": "",
       "submission_started_at": "2026-11-16T00:05:51.839Z",
       "operation_id": "bf6abee4-328e-4150-b364-9a6bb7fad169",
       "lease_expires_at": 1794789351839,
-      "receipt_recovery_required": true
+      "receipt": "https://archive.li/2026.10.20-224223/https://x.com/pdgFaa1kvO33844/with_replies",
+      "adopted_existing": true,
+      "verification_checks": 0,
+      "receipt_recovery_started_at": "2026-12-04T01:46:09.000Z"
     },
     {
       "job_id": "2861a904-d23f-44e4-af1d-f16b79f0d49e",

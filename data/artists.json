@@ -1093,9 +1093,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.md/l5Yw3",
-      "archive_target_url": "https://x.com/ririkukurikuku/with_replies",
-      "archive_checked_at": "2026-08-27T11:56:52.869Z",
+      "archive_url": "https://archive.li/zHtUp",
+      "archive_target_url": "https://x.com/ririkukurikuku",
+      "archive_checked_at": "2026-12-04T16:44:09.689Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -1122,7 +1122,30 @@
       "threads_posts": [],
       "x_bio": "農学校",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/zHtUp",
+          "target_url": "https://x.com/ririkukurikuku",
+          "requested_target_url": "https://x.com/ririkukurikuku",
+          "status": "done",
+          "job_id": "e06be46c-d1af-42d7-aa9a-bd51816cd771",
+          "event_key": "first:1867113668594503680:profile",
+          "x_user_id": "1867113668594503680",
+          "requested_at": "2026-12-04T16:41:10.918Z",
+          "captured_at": "2024-12-17T18:59:56.000Z",
+          "saved_at": "2026-12-04T16:44:09.689Z",
+          "content_verified_at": "2026-12-04T16:44:09.689Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtd6u1578r2j",

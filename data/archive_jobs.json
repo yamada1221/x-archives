@@ -1264,29 +1264,6 @@
       }
     },
     {
-      "job_id": "f71f85d5-1e4e-4c6b-a56f-1aff009a95d6",
-      "kind": "profile",
-      "artist_id": "mvxnaln52sgm",
-      "registered_handle": "combat_rec",
-      "expected_x_user_id": "93679274",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-01T14:26:55.960Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794779391370,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:48:51.370Z",
-      "identity": {
-        "id": "93679274",
-        "handle": "combat_rec",
-        "name": "コンバットREC",
-        "bio": "ビデオ考古学者。"
-      },
-      "target_url": "https://x.com/combat_rec",
-      "event_key": "first:93679274:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "f856b396-0c84-4924-bc96-9aac8b1745f4",
       "kind": "profile",
       "artist_id": "mvxuaz0kunbm",
@@ -7559,6 +7536,32 @@
       "lease_expires_at": 1796353611126,
       "receipt_checks": 1,
       "receipt": "https://archive.li/OZGK4"
+    },
+    {
+      "job_id": "f71f85d5-1e4e-4c6b-a56f-1aff009a95d6",
+      "kind": "profile",
+      "artist_id": "mvxnaln52sgm",
+      "registered_handle": "combat_rec",
+      "expected_x_user_id": "93679274",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-01T14:26:55.960Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794779391370,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T21:48:51.370Z",
+      "identity": {
+        "id": "93679274",
+        "handle": "combat_rec",
+        "name": "コンバットREC",
+        "bio": "ビデオ考古学者。"
+      },
+      "target_url": "https://x.com/combat_rec",
+      "event_key": "first:93679274:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-04T02:40:51.661Z",
+      "operation_id": "87951c5f-265e-41c6-868b-4ce8bc9cb8d4",
+      "lease_expires_at": 1796353851661
     }
   ],
   "reservations": [
@@ -7570,6 +7573,11 @@
     {
       "job_id": "959204e2-a3d7-471e-b596-c46b394763f9",
       "at": 1796351811126,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "f71f85d5-1e4e-4c6b-a56f-1aff009a95d6",
+      "at": 1796352051661,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

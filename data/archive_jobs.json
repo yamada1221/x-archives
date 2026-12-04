@@ -8306,13 +8306,13 @@
       "registered_handle": "tukutuku1042",
       "target_kind": "replies",
       "expected_x_user_id": "1277047055324602368",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T16:10:34.376Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796406974826,
+      "next_attempt_at": 1796407089368,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T17:55:14.826Z",
+      "updated_at": "2026-12-04T17:57:09.368Z",
       "identity": {
         "id": "1277047055324602368",
         "handle": "tukutuku1042",
@@ -8321,10 +8321,11 @@
       },
       "target_url": "https://x.com/tukutuku1042/with_replies",
       "event_key": "first:1277047055324602368:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-04T17:55:11.361Z",
       "operation_id": "7e8f49f0-8a5c-4c15-a123-e9986e6bf81c",
-      "lease_expires_at": 1796408711361
+      "lease_expires_at": 1796408711361,
+      "receipt": "https://archive.li/wip/xvsAw"
     }
   ],
   "reservations": [

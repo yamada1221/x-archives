@@ -1264,31 +1264,6 @@
       }
     },
     {
-      "job_id": "61c26a3b-08fc-461c-9574-78828257fa5f",
-      "kind": "profile",
-      "artist_id": "mvxjq1h4kb35",
-      "registered_handle": "mJng1GGsSaoPBaf",
-      "expected_x_user_id": "1192082075186126848",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-01T08:26:55.486Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796351091126,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T02:23:51.126Z",
-      "identity": {
-        "id": "1192082075186126848",
-        "handle": "mJng1GGsSaoPBaf",
-        "name": "板上の青魚",
-        "bio": "しゃ"
-      },
-      "target_url": "https://x.com/mJng1GGsSaoPBaf",
-      "event_key": "first:1192082075186126848:profile",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
-      "preflight_failures": 0,
-      "resume_state": "opening"
-    },
-    {
       "job_id": "f71f85d5-1e4e-4c6b-a56f-1aff009a95d6",
       "kind": "profile",
       "artist_id": "mvxnaln52sgm",
@@ -7525,17 +7500,40 @@
       "next_attempt_at": 1796332246414,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-03T21:10:46.414Z"
+    },
+    {
+      "job_id": "61c26a3b-08fc-461c-9574-78828257fa5f",
+      "kind": "profile",
+      "artist_id": "mvxjq1h4kb35",
+      "registered_handle": "mJng1GGsSaoPBaf",
+      "expected_x_user_id": "1192082075186126848",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-01T08:26:55.486Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796351091126,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-04T02:23:51.126Z",
+      "identity": {
+        "id": "1192082075186126848",
+        "handle": "mJng1GGsSaoPBaf",
+        "name": "板上の青魚",
+        "bio": "しゃ"
+      },
+      "target_url": "https://x.com/mJng1GGsSaoPBaf",
+      "event_key": "first:1192082075186126848:profile",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "preflight_failures": 0,
+      "resume_state": "opening",
+      "submission_started_at": "2026-12-04T02:33:51.796Z",
+      "operation_id": "636f8bcc-96c8-423c-8ecc-046965738345",
+      "lease_expires_at": 1796353431796
     }
   ],
   "reservations": [
     {
-      "job_id": "1c2953d7-20af-45ee-a332-eeff2f8b350b",
-      "at": 1794787491578,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "1df93773-7d19-4c54-a88c-1312ff301d3d",
-      "at": 1794787551839,
+      "job_id": "61c26a3b-08fc-461c-9574-78828257fa5f",
+      "at": 1796351631796,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

@@ -3157,13 +3157,13 @@
       "receipt": "https://archive.li/g7iSa",
       "adopted_existing": true,
       "expected_x_user_id": "1813812160172302336",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T16:10:34.827Z",
       "attempt_count": 0,
       "next_attempt_at": 1796351509886,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T02:30:49.886Z",
+      "updated_at": "2026-12-04T02:32:49.760Z",
       "last_error": "",
       "receipt_checks": 2,
       "verification_checks": 0,
@@ -3179,7 +3179,26 @@
         "bio": ""
       },
       "target_url": "https://x.com/IyXNTgoAgk45598",
-      "event_key": "first:1813812160172302336:profile"
+      "event_key": "first:1813812160172302336:profile",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-10-20T23:20:11.000Z",
+        "verified_at": "2026-12-04T02:32:49.760Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/iyxntgoagk45598/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2112387982296793151",
+          "2112387624870842716",
+          "2112387459992707538"
+        ],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     },
     {
       "job_id": "9f491641-f299-40b6-9bbb-0e68895024aa",

@@ -1298,9 +1298,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-04T14:26:55.590Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796379191561,
+      "next_attempt_at": 1796379370637,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T10:13:10.236Z",
+      "updated_at": "2026-12-04T10:15:10.637Z",
       "identity": {
         "id": "2109561889734995968",
         "handle": "GurukunSaa",
@@ -1309,7 +1309,7 @@
       },
       "target_url": "https://x.com/GurukunSaa",
       "event_key": "first:2109561889734995968:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています"
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
     },
     {
       "job_id": "94227ef2-257e-4fe9-9c23-28c0d714c166",

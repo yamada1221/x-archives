@@ -808,13 +808,13 @@
       "artist_id": "mvrk647ry0wf",
       "registered_handle": "hiropon170207",
       "expected_x_user_id": "838733713743630337",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-10-28T08:26:54.205Z",
       "attempt_count": 1,
       "next_attempt_at": 1796348930142,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-04T01:47:50.142Z",
+      "updated_at": "2026-12-04T01:55:50.189Z",
       "identity": {
         "id": "838733713743630337",
         "handle": "hiropon170207",
@@ -830,7 +830,34 @@
       "receipt_checks": 0,
       "receipt_recovery_started_at": "2026-12-04T01:43:37.000Z",
       "receipt": "https://archive.li/8WUIi",
-      "verification_checks": 0
+      "verification_checks": 0,
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-11-06T10:00:37.000Z",
+        "verified_at": "2026-12-04T01:55:50.189Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/hiropon170207",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2118622581666574583",
+          "2117072562006249724",
+          "2116524809790321079",
+          "2115681419985080322",
+          "2115304926469644319",
+          "2113621634498330636",
+          "2113506433618883020",
+          "2111090462245490750",
+          "2111090159366402254",
+          "2111088358449651934",
+          "2111087780151611612",
+          "2111080072161665369"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "4c19e8f8-7b5b-40cf-9284-a059d093890e",

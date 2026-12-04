@@ -23725,7 +23725,7 @@
     },
     {
       "id": "mx8aorq09kxt",
-      "name": "ntvmiyamoto",
+      "name": "牧俊介",
       "x_account": "ntvmiyamoto",
       "threads_account": "",
       "threads_share_url": "",
@@ -23735,8 +23735,59 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-04",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_normal.jpg",
+      "x_bio": "滝沢敏文監督とは友達だった。\nずいぶん年上だけど。\n何度かご自宅にも遊びに行った。\nアニメ監督は楽しそうだった。\n私が日テレのプロデューサーなら、シティーハンタースペシャルは、滝沢敏文をチーフディレクターで、私自身がプロデュースしたかった。",
+      "x_bio_fetched_at": "2026-12-04T01:24:34.070244+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-04",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-04T01:24:34+00:00",
+        "x_account": "ntvmiyamoto",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=ntvmiyamoto",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/ntvmiyamoto",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://x.com/ntvmiyamoto",
+          "bytes": 157067,
+          "contains_username": true,
+          "screen_name_marker": false,
+          "profile_image_url_count": 7,
+          "profile_image_candidates": [
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_mini.jpg",
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_normal.jpg",
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_bigger.jpg",
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_x96.jpg",
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_reasonably_small.jpg",
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_200x200.jpg",
+            "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_400x400.jpg"
+          ],
+          "meta_keys": [
+            "og:image",
+            "og:title",
+            "twitter:title"
+          ],
+          "og_title_present": true,
+          "og_image_present": true,
+          "twitter_title_present": true,
+          "twitter_image_present": false,
+          "og_title": "Xユーザーの牧俊介（@ntvmiyamoto）さん",
+          "og_image": "https://pbs.twimg.com/profile_images/2120653304292327424/T2CY0cZn_400x400.jpg",
+          "twitter_title": "Xユーザーの牧俊介（@ntvmiyamoto）さん",
+          "twitter_image": ""
+        }
+      }
     }
   ],
   "monitoring_summary": {

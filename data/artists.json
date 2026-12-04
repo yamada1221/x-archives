@@ -14245,7 +14245,34 @@
           "at": "2026-11-12T12:57:00+00:00",
           "reason": "FxTwitter HTTP 404; code=404; message=User is suspended"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Mveil",
+          "target_url": "https://x.com/raymond_supdev",
+          "requested_target_url": "https://x.com/raymond_supdev",
+          "status": "done",
+          "job_id": "64b52533-6ccd-41fc-bc97-959dc6133c54",
+          "event_key": "first:1925187899299127296:profile",
+          "x_user_id": "1925187899299127296",
+          "requested_at": "2026-10-31T14:27:58.245Z",
+          "captured_at": "2026-11-07T12:15:37.000Z",
+          "saved_at": "2026-12-04T01:54:50.181Z",
+          "content_verified_at": "2026-12-04T01:54:50.181Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/Mveil",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/raymond_supdev",
+      "archive_checked_at": "2026-12-04T01:54:50.181Z"
     },
     {
       "id": "mvxjq1h4kb35",

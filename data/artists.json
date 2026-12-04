@@ -2547,9 +2547,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.md/2026.09.06-090751/https://x.com/hakidashi_te/with_replies",
-      "archive_target_url": "https://x.com/hakidashi_te/with_replies",
-      "archive_checked_at": "2026-09-06T09:10:23.242Z",
+      "archive_url": "https://archive.li/9XNKp",
+      "archive_target_url": "https://x.com/hakidashi_te",
+      "archive_checked_at": "2026-12-04T17:28:09.757Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-04T05:22:13+00:00",
@@ -2576,7 +2576,30 @@
       "threads_posts": [],
       "x_bio": "",
       "x_bio_fetched_at": "2026-12-04T05:22:13+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/9XNKp",
+          "target_url": "https://x.com/hakidashi_te",
+          "requested_target_url": "https://x.com/hakidashi_te",
+          "status": "done",
+          "job_id": "0824a2a9-ffea-41c9-bb03-cea47ae04efe",
+          "event_key": "first:1936744121403850753:profile",
+          "x_user_id": "1936744121403850753",
+          "requested_at": "2026-12-04T17:22:11.080Z",
+          "captured_at": "2026-12-04T17:23:48.000Z",
+          "saved_at": "2026-12-04T17:28:09.757Z",
+          "content_verified_at": "2026-12-04T17:28:09.757Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtpwsv29itj8",

@@ -15315,7 +15315,34 @@
           "at": "2026-11-04T12:18:16+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1066854790427103232; screen_name=karako_mori"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/mEGfa",
+          "target_url": "https://x.com/karako_mori",
+          "requested_target_url": "https://x.com/karako_mori",
+          "status": "done",
+          "job_id": "1baeb882-7df5-4e15-8d53-5ec55991a43a",
+          "event_key": "first:1066854790427103232:profile",
+          "x_user_id": "1066854790427103232",
+          "requested_at": "2026-12-04T10:12:11.561Z",
+          "captured_at": "2026-12-04T16:12:01.000Z",
+          "saved_at": "2026-12-04T16:16:09.799Z",
+          "content_verified_at": "2026-12-04T16:16:09.799Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/mEGfa",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/karako_mori",
+      "archive_checked_at": "2026-12-04T16:16:09.799Z"
     },
     {
       "id": "mw1ytofroyy3",

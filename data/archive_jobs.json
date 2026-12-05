@@ -8499,13 +8499,13 @@
       "registered_handle": "talmein",
       "target_kind": "replies",
       "expected_x_user_id": "1499658391060643843",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-08T04:10:34.738Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794784310642,
+      "next_attempt_at": 1796469754682,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T23:10:50.642Z",
+      "updated_at": "2026-12-05T11:21:34.682Z",
       "identity": {
         "id": "1499658391060643843",
         "handle": "talmein",
@@ -8517,7 +8517,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-05T11:18:36.077Z",
       "operation_id": "825ffb7b-96a5-40d2-b321-d4d52ec7af3c",
-      "lease_expires_at": 1796471316077
+      "lease_expires_at": 1796471316077,
+      "receipt": "https://archive.li/BLebS"
     }
   ],
   "reservations": [

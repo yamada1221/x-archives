@@ -25492,6 +25492,21 @@
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2093645694523559936; screen_name=tandmbizmain"
         }
       ]
+    },
+    {
+      "id": "mxaco3w5vkec",
+      "name": "a1aW7CGp17Tguoc",
+      "x_account": "a1aW7CGp17Tguoc",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-05",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

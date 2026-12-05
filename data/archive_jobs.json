@@ -8430,13 +8430,13 @@
       "registered_handle": "hensinsimasen",
       "target_kind": "replies",
       "expected_x_user_id": "1932010345704706048",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-07T22:10:34.107Z",
       "attempt_count": 1,
       "next_attempt_at": 1796469334489,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T11:14:34.489Z",
+      "updated_at": "2026-12-05T11:16:34.998Z",
       "identity": {
         "id": "1932010345704706048",
         "handle": "hensinsimasen",
@@ -8449,7 +8449,28 @@
       "submission_started_at": "2026-12-05T11:11:36.658Z",
       "operation_id": "7c951cd2-7f81-4f11-a048-6cb928553559",
       "lease_expires_at": 1796470896658,
-      "receipt": "https://archive.li/Wf2sN"
+      "receipt": "https://archive.li/Wf2sN",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-09-09T17:12:59.000Z",
+        "verified_at": "2026-12-05T11:16:34.998Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/hensinsimasen/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2097733262798184849",
+          "2097714000670986415",
+          "2097712428897423448",
+          "2097681684137378303",
+          "2097670264108855521"
+        ],
+        "archived_user_id": "1932010345704706048",
+        "reused_existing": true
+      }
     },
     {
       "job_id": "06dd5ece-0171-4242-8057-5e530a333b74",

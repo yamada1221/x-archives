@@ -8425,13 +8425,13 @@
       "registered_handle": "Ub1Bu",
       "target_kind": "replies",
       "expected_x_user_id": "1964267010889777152",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T22:10:34.107Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796468376443,
+      "next_attempt_at": 1796468734419,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T10:59:35.443Z",
+      "updated_at": "2026-12-05T11:04:34.419Z",
       "identity": {
         "id": "1964267010889777152",
         "handle": "Ub1Bu",
@@ -8440,10 +8440,11 @@
       },
       "target_url": "https://x.com/Ub1Bu/with_replies",
       "event_key": "first:1964267010889777152:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-05T11:02:35.525Z",
       "operation_id": "3ed0d8f7-79a3-46ed-a291-154853c05258",
-      "lease_expires_at": 1796470355525
+      "lease_expires_at": 1796470355525,
+      "receipt": "https://archive.li/wip/2G8jp"
     }
   ],
   "reservations": [

@@ -8404,13 +8404,13 @@
       "artist_id": "mtudj7edxeiv",
       "registered_handle": "1m_55cm",
       "expected_x_user_id": "1623263466076405761",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T22:10:34.107Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796467955030,
+      "next_attempt_at": 1796468494438,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T10:22:10.898Z",
+      "updated_at": "2026-12-05T11:00:34.438Z",
       "identity": {
         "id": "1623263466076405761",
         "handle": "1m_55cm",
@@ -8419,10 +8419,11 @@
       },
       "target_url": "https://x.com/1m_55cm",
       "event_key": "first:1623263466076405761:profile",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-05T10:58:36.374Z",
       "operation_id": "1ceb5a1b-8dcd-4517-a7d6-9c8124dad50d",
-      "lease_expires_at": 1796470116374
+      "lease_expires_at": 1796470116374,
+      "receipt": "https://archive.li/wip/6h5Gz"
     }
   ],
   "reservations": [

@@ -7659,9 +7659,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/kOCE6",
-      "archive_target_url": "https://x.com/W6lqBmmZ8U40298/with_replies",
-      "archive_checked_at": "2026-10-02T16:38:40.295Z",
+      "archive_url": "https://archive.li/49MIJ",
+      "archive_target_url": "https://x.com/w6lqbmmz8u40298",
+      "archive_checked_at": "2026-12-05T11:57:34.468Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -7687,7 +7687,30 @@
       ],
       "x_bio": "",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/49MIJ",
+          "target_url": "https://x.com/w6lqbmmz8u40298",
+          "requested_target_url": "https://x.com/W6lqBmmZ8U40298",
+          "status": "done",
+          "job_id": "b8546fc1-1974-49bb-a2af-458ed45e085a",
+          "event_key": "first:1803077479370006528:profile",
+          "x_user_id": "1803077479370006528",
+          "requested_at": "2026-12-05T11:49:37.101Z",
+          "captured_at": "2026-12-05T11:49:50.000Z",
+          "saved_at": "2026-12-05T11:57:34.468Z",
+          "content_verified_at": "2026-12-05T11:57:34.468Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mur6uvwzkbqh",

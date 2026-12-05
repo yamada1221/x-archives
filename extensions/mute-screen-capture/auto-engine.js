@@ -12,6 +12,13 @@
   const MANUAL_RECEIPT_REPLACEMENT_ERRORS = new Set(['保存先の対象URLが一致しません', '保存先の対象アカウントが一致しません',
     '保存先は返信タブです。プロフィールの保存結果を選んでください', '保存先はプロフィールです。返信タブの保存結果を選んでください',
     '保存対象の種類が一致しません']);
+  // Waiting jobs are rescheduled every minute. Those timestamps only matter to
+  // this browser, so pushing them to GitHub would create a commit per minute.
+  const canonical = value => Array.isArray(value) ? value.map(canonical) :
+    value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(k => [k, canonical(value[k])])) : value;
+  const withoutKeys = (job, keys) => { const copy = { ...job }; for (const k of keys) delete copy[k]; return copy; };
+  const sameExcept = (a, b, keys) => JSON.stringify(canonical(withoutKeys(a, keys))) === JSON.stringify(canonical(withoutKeys(b, keys)));
+  const SCHEDULE_ONLY = ['next_attempt_at', 'updated_at'];
   class Engine {
     constructor({ config, store, git, ghost, profile, device, now = Date.now, uuid = () => crypto.randomUUID(), ready = async () => {}, canSubmit = async () => true }) {
       Object.assign(this, { config, store, git, ghost, profile, device, now, uuid, ready, canSubmit });
@@ -119,8 +126,9 @@
     async artists() { return C.validateArtists((await this.git.get(this.config.path)).data); }
     async flush(state) {
       for (const job of state.jobs.filter(j => j.dirty)) {
-        let shared;
+        let shared, scheduleOnly = false;
         try { shared = await this.git.update(JOBS, old => {
+          scheduleOnly = false;
           const d = C.ledger(old), i = d.jobs.findIndex(j => j.job_id === job.job_id), r = d.jobs[i];
           const conflict = reason => {
             const error = Error(reason);
@@ -148,6 +156,7 @@
           // by another executor. Preserve the remote evidence in that case.
           let value = this.publicJob(job);
           if (r?.state === 'succeeded' || remoteProgressed || (r?.receipt && !job.receipt) || (r?.submission_started_at && !job.submission_started_at)) value = r;
+          if (r && value !== r && sameExcept(value, r, SCHEDULE_ONLY)) { scheduleOnly = { updated_at: r.updated_at }; return undefined; }
           if (i < 0) d.jobs.push(value); else d.jobs[i] = value;
           return d;
         }); } catch (error) {
@@ -171,6 +180,13 @@
           }
           throw error;
         }
+        if (scheduleOnly !== false) {
+          // Keep the local retry time, but match the shared updated_at so later
+          // receipt corrections still compare against the GitHub copy.
+          if (scheduleOnly.updated_at === undefined) delete job.updated_at; else job.updated_at = scheduleOnly.updated_at;
+          job.dirty = false;
+          await this.save(state); continue;
+        }
         const saved = shared.jobs.find(j => j.job_id === job.job_id);
         Object.assign(job, saved, { dirty: false });
         delete job.receiptCorrection;
@@ -193,7 +209,11 @@
       const local = new Map(state.jobs.map(j => [j.job_id, j]));
       for (const job of remote.jobs) {
         const cached = local.get(job.job_id);
+        // A retry time that was intentionally kept local must survive the import.
+        const keepSchedule = cached && !cached.dirty && cached.next_attempt_at !== undefined &&
+          sameExcept(this.publicJob(cached), this.publicJob(job), ['next_attempt_at']);
         if (!cached?.dirty) local.set(job.job_id, { ...this.publicJob(job), applied: cached?.applied || false, dirty: false,
+          ...(keepSchedule ? { next_attempt_at: cached.next_attempt_at } : {}),
           ...(cached?.rejectedReceiptCorrections ? { rejectedReceiptCorrections: cached.rejectedReceiptCorrections } : {}) });
       }
       state.jobs = [...local.values()]; state.provider = remote.provider;

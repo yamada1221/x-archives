@@ -30,29 +30,50 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          for attempt in 1 2 3; do
-            echo "Attempt $attempt: sync with latest main"
+          record_checks() {
             git fetch origin main
             git reset --hard origin/main
-
             python scripts/monitor_accounts.py
-
             git add data/artists.json
             if git diff --cached --quiet; then
-              echo "No account state changes to commit."
-              python scripts/monitor_accounts.py --check-health
-              exit 0
+              return 1
             fi
-
             git commit -m "chore: record X account checks"
+          }
+
+          if ! record_checks; then
+            echo "No account state changes to commit."
+            python scripts/monitor_accounts.py --check-health
+            exit 0
+          fi
+
+          # The checks take several minutes, so never repeat them just because
+          # an unrelated file (e.g. data/archive_jobs.json) moved on main.
+          # Replay the single commit onto the latest main instead.
+          reruns=0
+          for attempt in 1 2 3 4 5 6; do
             if git push origin HEAD:main; then
               python scripts/monitor_accounts.py --check-health
               exit 0
             fi
-
-            echo "Push raced with another update; retrying from latest main."
-            sleep $((attempt * 2))
+            echo "Push raced with another update (attempt $attempt); rebasing onto latest main."
+            sleep $((attempt * 3))
+            git fetch origin main
+            if git rebase origin/main; then
+              continue
+            fi
+            git rebase --abort
+            if [ "$reruns" -ge 1 ]; then
+              break
+            fi
+            reruns=$((reruns + 1))
+            echo "data/artists.json changed on main; re-running checks on the latest data."
+            if ! record_checks; then
+              echo "No account state changes remain after re-running checks."
+              python scripts/monitor_accounts.py --check-health
+              exit 0
+            fi
           done
 
-          echo "Failed to push account state updates after 3 attempts."
+          echo "Failed to push account state updates."
           exit 1

@@ -4408,6 +4408,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/6tHmY",
+          "target_url": "https://x.com/ssxxojj9ccq0y2m/with_replies",
+          "requested_target_url": "https://x.com/SsXXOjj9ccQ0Y2m/with_replies",
+          "status": "done",
+          "job_id": "0969b9b1-693d-463c-a9ee-0972550ac12a",
+          "event_key": "first:1330702675877380098:replies",
+          "x_user_id": "1330702675877380098",
+          "requested_at": "2026-12-05T11:41:36.016Z",
+          "captured_at": "2026-09-23T06:38:20.000Z",
+          "saved_at": "2026-12-05T11:47:34.567Z",
+          "content_verified_at": "2026-12-05T11:47:34.567Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

@@ -4005,9 +4005,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.09.20-100108/https://x.com/talmein/with_replies",
-      "archive_target_url": "https://x.com/talmein/with_replies",
-      "archive_checked_at": "2026-09-20T10:04:15.022Z",
+      "archive_url": "https://archive.li/IXvXF",
+      "archive_target_url": "https://x.com/talmein",
+      "archive_checked_at": "2026-12-05T11:20:34.446Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -4034,7 +4034,30 @@
       "threads_posts": [],
       "x_bio": "",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/IXvXF",
+          "target_url": "https://x.com/talmein",
+          "requested_target_url": "https://x.com/talmein",
+          "status": "done",
+          "job_id": "06dd5ece-0171-4242-8057-5e530a333b74",
+          "event_key": "first:1499658391060643843:profile",
+          "x_user_id": "1499658391060643843",
+          "requested_at": "2026-12-05T11:15:35.727Z",
+          "captured_at": "2026-12-05T11:15:56.000Z",
+          "saved_at": "2026-12-05T11:20:34.446Z",
+          "content_verified_at": "2026-12-05T11:20:34.446Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "muc56th3da0j",

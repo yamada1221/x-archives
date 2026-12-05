@@ -8388,9 +8388,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.09-174604/https://x.com/Carbonara_soup/with_replies",
-      "archive_target_url": "https://x.com/Carbonara_soup/with_replies",
-      "archive_checked_at": "2026-10-09T21:16:42.881Z",
+      "archive_url": "https://archive.li/IwRLr",
+      "archive_target_url": "https://x.com/carbonara_soup",
+      "archive_checked_at": "2026-12-05T12:17:34.437Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -8416,7 +8416,30 @@
       ],
       "x_bio": "とあるサブ垢\n外資IT戦士/1児のパパ　来春2人目予定\nMCPサーバー作成中→完成 08/16\n機能拡張中",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/IwRLr",
+          "target_url": "https://x.com/carbonara_soup",
+          "requested_target_url": "https://x.com/Carbonara_soup",
+          "status": "done",
+          "job_id": "9974224c-3afe-4089-98dc-22783895f07c",
+          "event_key": "first:2022368008212271104:profile",
+          "x_user_id": "2022368008212271104",
+          "requested_at": "2026-12-05T12:13:36.130Z",
+          "captured_at": "2026-09-03T12:54:30.000Z",
+          "saved_at": "2026-12-05T12:17:34.437Z",
+          "content_verified_at": "2026-12-05T12:17:34.437Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mv23cj7u9rof",

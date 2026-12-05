@@ -1188,3 +1188,22 @@ test('run-tab recovery binds only one exact target with unambiguous run and url 
   }
 });
 
+
+test('waiting for human confirmation does not push a commit every minute',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);a.advance();await a.run();
+  const original=clone((await a.state()).jobs[0]);let checks=0;
+  a.ghost.reconcile=async()=>{checks++;return{kind:'blocked',block_type:'human'};};a.advance();await a.run();
+  a.docs.get(a.config.path).artists.push({...artist(),id:'two',x_account:'Other',x_user_id:'999'});
+  a.advance();await a.run(true);a.advance();await a.run();a.advance();await a.run();
+  const before=a.calls.writes.filter(k=>k===JOBS).length;checks=0;
+  for(let i=0;i<30;i++){a.advance();await a.run();}
+  assert.equal(a.calls.writes.filter(k=>k===JOBS).length,before,'schedule-only changes must stay local');
+  assert.ok(checks>=4&&checks<=8,`human wait should be rechecked about every 5 minutes, got ${checks}`);
+  const j=(await a.state()).jobs.find(j=>j.job_id===original.job_id);
+  assert.equal(j.access_wait,'human');assert.ok(j.next_attempt_at>a.now()-C.MINUTE*2);
+  assert.equal(a.docs.get(JOBS).jobs.find(r=>r.job_id===original.job_id).updated_at,j.updated_at);
+  a.ghost.reconcile=async()=>({kind:'archive',receipt:'https://archive.li/Ab123'});
+  for(let i=0;i<8;i++){a.advance();await a.run();}
+  const shared=a.docs.get(JOBS).jobs.find(r=>r.job_id===original.job_id);
+  assert.ok(['processing','succeeded'].includes(shared.state));assert.equal(shared.access_wait,undefined);assert.equal(shared.attempt_count,1);
+});

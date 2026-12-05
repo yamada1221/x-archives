@@ -8288,6 +8288,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/l0fN7",
+          "target_url": "https://x.com/shantian468433/with_replies",
+          "requested_target_url": "https://x.com/shantian468433/with_replies",
+          "status": "done",
+          "job_id": "bce4e428-d578-4860-9760-51e302db8108",
+          "event_key": "first:1694313460472098816:replies",
+          "x_user_id": "1694313460472098816",
+          "requested_at": "2026-12-05T12:16:35.790Z",
+          "captured_at": "2026-10-08T08:06:07.000Z",
+          "saved_at": "2026-12-05T12:19:34.804Z",
+          "content_verified_at": "2026-12-05T12:19:34.804Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

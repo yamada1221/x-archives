@@ -8458,6 +8458,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/1HLTB",
+          "target_url": "https://x.com/carbonara_soup/with_replies",
+          "requested_target_url": "https://x.com/Carbonara_soup/with_replies",
+          "status": "done",
+          "job_id": "5067ff6c-3efa-4a7a-ae06-2cec1d3d74a2",
+          "event_key": "first:2022368008212271104:replies",
+          "x_user_id": "2022368008212271104",
+          "requested_at": "2026-12-05T12:40:36.234Z",
+          "captured_at": "2026-10-09T17:46:04.000Z",
+          "saved_at": "2026-12-05T12:45:34.552Z",
+          "content_verified_at": "2026-12-05T12:45:34.552Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

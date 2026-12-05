@@ -8942,9 +8942,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.12-040046/https://x.com/Wp6Block/with_replies",
-      "archive_target_url": "https://x.com/Wp6Block/with_replies",
-      "archive_checked_at": "2026-10-12T04:08:41.744Z",
+      "archive_url": "https://archive.li/SdH5O",
+      "archive_target_url": "https://x.com/wp6block",
+      "archive_checked_at": "2026-12-05T12:52:34.485Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -8970,7 +8970,30 @@
       ],
       "x_bio": "ジャンルレスでおはよとおつかれを不定期で",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/SdH5O",
+          "target_url": "https://x.com/wp6block",
+          "requested_target_url": "https://x.com/Wp6Block",
+          "status": "done",
+          "job_id": "9853c10c-adf7-4296-9758-6d10198cb863",
+          "event_key": "first:1957001430403076096:profile",
+          "x_user_id": "1957001430403076096",
+          "requested_at": "2026-12-05T12:46:36.753Z",
+          "captured_at": "2026-12-05T12:46:51.000Z",
+          "saved_at": "2026-12-05T12:52:34.485Z",
+          "content_verified_at": "2026-12-05T12:52:34.485Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mv4uimrc8bd0",

@@ -1388,29 +1388,6 @@
       "last_error": ""
     },
     {
-      "job_id": "92a1eedd-b01a-48ac-9151-6fa83ed90b8e",
-      "kind": "profile",
-      "artist_id": "mtudj7edxeiv",
-      "registered_handle": "1m_55cm",
-      "expected_x_user_id": "1623263466076405761",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-07T22:10:34.107Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796466190897,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T10:22:10.898Z",
-      "identity": {
-        "id": "1623263466076405761",
-        "handle": "1m_55cm",
-        "name": "隻腕ニキ 3rd stage",
-        "bio": "【確かにこの身体だと不自由な事は沢山ある。 だけど不自由である事と不幸である事はイコールじゃない】"
-      },
-      "target_url": "https://x.com/1m_55cm",
-      "event_key": "first:1623263466076405761:profile",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
-    },
-    {
       "job_id": "7705a691-b527-4b86-93dc-b0692929e08d",
       "kind": "profile",
       "artist_id": "mtudj7edxeiv",
@@ -8420,59 +8397,35 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "92a1eedd-b01a-48ac-9151-6fa83ed90b8e",
+      "kind": "profile",
+      "artist_id": "mtudj7edxeiv",
+      "registered_handle": "1m_55cm",
+      "expected_x_user_id": "1623263466076405761",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-07T22:10:34.107Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796467955030,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-05T10:22:10.898Z",
+      "identity": {
+        "id": "1623263466076405761",
+        "handle": "1m_55cm",
+        "name": "隻腕ニキ 3rd stage",
+        "bio": "【確かにこの身体だと不自由な事は沢山ある。 だけど不自由である事と不幸である事はイコールじゃない】"
+      },
+      "target_url": "https://x.com/1m_55cm",
+      "event_key": "first:1623263466076405761:profile",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "submission_started_at": "2026-12-05T10:58:36.374Z",
+      "operation_id": "1ceb5a1b-8dcd-4517-a7d6-9c8124dad50d",
+      "lease_expires_at": 1796470116374
     }
   ],
   "reservations": [
-    {
-      "job_id": "61c26a3b-08fc-461c-9574-78828257fa5f",
-      "at": 1796351631796,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "959204e2-a3d7-471e-b596-c46b394763f9",
-      "at": 1796351811126,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f71f85d5-1e4e-4c6b-a56f-1aff009a95d6",
-      "at": 1796352051661,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f856b396-0c84-4924-bc96-9aac8b1745f4",
-      "at": 1796352231270,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "306bc699-9dcd-436a-9c75-a0d844c6ffc6",
-      "at": 1796352411513,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "c58abef8-257e-4268-9214-a49a7004cd54",
-      "at": 1796352831582,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "fe95fedb-0b70-42f2-bdd8-50fec8549b4e",
-      "at": 1796352892118,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4054d297-14c9-45fa-94a1-68d1284d0bbb",
-      "at": 1796353251645,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "cd6259c4-0b86-4b9e-9aea-125f9528b500",
-      "at": 1796353491791,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "1baeb882-7df5-4e15-8d53-5ec55991a43a",
-      "at": 1796379131561,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
     {
       "job_id": "d19b7ddc-eb29-443d-be1d-284e9f4b1a9e",
       "at": 1796400910788,
@@ -8611,6 +8564,11 @@
     {
       "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",
       "at": 1796407991591,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "92a1eedd-b01a-48ac-9151-6fa83ed90b8e",
+      "at": 1796468316374,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

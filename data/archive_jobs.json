@@ -1516,29 +1516,6 @@
       "last_error": ""
     },
     {
-      "job_id": "15146544-3794-45d1-bf39-bc07bb745387",
-      "kind": "profile",
-      "artist_id": "mv3phym4dyv0",
-      "registered_handle": "kabuheiwy",
-      "expected_x_user_id": "2057192587740766208",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-09T04:10:34.243Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794785990618,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T23:38:50.618Z",
-      "identity": {
-        "id": "2057192587740766208",
-        "handle": "kabuheiwy",
-        "name": "kabuhei",
-        "bio": "万国の労働者よ、団結せよ"
-      },
-      "target_url": "https://x.com/kabuheiwy",
-      "event_key": "first:2057192587740766208:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "2f2e821e-5655-4969-a68a-f11c59f15e59",
       "kind": "profile",
       "artist_id": "mv3phym4dyv0",
@@ -8781,6 +8758,32 @@
         "archived_user_id": "",
         "reused_existing": true
       }
+    },
+    {
+      "job_id": "15146544-3794-45d1-bf39-bc07bb745387",
+      "kind": "profile",
+      "artist_id": "mv3phym4dyv0",
+      "registered_handle": "kabuheiwy",
+      "expected_x_user_id": "2057192587740766208",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-09T04:10:34.243Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794785990618,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T23:38:50.618Z",
+      "identity": {
+        "id": "2057192587740766208",
+        "handle": "kabuheiwy",
+        "name": "kabuhei",
+        "bio": "万国の労働者よ、団結せよ"
+      },
+      "target_url": "https://x.com/kabuheiwy",
+      "event_key": "first:2057192587740766208:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-05T12:20:36.252Z",
+      "operation_id": "4dacc703-b2f5-4dbb-b524-75e07eb9bfd1",
+      "lease_expires_at": 1796475036252
     }
   ],
   "reservations": [
@@ -9002,6 +9005,11 @@
     {
       "job_id": "bce4e428-d578-4860-9760-51e302db8108",
       "at": 1796472995790,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "15146544-3794-45d1-bf39-bc07bb745387",
+      "at": 1796473236252,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

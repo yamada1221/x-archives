@@ -8583,13 +8583,13 @@
       "registered_handle": "bbnbbb000",
       "target_kind": "replies",
       "expected_x_user_id": "1705957280448184320",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-08T10:10:34.726Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796470417431,
+      "next_attempt_at": 1796470894963,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T11:33:36.431Z",
+      "updated_at": "2026-12-05T11:40:34.963Z",
       "identity": {
         "id": "1705957280448184320",
         "handle": "bbnbbb000",
@@ -8598,10 +8598,11 @@
       },
       "target_url": "https://x.com/bbnbbb000/with_replies",
       "event_key": "first:1705957280448184320:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-05T11:38:36.037Z",
       "operation_id": "8c2c5917-b674-4317-81f3-f61a02dca79b",
-      "lease_expires_at": 1796472516037
+      "lease_expires_at": 1796472516037,
+      "receipt": "https://archive.li/DleEw"
     }
   ],
   "reservations": [

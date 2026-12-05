@@ -25050,7 +25050,7 @@
     },
     {
       "id": "mxa8e274drm2",
-      "name": "tandmbizmain",
+      "name": "T&Mとことこちゃん@個人開発・純粋種",
       "x_account": "tandmbizmain",
       "threads_account": "",
       "threads_share_url": "",
@@ -25060,8 +25060,31 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-05",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2101881359493210112/tx2h5BV__normal.jpg",
+      "x_bio": "1人でAIやUNITYなどを使わずにiOS通信対戦ゲーム150個作って世界一の純粋種ゲーム開発者。現在は25%の実力で開発中。最高傑作は、とことこなっちゃん3。タッチだけで移動・回転・攻撃の画期的技術。年収1000億円を目指してる。収益は貧困層に分配。ゲーム会社を設立予定。永世AI反対派。日本の柱になる。(´⊙ω⊙`)",
+      "x_bio_fetched_at": "2026-12-05T09:50:05.828952+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-05",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-05T09:50:05+00:00",
+        "x_account": "tandmbizmain",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=tandmbizmain",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/tandmbizmain",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

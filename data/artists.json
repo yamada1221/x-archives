@@ -8585,12 +8585,35 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.11-105542/https://x.com/kabuheiwy/with_replies",
-      "archive_target_url": "https://x.com/kabuheiwy/with_replies",
-      "archive_checked_at": "2026-10-11T10:58:52.003Z",
+      "archive_url": "https://archive.li/Dyro0",
+      "archive_target_url": "https://x.com/kabuheiwy",
+      "archive_checked_at": "2026-12-05T12:25:34.833Z",
       "x_bio": "万国の労働者よ、団結せよ",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Dyro0",
+          "target_url": "https://x.com/kabuheiwy",
+          "requested_target_url": "https://x.com/kabuheiwy",
+          "status": "done",
+          "job_id": "15146544-3794-45d1-bf39-bc07bb745387",
+          "event_key": "first:2057192587740766208:profile",
+          "x_user_id": "2057192587740766208",
+          "requested_at": "2026-12-05T12:20:36.252Z",
+          "captured_at": "2026-09-22T02:12:14.000Z",
+          "saved_at": "2026-12-05T12:25:34.833Z",
+          "content_verified_at": "2026-12-05T12:25:34.833Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mv3vewnis3r9",

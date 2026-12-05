@@ -8239,9 +8239,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.08-080607/https://x.com/shantian468433/with_replies",
-      "archive_target_url": "https://x.com/shantian468433/with_replies",
-      "archive_checked_at": "2026-10-08T08:09:40.868Z",
+      "archive_url": "https://archive.li/qztNU",
+      "archive_target_url": "https://x.com/shantian468433",
+      "archive_checked_at": "2026-12-05T12:12:34.600Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -8267,7 +8267,30 @@
       ],
       "x_bio": "ブラジリアンイタリアンジャポネーゼ隣人愛革命家詩は読まれないという風潮に逆らった本物の詩人井筒俊彦河島英昭角田柳作斎藤喜博関根正雄中村元田中美知太郎先生ブラジル音楽ロシア文学HIPHOPBEATLESSPURSWEMBYこども赤子の魂を愛するドパガキ作曲家レジ三浪ニートうつ病ぬい活古代哲学宗教39歳",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/qztNU",
+          "target_url": "https://x.com/shantian468433",
+          "requested_target_url": "https://x.com/shantian468433",
+          "status": "done",
+          "job_id": "333dabc3-fa9c-4adc-805f-87720f23451d",
+          "event_key": "first:1694313460472098816:profile",
+          "x_user_id": "1694313460472098816",
+          "requested_at": "2026-12-05T12:08:37.279Z",
+          "captured_at": "2026-10-27T22:38:17.000Z",
+          "saved_at": "2026-12-05T12:12:34.600Z",
+          "content_verified_at": "2026-12-05T12:12:34.600Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "muzl7zbxu5vd",

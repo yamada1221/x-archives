@@ -4055,6 +4055,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/BLebS",
+          "target_url": "https://x.com/talmein/with_replies",
+          "requested_target_url": "https://x.com/talmein/with_replies",
+          "status": "done",
+          "job_id": "416af2e3-82f2-4177-8faa-7f017bad8396",
+          "event_key": "first:1499658391060643843:replies",
+          "x_user_id": "1499658391060643843",
+          "requested_at": "2026-12-05T11:18:36.077Z",
+          "captured_at": "2026-09-20T10:01:08.000Z",
+          "saved_at": "2026-12-05T11:23:34.432Z",
+          "content_verified_at": "2026-12-05T11:23:34.432Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

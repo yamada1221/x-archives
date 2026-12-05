@@ -1469,29 +1469,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "333dabc3-fa9c-4adc-805f-87720f23451d",
-      "kind": "profile",
-      "artist_id": "muz937qgdyxp",
-      "registered_handle": "shantian468433",
-      "expected_x_user_id": "1694313460472098816",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-08T22:10:34.523Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794785630539,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T23:32:50.539Z",
-      "identity": {
-        "id": "1694313460472098816",
-        "handle": "shantian468433",
-        "name": "山田洲作/自民党は徴兵政党‼️ 寒くなった風邪に気をつけてな。月曜日は山田洲作が必要‼️",
-        "bio": "ブラジリアンイタリアンジャポネーゼ隣人愛革命家詩は読まれないという風潮に逆らった本物の詩人井筒俊彦河島英昭角田柳作斎藤喜博関根正雄中村元田中美知太郎先生ブラジル音楽ロシア文学HIPHOPBEATLESSPURSWEMBYこども赤子の魂を愛するドパガキ作曲家レジ三浪ニートうつ病ぬい活古代哲学宗教39歳"
-      },
-      "target_url": "https://x.com/shantian468433",
-      "event_key": "first:1694313460472098816:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "bce4e428-d578-4860-9760-51e302db8108",
       "kind": "profile",
       "artist_id": "muz937qgdyxp",
@@ -8711,6 +8688,32 @@
         "archived_user_id": "1272142935866261504",
         "reused_existing": true
       }
+    },
+    {
+      "job_id": "333dabc3-fa9c-4adc-805f-87720f23451d",
+      "kind": "profile",
+      "artist_id": "muz937qgdyxp",
+      "registered_handle": "shantian468433",
+      "expected_x_user_id": "1694313460472098816",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-08T22:10:34.523Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794785630539,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T23:32:50.539Z",
+      "identity": {
+        "id": "1694313460472098816",
+        "handle": "shantian468433",
+        "name": "山田洲作/自民党は徴兵政党‼️ 寒くなった風邪に気をつけてな。月曜日は山田洲作が必要‼️",
+        "bio": "ブラジリアンイタリアンジャポネーゼ隣人愛革命家詩は読まれないという風潮に逆らった本物の詩人井筒俊彦河島英昭角田柳作斎藤喜博関根正雄中村元田中美知太郎先生ブラジル音楽ロシア文学HIPHOPBEATLESSPURSWEMBYこども赤子の魂を愛するドパガキ作曲家レジ三浪ニートうつ病ぬい活古代哲学宗教39歳"
+      },
+      "target_url": "https://x.com/shantian468433",
+      "event_key": "first:1694313460472098816:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-05T12:08:37.279Z",
+      "operation_id": "92aeb5e1-c9b1-4453-942c-d61a2c9a0568",
+      "lease_expires_at": 1796474317279
     }
   ],
   "reservations": [
@@ -8917,6 +8920,11 @@
     {
       "job_id": "bba0f2da-ec52-4512-ac01-6959c5e16623",
       "at": 1796472035881,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "333dabc3-fa9c-4adc-805f-87720f23451d",
+      "at": 1796472517279,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

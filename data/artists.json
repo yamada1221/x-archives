@@ -3481,9 +3481,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.md/2026.09.09-170815/https://x.com/hensinsimasen",
-      "archive_target_url": "https://x.com/hensinsimasen/with_replies",
-      "archive_checked_at": "2026-09-09T17:12:31.315Z",
+      "archive_url": "https://archive.li/aEKta",
+      "archive_target_url": "https://x.com/hensinsimasen",
+      "archive_checked_at": "2026-12-05T10:56:34.523Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -3510,7 +3510,30 @@
       "threads_posts": [],
       "x_bio": "- 旧帝卒上場大手持家50坪\n- 話し合えば分かり合えると思う事が1番の時間の無駄\n- 常に誰かを攻撃や否定しないと気が済まない人ネタにマジレスする人はNPD、ASDの特徴と恐ろしく一致します\n- 故に返信する価値のあるリプは少ない",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/aEKta",
+          "target_url": "https://x.com/hensinsimasen",
+          "requested_target_url": "https://x.com/hensinsimasen",
+          "status": "done",
+          "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",
+          "event_key": "first:1932010345704706048:profile",
+          "x_user_id": "1932010345704706048",
+          "requested_at": "2026-12-04T18:13:11.591Z",
+          "captured_at": "2026-12-05T10:49:45.000Z",
+          "saved_at": "2026-12-05T10:56:34.523Z",
+          "content_verified_at": "2026-12-05T10:56:34.523Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mtudj7edxeiv",

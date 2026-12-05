@@ -8719,13 +8719,13 @@
       "artist_id": "mv193q3p8gy7",
       "registered_handle": "Carbonara_soup",
       "expected_x_user_id": "2022368008212271104",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-08T22:10:34.523Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796472577279,
+      "next_attempt_at": 1796472994441,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T12:09:35.407Z",
+      "updated_at": "2026-12-05T12:15:34.441Z",
       "identity": {
         "id": "2022368008212271104",
         "handle": "Carbonara_soup",
@@ -8734,10 +8734,11 @@
       },
       "target_url": "https://x.com/Carbonara_soup",
       "event_key": "first:2022368008212271104:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-05T12:13:36.130Z",
       "operation_id": "095de133-2bd1-4d24-a1c9-101e531d4171",
-      "lease_expires_at": 1796474616130
+      "lease_expires_at": 1796474616130,
+      "receipt": "https://archive.li/IwRLr"
     }
   ],
   "reservations": [

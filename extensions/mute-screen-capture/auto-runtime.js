@@ -104,7 +104,7 @@
     const visibleJobs = state.jobs.filter((j, i) => i >= cutoff || full && C.attention(j));
     return { ok: true, configured: true, enabled: cfg.enabled, ready: cfg.providerReady === C.adapterVersion(cfg.provider), provider: cfg.provider,
       device: full ? id : undefined, nextScanAt: state.nextScanAt, lastRunAt: state.lastRunAt, error: state.lastError,
-      candidates: state.candidateCount || 0,
+      candidates: state.candidateCount || 0, dailyLimit: state.dailyLimit ?? 20,
       reviewCount: full ? state.jobs.filter(C.attention).length : undefined,
       submissionHeld: C.submissionHold(state.jobs, cfg.provider),
       config: full ? { owner: cfg.owner, repo: cfg.repo, path: cfg.path, provider: cfg.provider } : undefined,
@@ -145,6 +145,7 @@
       if (!job) throw Error('確認対象のジョブが見つかりません');
       return { ok: true, candidates: await root.AutoArchiveReceiptPicker.collect(chrome, job) };
     }
+    if (message.type === 'AUTO_SET_LIMIT') { await e.setDailyLimit(message.dailyLimit); return status(true); }
     if (message.type === 'AUTO_CLAIM') { await e.claim(true); return { ok: true }; }
     if (message.type === 'AUTO_TEST') {
       if (!await chrome.permissions.contains({ permissions: ['scripting'], origins: C.origins(e.config.provider) })) throw Error('「接続先を保存」で保存先へのアクセス権限を許可してください');

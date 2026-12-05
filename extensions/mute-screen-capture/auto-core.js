@@ -2,6 +2,11 @@
 (function (root) {
   const MINUTE = 60000, HOUR = 60 * MINUTE, DAY = 24 * HOUR;
   const DEFAULT_PROVIDER = 'archive.today';
+  function dailyLimit(value) {
+    const n = Number(value);
+    if (value === '' || !Number.isInteger(n) || n < 1 || n > 10000) throw Error('保存上限は1〜10000の整数で入力してください');
+    return n;
+  }
   const ARCHIVE_HOSTS = ['archive.li', 'archive.md', 'archive.ph', 'archive.is', 'archive.today', 'archive.vn', 'archive.fo'];
   const ADAPTERS = { 'archive.today': 'archive-today-dom-3', ghostarchive: 'ghostarchive-dom-1' };
   const ADAPTER_VERSION = ADAPTERS[DEFAULT_PROVIDER];
@@ -194,6 +199,6 @@
   }
   const api = { MINUTE, HOUR, DAY, DEFAULT_PROVIDER, ARCHIVE_HOSTS, ADAPTERS, ADAPTER_VERSION, provider, adapterVersion, providerLabel, homeURL, origins,
     LABELS, TERMINAL, UNKNOWN_RECEIPT_ERRORS, attention, jobLabel, submissionHold, norm, handle, config, scope, profileURL, targetURL, targetCovers, repliesTagged, searchTarget, resultURL, resultProvider, processingURL, receiptTransition,
-    eligible, completed, sameAccount, classifyProfile, validateArtists, ledger, verify, applyResult };
+    dailyLimit, eligible, completed, sameAccount, classifyProfile, validateArtists, ledger, verify, applyResult };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.AutoArchiveCore = api;
 })(globalThis);

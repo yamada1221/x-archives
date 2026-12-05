@@ -146,6 +146,21 @@
         const active = a.matches('[aria-selected="true"],[aria-current="page"]') || a.querySelector('[aria-selected="true"],[aria-current="page"]');
         return m && m[1].toLowerCase() === handle && Boolean(active) && !a.closest('article');
       });
+      // Some saved X pages lose every tab's selected state. Require the
+      // matching source URL, title, named replies region and own post body.
+      if (!profile.replies_tab_confirmed && profile.post_ids.length) {
+        const source = original_url.match(/^https:\/\/(?:www\.)?(?:x|twitter)\.com\/([a-z0-9_]{1,15})\/with_replies\/?$/i);
+        const title = document.title.match(/^Replies by .+ \(@([a-z0-9_]{1,15})\) \/ X$/i);
+        const expected = profile.name.replace(/\s+/g, ' ').trim() + '’s replies';
+        const headings = [...content.querySelectorAll('h1[id],h2[id]')].filter(h => !h.closest('article') && h.textContent.replace(/\s+/g, ' ').trim() === expected);
+        const region = [...content.querySelectorAll('[role="region"][aria-labelledby]')].some(r =>
+          headings.some(h => r.getAttribute('aria-labelledby').split(/\s+/).includes(h.id)) &&
+          [...r.querySelectorAll('article a[href]')].some(a => {
+            const post = a.href.match(/https?:\/\/(?:www\.)?(?:x|twitter)\.com\/([a-z0-9_]{1,15})\/status\/(\d+)/i);
+            return post && post[1].toLowerCase() === handle && profile.post_ids.includes(post[2]);
+          }));
+        profile.replies_tab_confirmed = Boolean(source && title && source[1].toLowerCase() === handle && title[1].toLowerCase() === handle && region);
+      }
     }
     return { kind: 'archive', receipt, original_url, captured_at, profile };
   }

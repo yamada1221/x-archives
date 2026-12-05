@@ -3,6 +3,7 @@ const byId = id => document.getElementById(id), message = byId('message');
 const C = globalThis.AutoArchiveCore;
 let latest;
 const receiptDrafts = new Map(), receiptCandidates = new Map();
+const jobFeedback = new Map();
 let jobsRenderKey = '';
 async function send(type, more = {}) {
   const result = await chrome.runtime.sendMessage({ type, ...more });
@@ -11,9 +12,10 @@ async function send(type, more = {}) {
 }
 function render(data) {
   latest = data;
+  if (document.activeElement !== byId('dailyLimit')) byId('dailyLimit').value = data.dailyLimit ?? 20;
   byId('token').required = !data.configured;
   byId('summary').textContent = !data.configured ? 'GitHub接続設定を保存してください。' :
-    `自動保存: ${data.enabled ? '有効' : '停止中'}\n保存先: ${C.providerLabel(data.provider)}（${data.ready ? '本文確認済み' : '接続テストが必要'}）\n未保存候補: ${data.candidates || 0}件\n手動確認が必要: ${data.reviewCount || 0}件` +
+    `自動保存: ${data.enabled ? '有効' : '停止中'}\n保存先: ${C.providerLabel(data.provider)}（${data.ready ? '本文確認済み' : '接続テストが必要'}）\n直近24時間の保存上限: ${data.dailyLimit ?? 20}件\n未保存候補: ${data.candidates || 0}件\n手動確認が必要: ${data.reviewCount || 0}件` +
     (data.submissionHeld ? '\n新規依頼: 保存先の確認が必要な依頼があるため待機中' : '') +
     (data.lastRunAt ? '\n最終実行: ' + new Date(data.lastRunAt).toLocaleString() : '') +
     (data.nextScanAt && data.enabled ? '\n次回走査予定: ' + new Date(data.nextScanAt).toLocaleString() : '') +
@@ -23,7 +25,7 @@ function render(data) {
   const ordered = [...(data.jobs || [])].reverse();
   const shown = byId('reviewOnly').checked ? ordered.filter(needsAttention) :
     [...ordered.filter(needsAttention), ...ordered.filter(j => !needsAttention(j))];
-  const viewKey = JSON.stringify([shown, [...receiptCandidates]]);
+  const viewKey = JSON.stringify([shown, [...receiptCandidates], [...jobFeedback]]);
   if (viewKey === jobsRenderKey) return;
   if (jobs.contains(document.activeElement) && document.activeElement.matches('input[data-job-id]')) return;
   for (const input of jobs.querySelectorAll('input[data-job-id]')) {
@@ -74,18 +76,37 @@ function render(data) {
         box.append(choose);
       }
       box.append(input);
-      const adopt = document.createElement('button'); adopt.textContent = 'この結果の本文を再確認'; adopt.onclick = () => action('AUTO_ADOPT', { job_id: j.job_id, receipt: input.value }); box.append(adopt);
+      const adopt = document.createElement('button'); adopt.type = 'button'; adopt.textContent = 'この結果の本文を再確認';
+      const feedback = document.createElement('div'); feedback.setAttribute('role', 'status'); feedback.setAttribute('aria-live', 'polite');
+      feedback.dataset.feedbackJobId = j.job_id; feedback.textContent = jobFeedback.get(j.job_id) || '';
+      adopt.onclick = () => action('AUTO_ADOPT', { job_id: j.job_id, receipt: input.value.trim() }); box.append(adopt, feedback);
     }
     jobs.append(box);
   }
 }
 async function refresh() { render(await send('AUTO_STATUS')); }
 async function action(type, more) {
-  const buttons = [...document.querySelectorAll('button')]; buttons.forEach(b => b.disabled = true); message.textContent = '処理しています…';
-  try { await send(type, more); await refresh(); message.textContent = '反映しました。保存・確認が必要な処理はバックグラウンドで続きます。'; }
-  catch (e) { message.textContent = e.message; }
+  const report = text => {
+    message.textContent = text;
+    if (more?.job_id) {
+      jobFeedback.set(more.job_id, text);
+      for (const node of document.querySelectorAll('[data-feedback-job-id]')) if (node.dataset.feedbackJobId === more.job_id) node.textContent = text;
+    }
+  };
+  const buttons = [...document.querySelectorAll('button')]; buttons.forEach(b => b.disabled = true); report('処理しています…');
+  try {
+    await send(type, more);
+    report(type === 'AUTO_ADOPT' ? '再確認を受け付けました。結果の読み取りはバックグラウンドで続きます。' : '反映しました。保存・確認が必要な処理はバックグラウンドで続きます。');
+    await refresh();
+  }
+  catch (e) { report(e.message); }
   finally { buttons.forEach(b => b.disabled = false); }
 }
+byId('limitForm').addEventListener('submit', event => {
+  event.preventDefault();
+  try { action('AUTO_SET_LIMIT', { dailyLimit: C.dailyLimit(byId('dailyLimit').value) }); }
+  catch (error) { message.textContent = error.message; }
+});
 byId('connection').addEventListener('submit', async event => {
   event.preventDefault();
   // Call request directly in the user's gesture; never ask a content script to

@@ -115,8 +115,24 @@
         if (old && (old.version !== 1 || old.artists_path !== this.config.path)) throw Error('共通設定のデータファイルが一致しません');
         if (old?.executor_device_id && old.executor_device_id !== this.device && !takeover) throw Error('別のブラウザが実行担当です。「このブラウザへ引き継ぐ」を選んでください');
         return { ...old, version: 1, enabled: old?.enabled !== false, artists_path: this.config.path, provider: this.config.provider,
-          executor_device_id: this.device, daily_limit: 20, interval_ms: C.MINUTE };
+          executor_device_id: this.device, daily_limit: C.dailyLimit(old?.daily_limit ?? 100), interval_ms: C.MINUTE };
       });
+    }
+    async setDailyLimit(value) {
+      const limit = C.dailyLimit(value);
+      const owner = this.uuid();
+      if (!await this.store.acquire(this.key, owner, this.now())) throw Error('処理中です。少し待ってください');
+      try {
+        await this.git.update(CONFIG, old => {
+          if (!old || old.version !== 1 || old.artists_path !== this.config.path) throw Error('共有設定を確認できません');
+          if (old.executor_device_id !== this.device) throw Error('実行担当のブラウザから上限を変更してください');
+          return { ...old, daily_limit: limit };
+        });
+        const state = await this.state();
+        state.dailyLimit = limit;
+        await this.save(state);
+        return limit;
+      } finally { await this.store.release(this.key, owner); }
     }
     async sharedConfig() {
       const v = (await this.git.get(CONFIG, true)).data;
@@ -334,7 +350,7 @@
         return { reason: '保存先の確認が必要な依頼があるため、新規依頼を待機しています', until: now + C.MINUTE };
       }
       const recent = ledger.reservations.filter(item => now - item.at < C.DAY).sort((a, b) => a.at - b.at);
-      const daily = Math.min(20, Number(shared.daily_limit) || 20);
+      const daily = C.dailyLimit(shared.daily_limit ?? 20);
       if (recent.length >= daily) return { reason: '直近24時間の保存依頼上限に達しています', until: Math.min(now + C.MINUTE, recent[recent.length - daily].at + C.DAY) };
       if ((ledger.provider?.name || 'ghostarchive') === selected && ledger.provider?.paused_until > now && !this.structuralRetest(job, ledger)) {
         return { reason: '保存先の自動処理を一時停止しています', until: Math.min(now + C.MINUTE, ledger.provider.paused_until) };
@@ -368,7 +384,7 @@
         if (d.jobs.some(j => j.job_id !== job.job_id && j.event_key === job.event_key && !['canceled', 'skipped'].includes(j.state))) throw Error('同じ対象の保存依頼が既にあります');
         if (C.submissionHold(d.jobs.filter(j => j.job_id !== job.job_id), job.provider || 'ghostarchive')) throw Error('保存先の確認が必要な依頼があるため、新規依頼を待機しています');
         d.reservations = d.reservations.filter(r => now - r.at < C.DAY);
-        const daily = Math.min(20, Number(shared.daily_limit) || 20);
+        const daily = C.dailyLimit(shared.daily_limit ?? 20);
         if (d.reservations.length >= daily) throw Error('直近24時間の保存依頼上限に達しています');
         if ((d.provider?.name || 'ghostarchive') === (job.provider || 'ghostarchive') && d.provider?.paused_until > now) {
           // An explicit connection test can recover a prior structural failure
@@ -408,6 +424,7 @@
         catch (error) { state.lastError = error.message; }
         this.prepareBodyRechecks(state);
         this.prepareReceiptRechecks(state);
+        if (shared) state.dailyLimit = C.dailyLimit(shared.daily_limit ?? 20);
         const executor = shared?.executor_device_id === this.device;
         if (executor && shared.enabled !== false) await this.scan(state, forceScan);
         const job = this.selectJob(state, shared);
@@ -562,8 +579,15 @@
       const owner = this.uuid(); if (!await this.store.acquire(this.key, owner, this.now())) throw Error('処理中です。少し待ってください');
       try {
         const state = await this.state(); const job = state.jobs.find(j => j.job_id === jobId);
-        if (!job || !job.identity || job.state === 'succeeded') throw Error('確認対象のジョブが見つかりません');
+        if (!job) throw Error('確認対象のジョブが見つかりません。設定ページを再読み込みして選び直してください');
+        if (job.state === 'succeeded') throw Error('このジョブはすでに保存済みです。設定ページを再読み込みしてください');
+        if (['canceled', 'skipped'].includes(job.state)) throw Error('中止・対象外のジョブは再確認できません');
         if (C.resultProvider(receipt) !== (job.provider || 'ghostarchive')) throw Error('このジョブと同じ保存先の結果URLを入力してください');
+        if (!job.identity) {
+          const artist = await this.currentArtist(job);
+          if (!C.sameAccount(artist, job)) throw Error('登録の削除・対象変更を確認しました。対象アカウントを確認してください');
+          await this.identity(job, artist);
+        }
         if (job.receipt && receipt !== job.receipt) {
           const correctingMismatch = job.state === 'needs_review' && MANUAL_RECEIPT_REPLACEMENT_ERRORS.has(job.last_error);
           if (!C.receiptTransition(job.receipt, receipt)) {

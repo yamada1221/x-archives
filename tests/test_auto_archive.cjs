@@ -539,19 +539,20 @@ test('a corrected receipt still fails full account and numeric-ID verification',
 test('manual receipt replacement is unavailable outside target-mismatch review or across providers',async()=>{
   const mismatch='保存先は返信タブです。プロフィールの保存結果を選んでください';
   const cases=[
-    {state:'succeeded',last_error:mismatch},{state:'processing',last_error:mismatch},{state:'verifying',last_error:mismatch},
+    {state:'succeeded',last_error:mismatch,error:/すでに保存済み/},
+    {state:'processing',last_error:mismatch},{state:'verifying',last_error:mismatch},
     {last_error:'本文から同じアカウントだと確認する証拠が不足しています'},
     {last_error:'プロフィール本文・対象ハンドルを確認できません'},
     {last_error:'保存本文の数値IDが別のアカウントです'},
     {last_error:'保存先の対象URLを確認できません'},
     {last_error:'保存先で人間確認・アクセス制限が必要です'},
-    {last_error:mismatch,newReceipt:'https://ghostarchive.org/archive/Pro01'}
+    {last_error:mismatch,newReceipt:'https://ghostarchive.org/archive/Pro01',error:/同じ保存先/}
   ];
-  for(const {newReceipt='https://archive.li/Pro01',...changes} of cases){
+  for(const {newReceipt='https://archive.li/Pro01',error=/変更できません/,...changes} of cases){
     const a=setup([artist()],'archive.today');a.config.enabled=false;
     const old=await seedBodyFailure(a,{receipt:'https://archive.li/Rep01',...changes});
     const before=await a.state();
-    await assert.rejects(a.engine.adopt(old.job_id,newReceipt),/確認対象|変更できません|同じ保存先/);
+    await assert.rejects(a.engine.adopt(old.job_id,newReceipt),error);
     assert.deepEqual(await a.state(),before);assert.equal(a.calls.writes.length,0);
     assert.equal(a.calls.post,0);assert.equal(a.calls.opened,0);
   }

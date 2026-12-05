@@ -8343,13 +8343,13 @@
       "registered_handle": "heeeeeentttt",
       "target_kind": "replies",
       "expected_x_user_id": "1730983811310305280",
-      "state": "submission_unknown",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-07T22:10:34.107Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796466309976,
+      "next_attempt_at": 1796468014585,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T10:20:09.976Z",
+      "updated_at": "2026-12-05T10:52:34.585Z",
       "identity": {
         "id": "1730983811310305280",
         "handle": "heeeeeentttt",
@@ -8358,11 +8358,11 @@
       },
       "target_url": "https://x.com/heeeeeentttt/with_replies",
       "event_key": "first:1730983811310305280:replies",
-      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
+      "last_error": "",
       "submission_started_at": "2026-12-04T18:12:10.844Z",
       "operation_id": "78711638-6ba1-4e63-b6cc-10a88ba3f369",
       "lease_expires_at": 1796409730844,
-      "access_wait": "human"
+      "receipt": "https://archive.li/c2NyU"
     },
     {
       "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",

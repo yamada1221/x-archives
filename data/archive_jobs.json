@@ -8765,13 +8765,13 @@
       "artist_id": "mv3phym4dyv0",
       "registered_handle": "kabuheiwy",
       "expected_x_user_id": "2057192587740766208",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T04:10:34.243Z",
       "attempt_count": 1,
       "next_attempt_at": 1796473474694,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T12:23:34.694Z",
+      "updated_at": "2026-12-05T12:25:34.833Z",
       "identity": {
         "id": "2057192587740766208",
         "handle": "kabuheiwy",
@@ -8784,7 +8784,29 @@
       "submission_started_at": "2026-12-05T12:20:36.252Z",
       "operation_id": "4dacc703-b2f5-4dbb-b524-75e07eb9bfd1",
       "lease_expires_at": 1796475036252,
-      "receipt": "https://archive.li/Dyro0"
+      "receipt": "https://archive.li/Dyro0",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-09-22T02:12:14.000Z",
+        "verified_at": "2026-12-05T12:25:34.833Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/kabuheiwy",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2101985112036635053",
+          "2101938080110481411",
+          "2101893076554055838",
+          "2101893537193496576",
+          "2101891207605690382",
+          "2101889321188176307",
+          "2101720479732244609"
+        ],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

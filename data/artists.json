@@ -8497,9 +8497,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.10-074846/https://x.com/hh__1020/with_replies",
-      "archive_target_url": "https://x.com/hh__1020/with_replies",
-      "archive_checked_at": "2026-10-10T07:50:45.952Z",
+      "archive_url": "https://archive.li/Y0brf",
+      "archive_target_url": "https://x.com/hh__1020",
+      "archive_checked_at": "2026-12-05T12:34:34.833Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T10:17:48+00:00",
@@ -8525,7 +8525,30 @@
       ],
       "x_bio": "@_Ayakaking",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Y0brf",
+          "target_url": "https://x.com/hh__1020",
+          "requested_target_url": "https://x.com/HH__1020",
+          "status": "done",
+          "job_id": "27404f71-a38c-4b90-9c84-dcd7a139d0f7",
+          "event_key": "first:1255051467796262915:profile",
+          "x_user_id": "1255051467796262915",
+          "requested_at": "2026-12-05T12:30:36.533Z",
+          "captured_at": "2026-12-05T12:30:57.000Z",
+          "saved_at": "2026-12-05T12:34:34.833Z",
+          "content_verified_at": "2026-12-05T12:34:34.833Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mv3phym4dyv0",

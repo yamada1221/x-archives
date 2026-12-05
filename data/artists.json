@@ -25495,7 +25495,7 @@
     },
     {
       "id": "mxaco3w5vkec",
-      "name": "a1aW7CGp17Tguoc",
+      "name": "月の狼",
       "x_account": "a1aW7CGp17Tguoc",
       "threads_account": "",
       "threads_share_url": "",
@@ -25505,8 +25505,31 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-05",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1509974462309232641/tLcwM98d_normal.jpg",
+      "x_bio": "こどくな狼",
+      "x_bio_fetched_at": "2026-12-05T11:50:05.751105+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-05",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-05T11:50:05+00:00",
+        "x_account": "a1aW7CGp17Tguoc",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=a1aW7CGp17Tguoc",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/a1aW7CGp17Tguoc",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

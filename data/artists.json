@@ -8158,7 +8158,30 @@
       ],
       "x_bio": "殴っても傷まない透明な拳👊👊👊",
       "x_bio_fetched_at": "2026-12-05T10:17:48+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Aznc3",
+          "target_url": "https://x.com/eo3beg1pfmcdrfm/with_replies",
+          "requested_target_url": "https://x.com/Eo3BEg1pfmcdrfm/with_replies",
+          "status": "done",
+          "job_id": "bba0f2da-ec52-4512-ac01-6959c5e16623",
+          "event_key": "first:1272142935866261504:replies",
+          "x_user_id": "1272142935866261504",
+          "requested_at": "2026-12-05T12:00:35.881Z",
+          "captured_at": "2026-10-08T06:16:39.000Z",
+          "saved_at": "2026-12-05T12:05:34.470Z",
+          "content_verified_at": "2026-12-05T12:05:34.470Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ]
     },
     {
       "id": "muz937qgdyxp",

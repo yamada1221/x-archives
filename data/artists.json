@@ -3552,6 +3552,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Wf2sN",
+          "target_url": "https://x.com/hensinsimasen/with_replies",
+          "requested_target_url": "https://x.com/hensinsimasen/with_replies",
+          "status": "done",
+          "job_id": "eb7ebec1-679b-41e7-8dff-2adaf7f7d7ec",
+          "event_key": "first:1932010345704706048:replies",
+          "x_user_id": "1932010345704706048",
+          "requested_at": "2026-12-05T11:11:36.658Z",
+          "captured_at": "2026-09-09T17:12:59.000Z",
+          "saved_at": "2026-12-05T11:16:34.998Z",
+          "content_verified_at": "2026-12-05T11:16:34.998Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

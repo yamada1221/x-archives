@@ -8454,13 +8454,13 @@
       "artist_id": "mu9nb1hjfws2",
       "registered_handle": "talmein",
       "expected_x_user_id": "1499658391060643843",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-08T04:10:34.738Z",
       "attempt_count": 1,
       "next_attempt_at": 1796469514885,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T11:17:34.885Z",
+      "updated_at": "2026-12-05T11:20:34.446Z",
       "identity": {
         "id": "1499658391060643843",
         "handle": "talmein",
@@ -8473,7 +8473,24 @@
       "submission_started_at": "2026-12-05T11:15:35.727Z",
       "operation_id": "c4e554d9-0458-4d23-a7e2-fdfab11cf775",
       "lease_expires_at": 1796471135727,
-      "receipt": "https://archive.li/wip/IXvXF"
+      "receipt": "https://archive.li/IXvXF",
+      "receipt_history": [
+        "https://archive.li/wip/IXvXF"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-05T11:15:56.000Z",
+        "verified_at": "2026-12-05T11:20:34.446Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/talmein",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "416af2e3-82f2-4177-8faa-7f017bad8396",

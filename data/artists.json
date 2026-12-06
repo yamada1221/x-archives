@@ -16950,18 +16950,31 @@
       ],
       "archives": [
         {
-          "url": "https://archive.li/oZX1U",
           "provider": "archive.today",
-          "status": "pending",
-          "target_url": "https://x.com/GurukunSaa",
-          "saved_at": "2026-12-06T07:45:25.391Z"
+          "url": "https://archive.li/oZX1U",
+          "target_url": "https://x.com/gurukunsaa",
+          "requested_target_url": "https://x.com/GurukunSaa",
+          "status": "done",
+          "job_id": "d19b7ddc-eb29-443d-be1d-284e9f4b1a9e",
+          "event_key": "first:2109561889734995968:profile",
+          "x_user_id": "2109561889734995968",
+          "requested_at": "2026-12-04T16:15:10.788Z",
+          "captured_at": "2026-12-06T06:06:38.000Z",
+          "saved_at": "2026-12-06T14:18:12.955Z",
+          "content_verified_at": "2026-12-06T14:18:12.955Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
-      "archive_status": "pending",
+      "archive_status": "done",
       "archive_url": "https://archive.li/oZX1U",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/GurukunSaa",
-      "archive_checked_at": "2026-12-06T07:45:25.391Z"
+      "archive_target_url": "https://x.com/gurukunsaa",
+      "archive_checked_at": "2026-12-06T14:18:12.955Z"
     },
     {
       "id": "mw2qs08k0ujt",

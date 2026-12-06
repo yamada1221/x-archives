@@ -1431,16 +1431,15 @@
       "registered_handle": "bot164736",
       "target_kind": "replies",
       "expected_x_user_id": "1900933923896782849",
-      "state": "retry_wait",
+      "state": "skipped",
       "provider": "archive.today",
       "created_at": "2026-11-08T16:10:34.245Z",
       "attempt_count": 0,
       "next_attempt_at": 1794770333149,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T18:18:53.149Z",
+      "updated_at": "2026-12-06T15:10:53.573Z",
       "preflight_failures": 1,
-      "last_error": "プロフィール取得は判定不能です",
-      "resume_state": "queued"
+      "last_error": "Xアカウントの凍結・削除を確認したため、新しく保存できず対象外にしました"
     },
     {
       "job_id": "d3c2662c-30a2-43c8-bae6-f09bf7dac0df",

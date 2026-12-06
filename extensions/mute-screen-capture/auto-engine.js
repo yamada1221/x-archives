@@ -262,6 +262,17 @@
         this.put(state, j); await this.ghost.close(j).catch(() => {});
       }
       const data = await this.artists();
+      // Set aside unsent requests (including ones waiting to retry or for review)
+      // as soon as the account is confirmed suspended with nothing saved, instead
+      // of leaving them in line until their turn.
+      const byId = new Map(data.artists.map(a => [a.id, a]));
+      for (const j of state.jobs.filter(j => j.kind !== 'connection_test' && !j.receipt && !j.submission_started_at &&
+        (!C.TERMINAL.has(j.state) || j.state === 'needs_review'))) {
+        const a = byId.get(j.artist_id);
+        if (!a || !C.suspendedUnsaved(a) || !C.sameAccount(a, j)) continue;
+        j.state = 'skipped'; j.last_error = 'Xアカウントの凍結を確認し、保存済みの記録もないため対象外にしました';
+        delete j.resume_state; this.put(state, j); await this.ghost.close(j).catch(() => {});
+      }
       let added = 0;
       for (const a of data.artists) {
         if (added >= 5) break;

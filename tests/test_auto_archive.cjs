@@ -1246,3 +1246,15 @@ test('files over 1 MB are read through the Git blob API with the same version',a
   assert.equal(got.sha,sha);assert.deepEqual(got.data,data);
   assert.ok(urls[1].endsWith('/git/blobs/'+sha),urls[1]);
 });
+test('waiting, retrying and review requests of a suspended account are set aside at the next scan',async()=>{
+  const rows=[artist(),{...artist(),id:'two',x_account:'Two',x_user_id:'222'},{...artist(),id:'three',x_account:'Three',x_user_id:'333'}];
+  const a=setup(rows,'archive.today');await a.run(true);
+  const s=await a.state();const [one,two,three]=['one','two','three'].map(id=>s.jobs.find(j=>j.artist_id===id));
+  two.state='retry_wait';two.resume_state='queued';two.next_attempt_at=a.now()+6*C.HOUR;three.state='needs_review';
+  await a.engine.store.set(a.engine.key,s);
+  for(const r of a.docs.get(a.config.path).artists)r.monitoring=suspendedMonitoring;
+  a.advance(6*C.HOUR+C.MINUTE);await a.run(true);
+  const after=(await a.state()).jobs;
+  for(const id of ['one','two','three'])assert.equal(after.find(j=>j.artist_id===id).state,'skipped',id);
+  assert.equal(a.calls.post,0);
+});

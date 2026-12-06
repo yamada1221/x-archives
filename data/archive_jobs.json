@@ -1617,30 +1617,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "b82158f6-63f5-4f3b-b428-39712e74c5d7",
-      "kind": "profile",
-      "artist_id": "mvxp2vv39fcn",
-      "registered_handle": "ur11ur11",
-      "target_kind": "replies",
-      "expected_x_user_id": "1924838520847466496",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-11T04:10:35.296Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796570865794,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T15:27:44.794Z",
-      "identity": {
-        "id": "1924838520847466496",
-        "handle": "ur11ur11",
-        "name": "ゆゆゆ",
-        "bio": ""
-      },
-      "target_url": "https://x.com/ur11ur11/with_replies",
-      "event_key": "first:1924838520847466496:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "e43d32a0-d914-4134-8bab-5811d9891df7",
       "kind": "profile",
       "artist_id": "mvxuaz0kunbm",
@@ -9694,6 +9670,33 @@
       "operation_id": "b5aacf92-df3e-4580-8f86-cde4f407f7e8",
       "lease_expires_at": 1796572605595,
       "receipt": "https://archive.li/CVDet"
+    },
+    {
+      "job_id": "b82158f6-63f5-4f3b-b428-39712e74c5d7",
+      "kind": "profile",
+      "artist_id": "mvxp2vv39fcn",
+      "registered_handle": "ur11ur11",
+      "target_kind": "replies",
+      "expected_x_user_id": "1924838520847466496",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-11T04:10:35.296Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796570865794,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T15:27:44.794Z",
+      "identity": {
+        "id": "1924838520847466496",
+        "handle": "ur11ur11",
+        "name": "ゆゆゆ",
+        "bio": ""
+      },
+      "target_url": "https://x.com/ur11ur11/with_replies",
+      "event_key": "first:1924838520847466496:replies",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T15:30:42.217Z",
+      "operation_id": "4f59e197-80db-4046-ad6e-4d6db2c7a6fc",
+      "lease_expires_at": 1796572842217
     }
   ],
   "reservations": [
@@ -9845,6 +9848,11 @@
     {
       "job_id": "cfda9e2b-f846-4855-ae55-a514680b46d9",
       "at": 1796570805595,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "b82158f6-63f5-4f3b-b428-39712e74c5d7",
+      "at": 1796571042217,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

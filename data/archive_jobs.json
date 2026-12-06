@@ -9027,13 +9027,13 @@
       "registered_handle": "heartcakra7",
       "target_kind": "replies",
       "expected_x_user_id": "957308479303073792",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T10:10:34.775Z",
       "attempt_count": 1,
       "next_attempt_at": 1796537386512,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:08:46.512Z",
+      "updated_at": "2026-12-06T06:09:47.105Z",
       "identity": {
         "id": "957308479303073792",
         "handle": "heartcakra7",
@@ -9046,7 +9046,28 @@
       "submission_started_at": "2026-12-06T06:06:48.613Z",
       "operation_id": "0badd9e4-ecf8-4fbf-9f85-1eda96007344",
       "lease_expires_at": 1796539008613,
-      "receipt": "https://archive.li/jKjZ2"
+      "receipt": "https://archive.li/jKjZ2",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-10-12T09:33:19.000Z",
+        "verified_at": "2026-12-06T06:09:47.105Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/heartcakra7/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2109568512075383011",
+          "2109565390687010976",
+          "2109562774821232737",
+          "2109562228903199216",
+          "2109561498108567985"
+        ],
+        "archived_user_id": "957308479303073792",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

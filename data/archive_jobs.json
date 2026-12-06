@@ -6176,13 +6176,13 @@
       "artist_id": "mw1z42tk0odi",
       "registered_handle": "GurukunSaa",
       "expected_x_user_id": "2109561889734995968",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-04T14:26:55.590Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796566548119,
+      "next_attempt_at": 1796566611681,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T14:15:48.119Z",
+      "updated_at": "2026-12-06T14:18:12.955Z",
       "identity": {
         "id": "2109561889734995968",
         "handle": "GurukunSaa",
@@ -6191,7 +6191,7 @@
       },
       "target_url": "https://x.com/GurukunSaa",
       "event_key": "first:2109561889734995968:profile",
-      "last_error": "プロフィール本文・対象ハンドルを確認できません",
+      "last_error": "",
       "submission_started_at": "2026-12-04T16:15:10.788Z",
       "operation_id": "81de159a-9785-43e7-b647-e0f4619922cb",
       "lease_expires_at": 1796402710788,
@@ -6200,7 +6200,28 @@
       "receipt_recovery_started_at": "2026-12-06T14:15:48.119Z",
       "receipt_history": [
         "https://archive.li/ZtnBb"
-      ]
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T06:06:38.000Z",
+        "verified_at": "2026-12-06T14:18:12.955Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/gurukunsaa",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2129416586041970821",
+          "2129409652916171221",
+          "2129416930146828781",
+          "2129252198555255260",
+          "2129246421736198292",
+          "2129153628141461572"
+        ],
+        "archived_user_id": "2109561889734995968",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "94227ef2-257e-4fe9-9c23-28c0d714c166",

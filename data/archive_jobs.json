@@ -1590,9 +1590,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-10T16:10:35.401Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794769911909,
+      "next_attempt_at": 1796569464052,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:11:51.909Z",
+      "updated_at": "2026-12-06T15:04:15.237Z",
       "identity": {
         "id": "2012819906455392256",
         "handle": "omgwst128549",
@@ -1601,7 +1601,7 @@
       },
       "target_url": "https://x.com/omgwst128549/with_replies",
       "event_key": "first:2012819906455392256:replies",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "93d301c9-8e3b-4d6c-8d64-231806b68482",

@@ -1222,6 +1222,8 @@ test('confirmed-suspended accounts with nothing saved are excluded from new save
   assert.equal((await a.state()).candidateCount,2);
   assert.equal(C.suspendedUnsaved(rows[0]),true);assert.equal(C.suspendedUnsaved(rows[1]),false);assert.equal(C.suspendedUnsaved(rows[2]),false);
   assert.equal(C.suspendedUnsaved({...rows[0],monitoring:{...suspendedMonitoring,status:'unknown'}}),false);
+  assert.equal(C.suspendedUnsaved({...rows[0],monitoring:{status:'unavailable',confirmed_reason:'deleted',last_reason:'deleted'}}),true);
+  assert.equal(C.suspendedUnsaved({...rows[0],monitoring:{status:'active',last_reason:'not_found',not_found_since:'2026-11-01T00:00:00Z'}}),false);
 });
 test('a queued request is set aside without a POST once the account is confirmed suspended',async()=>{
   const a=setup();await a.run(true);

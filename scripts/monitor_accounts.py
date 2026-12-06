@@ -27,6 +27,11 @@ LEGACY_DATA_PATH = Path(os.environ.get("ARCHIVES_PATH", "data/archives.json"))
 SYNDICATION_URL = "https://cdn.syndication.twimg.com/widgets/followbutton/info.json"
 PROFILE_URL_TEMPLATE = "https://x.com/{username}"
 UNAVAILABLE_THRESHOLD = 3
+# An account that cannot be found by its numeric ID is deleted or deactivated
+# (a rename keeps the ID). X lets owners restore a deactivated account for 30
+# days, so deletion is confirmed only after it stays missing for that long.
+DELETION_DAYS = 30
+DELETION_MIN_CHECKS = 3
 USER_AGENT = "x-archives/1.0 (+https://github.com/yamada1221/x-archives)"
 DIAGNOSTIC_BODY_LIMIT = 160
 PROFILE_BODY_LIMIT = 512 * 1024
@@ -169,6 +174,9 @@ def probe_artist(artist: dict, fx_healthy: bool = True) -> dict:
         "status": "unknown", "reason": "", "source": "fxtwitter",
         "detail": "FxTwitter positive control failed; account result withheld",
     }
+    id_not_found = bool(user_id and fx_healthy and evidence.get("reason") == "not_found")
+    if id_not_found:
+        evidence = {**evidence, "id_not_found": True}
     if user_id and fx_healthy and evidence["status"] != "active":
         # A successful handle lookup is useful only if the numeric identity
         # matches. Never adopt a replacement account using a recycled handle.
@@ -177,7 +185,8 @@ def probe_artist(artist: dict, fx_healthy: bool = True) -> dict:
             if by_handle.get("user_id") == user_id:
                 return by_handle
             return {"status": "unknown", "reason": "identity_mismatch", "source": "fxtwitter",
-                    "detail": evidence["detail"] + "; handle belongs to a different numeric ID"}
+                    "detail": evidence["detail"] + "; handle belongs to a different numeric ID",
+                    **({"id_not_found": True} if id_not_found else {})}
     if evidence["status"] != "unknown" or user_id:
         return evidence
     result, detail = probe_account(username)
@@ -187,13 +196,42 @@ def probe_artist(artist: dict, fx_healthy: bool = True) -> dict:
     }
 
 
+def _days_between(start: str, end: str) -> float:
+    try:
+        a, b = dt.datetime.fromisoformat(start), dt.datetime.fromisoformat(end)
+        if a.tzinfo is None:
+            a = a.replace(tzinfo=dt.timezone.utc)
+        if b.tzinfo is None:
+            b = b.replace(tzinfo=dt.timezone.utc)
+        return (b - a).total_seconds() / 86400
+    except (TypeError, ValueError):
+        return 0.0
+
+
 def record_check(artist: dict, result: str, detail: str, checked_at: str, evidence: dict | None = None) -> None:
     monitoring = artist.setdefault("monitoring", {})
     old_status = monitoring.get("status", "unknown")
     failures = int(monitoring.get("consecutive_unavailable", 0))
     reason = (evidence or {}).get("reason", "")
+    id_missing = bool((evidence or {}).get("id_not_found"))
+    if id_missing:
+        monitoring.setdefault("not_found_since", checked_at)
+        monitoring["not_found_checks"] = int(monitoring.get("not_found_checks", 0)) + 1
+    elif result in ("active", "unavailable"):
+        monitoring.pop("not_found_since", None)
+        monitoring.pop("not_found_checks", None)
+    if id_missing and monitoring["not_found_checks"] >= DELETION_MIN_CHECKS and \
+            _days_between(monitoring["not_found_since"], checked_at) >= DELETION_DAYS:
+        # Missing by numeric ID for the whole restore window: treat as deleted.
+        result, reason, failures = "unavailable", "deleted", UNAVAILABLE_THRESHOLD - 1
+        monitoring["consecutive_reason"] = "deleted"
+    elif monitoring.get("confirmed_reason") == "deleted" and old_status == "unavailable" and result == "unknown":
+        # Keep a confirmed deletion through inconclusive checks; only an
+        # active result (the account came back) clears it.
+        result, reason, failures = "unavailable", "deleted", UNAVAILABLE_THRESHOLD - 1
+        monitoring["consecutive_reason"] = "deleted"
     # Retract old provider-miss confirmations without claiming existence.
-    if result != "active" and old_status == "unavailable" and monitoring.get("confirmed_reason") != "suspended":
+    if result != "active" and old_status == "unavailable" and monitoring.get("confirmed_reason") not in ("suspended", "deleted"):
         monitoring["status"] = "unknown"
         monitoring["confirmed_reason"] = ""
         monitoring.pop("last_confirmed_at", None)

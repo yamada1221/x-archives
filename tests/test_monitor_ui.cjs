@@ -60,3 +60,13 @@ test('case changes and adopting an observed rename preserve the stable identity'
   context.resetMonitoringForAccountEdit(artist, 'RENAMED');
   assert.equal(artist.x_user_id, '123');
 });
+
+test('missing by numeric ID shows a deletion suspicion with days, then a confirmed deletion', () => {
+  const since = new Date(Date.now() - 12 * 86400000).toISOString();
+  const waiting = { monitoring: { status: 'active', last_result: 'unknown', last_reason: 'not_found', not_found_since: since } };
+  assert.match(context.monitorBadge(waiting), /X 削除の疑い（12日）/);
+  const deleted = { monitoring: { status: 'unavailable', last_result: 'unavailable', last_reason: 'deleted', confirmed_reason: 'deleted' } };
+  assert.match(context.monitorBadge(deleted), />X 削除</);
+  const legacy = { monitoring: { status: 'unavailable', confirmed_reason: 'deleted' } };
+  assert.match(context.monitorBadge(legacy), /status-tag unavailable/);
+});

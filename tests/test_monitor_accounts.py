@@ -65,6 +65,62 @@ class MonitorTests(unittest.TestCase):
         self.assertEqual(artist["monitoring"]["status"], "active")
         self.assertEqual(artist["monitoring"]["consecutive_unavailable"], 0)
 
+    def _missing(self):
+        return {"status": "unknown", "reason": "not_found", "source": "fxtwitter",
+                "detail": "FxTwitter HTTP 404; code=404; message=User not found", "id_not_found": True}
+
+    def test_missing_by_id_is_confirmed_deleted_only_after_thirty_days(self):
+        artist = {"x_user_id": "1", "monitoring": {"status": "active", "consecutive_unavailable": 0}}
+        for day in ("2026-11-01", "2026-11-15", "2026-11-30"):
+            monitor.record_check(artist, "unknown", "miss", day + "T00:00:00+00:00", self._missing())
+            self.assertEqual(artist["monitoring"]["status"], "active", day)
+        self.assertEqual(artist["monitoring"]["not_found_since"], "2026-11-01T00:00:00+00:00")
+        self.assertEqual(artist["monitoring"]["not_found_checks"], 3)
+        monitor.record_check(artist, "unknown", "miss", "2026-12-01T00:00:00+00:00", self._missing())
+        m = artist["monitoring"]
+        self.assertEqual((m["status"], m["confirmed_reason"], m["last_reason"], m["last_result"]),
+                         ("unavailable", "deleted", "deleted", "unavailable"))
+        self.assertEqual(artist["status_history"][-1]["to"], "unavailable")
+
+    def test_thirty_days_with_too_few_checks_is_not_deleted(self):
+        artist = {"monitoring": {"status": "active"}}
+        monitor.record_check(artist, "unknown", "miss", "2026-11-01T00:00:00+00:00", self._missing())
+        monitor.record_check(artist, "unknown", "miss", "2026-12-05T00:00:00+00:00", self._missing())
+        self.assertEqual(artist["monitoring"]["status"], "active")
+
+    def test_confirmed_deletion_survives_inconclusive_checks_and_clears_when_found(self):
+        artist = {"monitoring": {"status": "active"}}
+        for day in ("2026-11-01", "2026-11-10", "2026-11-20", "2026-12-02"):
+            monitor.record_check(artist, "unknown", "miss", day + "T00:00:00+00:00", self._missing())
+        monitor.record_check(artist, "unknown", "timeout", "2026-12-03T00:00:00+00:00",
+                             {"status": "unknown", "reason": "", "source": "fxtwitter", "detail": "timeout"})
+        self.assertEqual((artist["monitoring"]["status"], artist["monitoring"]["confirmed_reason"]), ("unavailable", "deleted"))
+        monitor.record_check(artist, "active", "found", "2026-12-04T00:00:00+00:00",
+                             {"status": "active", "reason": "", "source": "fxtwitter", "detail": "ok", "user_id": "1",
+                              "username": "back", "protected": False})
+        m = artist["monitoring"]
+        self.assertEqual(m["status"], "active")
+        self.assertNotIn("not_found_since", m)
+
+    def test_found_again_resets_missing_streak(self):
+        artist = {"monitoring": {"status": "active"}}
+        monitor.record_check(artist, "unknown", "miss", "2026-11-01T00:00:00+00:00", self._missing())
+        monitor.record_check(artist, "active", "found", "2026-11-02T00:00:00+00:00",
+                             {"status": "active", "reason": "", "source": "fxtwitter", "detail": "ok"})
+        self.assertNotIn("not_found_since", artist["monitoring"])
+
+    def test_probe_marks_numeric_id_misses_including_recycled_handles(self):
+        miss = {"status": "unknown", "reason": "not_found", "source": "fxtwitter", "detail": "User not found"}
+        other = {"status": "active", "reason": "", "source": "fxtwitter", "detail": "ok", "user_id": "999"}
+        with patch.object(monitor, "probe_fxtwitter", side_effect=[miss, other]):
+            ev = monitor.probe_artist({"x_account": "reused", "x_user_id": "1"})
+        self.assertEqual((ev["reason"], ev.get("id_not_found")), ("identity_mismatch", True))
+        with patch.object(monitor, "probe_fxtwitter", side_effect=[miss, miss]):
+            self.assertTrue(monitor.probe_artist({"x_account": "gone", "x_user_id": "1"})["id_not_found"])
+        with patch.object(monitor, "probe_fxtwitter", side_effect=[miss]), \
+                patch.object(monitor, "probe_account", return_value=("unknown", "no match")):
+            self.assertNotIn("id_not_found", monitor.probe_artist({"x_account": "noid"}))
+
     def test_unknown_preserves_status_and_failure_count(self):
         artist = {"monitoring": {"status": "active", "consecutive_unavailable": 2}}
         monitor.record_check(artist, "unknown", "rate limit", "2026-01-03")

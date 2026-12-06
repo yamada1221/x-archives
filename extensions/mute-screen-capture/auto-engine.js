@@ -270,7 +270,7 @@
         (!C.TERMINAL.has(j.state) || j.state === 'needs_review'))) {
         const a = byId.get(j.artist_id);
         if (!a || !C.suspendedUnsaved(a) || !C.sameAccount(a, j)) continue;
-        j.state = 'skipped'; j.last_error = 'Xアカウントの凍結を確認し、保存済みの記録もないため対象外にしました';
+        j.state = 'skipped'; j.last_error = 'Xアカウントの凍結・削除を確認し、保存済みの記録もないため対象外にしました';
         delete j.resume_state; this.put(state, j); await this.ghost.close(j).catch(() => {});
       }
       let added = 0;
@@ -318,7 +318,7 @@
         this.put(state, job); await this.save(state); await this.ghost.close(job); return null;
       }
       if (job.kind !== 'connection_test' && C.suspendedUnsaved(a) && !job.receipt && !job.submission_started_at) {
-        job.state = 'skipped'; job.last_error = 'Xアカウントの凍結を確認し、保存済みの記録もないため対象外にしました';
+        job.state = 'skipped'; job.last_error = 'Xアカウントの凍結・削除を確認し、保存済みの記録もないため対象外にしました';
         this.put(state, job); await this.save(state); await this.ghost.close(job); return null;
       }
       return a;

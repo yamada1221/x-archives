@@ -103,9 +103,9 @@
         e.verified_scope.includes('profile') && targetCovers('https://x.com/' + a.x_account, e.target_url) :
         !targetURL(e.target_url).endsWith('/with_replies')));
   }
-  // A confirmed-suspended account can no longer be captured. Keep accounts that
-  // already have any finished save so their records stay visible and verifiable.
-  const suspended = a => a?.monitoring?.status === 'unavailable' && a.monitoring.confirmed_reason === 'suspended';
+  // A confirmed-suspended or confirmed-deleted account can no longer be captured.
+  // Keep accounts that already have any finished save so their records stay visible.
+  const suspended = a => a?.monitoring?.status === 'unavailable' && ['suspended', 'deleted'].includes(a.monitoring.confirmed_reason);
   const hasAnySave = a => Boolean(a?.archive_status === 'done' && a.archive_url) || (a?.archives || []).some(e => e?.status === 'done');
   const suspendedUnsaved = a => suspended(a) && !hasAnySave(a);
   function sameAccount(a, job) {

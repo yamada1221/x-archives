@@ -200,7 +200,7 @@
     <p><a href="https://x.com/settings/muted/all" target="_blank" rel="noopener noreferrer">Xのミュート一覧を開く</a></p>
     <div class="row" style="margin:12px 0"><button id="muteCapture">表示中の1画面を取得</button><label>保存済み画像を選択 <input id="muteFile" type="file" accept="image/png,image/jpeg,image/webp" style="max-width:100%"></label></div>
     <p class="field-hint" id="muteCaptureHint">共有対象にはXのミュート一覧のタブを選択してください。iPhoneなどでは画像ファイルの選択をご利用ください。</p>
-    <p class="field-hint"><a href="downloads/x-tracker-mute-capture-v1.3.19.zip" download>Chrome・Edge拡張機能 v1.3.19 をダウンロード（ZIP）</a> · <a href="extensions/mute-screen-capture/README.md" target="_blank" rel="noopener">インストール手順</a></p>
+    <p class="field-hint"><a href="downloads/x-tracker-mute-capture-v1.3.20.zip" download>Chrome・Edge拡張機能 v1.3.20 をダウンロード（ZIP）</a> · <a href="extensions/mute-screen-capture/README.md" target="_blank" rel="noopener">インストール手順</a></p>
     <p id="muteStatus" role="status" aria-live="polite" class="field-hint" style="white-space:pre-wrap;margin:12px 0"></p>
     <img id="mutePreview" alt="取り込んだ画像。候補のユーザー名を照合してください" hidden style="max-width:100%;max-height:280px;object-fit:contain">
     <div class="modal-field"><label for="muteSourceAccount">ミュートした自分のXユーザー名（必須）</label><input id="muteSourceAccount" placeholder="@自分のアカウント" autocapitalize="none" spellcheck="false"></div>
@@ -956,8 +956,8 @@ function latestMonitorResult(artist) {
   if (!monitoring) return '';
   // Older stored misses must not continue to appear as account loss while
   // waiting for the next scheduled check.
-  if (monitoring.last_result === 'unavailable' && monitoring.last_reason !== 'suspended') return 'unknown';
-  if (!monitoring.last_result && monitoring.status === 'unavailable' && monitoring.confirmed_reason !== 'suspended') return 'unknown';
+  if (monitoring.last_result === 'unavailable' && !['suspended', 'deleted'].includes(monitoring.last_reason)) return 'unknown';
+  if (!monitoring.last_result && monitoring.status === 'unavailable' && !['suspended', 'deleted'].includes(monitoring.confirmed_reason)) return 'unknown';
   if (['active', 'unavailable', 'unknown'].includes(monitoring.last_result)) return monitoring.last_result;
   if (['active', 'unavailable'].includes(monitoring.status)) return monitoring.status;
   return '';
@@ -976,10 +976,15 @@ function monitorBadge(artist) {
     const confirmed = monitoring.status === 'unavailable' && monitoring.confirmed_reason === monitoring.last_reason;
     const label = monitoring.last_reason === 'suspended'
       ? (confirmed ? 'X 凍結' : 'X 凍結の疑い')
+      : monitoring.last_reason === 'deleted' ? 'X 削除'
       : monitoring.last_reason === 'not_found'
         ? (confirmed ? 'X 見つからない' : 'X 消失の疑い')
         : (monitoring.status === 'unavailable' ? 'X 利用不可' : 'X 利用不可の疑い');
     return `<span class="status-tag unavailable">${label}</span>`;
+  }
+  if (result === 'unknown' && monitoring.not_found_since) {
+    const days = Math.max(0, Math.floor((Date.now() - Date.parse(monitoring.not_found_since)) / 86400000));
+    return `<span class="status-tag unavailable" title="数字IDで見つからない状態が${days}日続いています（30日で削除と判定）">X 削除の疑い（${days}日）</span>`;
   }
   if (result === 'unknown') return '<span class="status-tag unknown">X 判定不能</span>';
   return '';

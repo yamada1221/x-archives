@@ -9575,13 +9575,13 @@
       "registered_handle": "lycoris403",
       "target_kind": "replies",
       "expected_x_user_id": "1415140052523384832",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-10T16:10:35.401Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796569633087,
+      "next_attempt_at": 1796570032180,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T15:06:13.087Z",
+      "updated_at": "2026-12-06T15:15:43.504Z",
       "identity": {
         "id": "1415140052523384832",
         "handle": "lycoris403",
@@ -9595,7 +9595,29 @@
       "operation_id": "a5741ef8-9421-4eb8-b300-703d09d1b0a7",
       "lease_expires_at": 1796571204052,
       "receipt_checks": 1,
-      "receipt": "https://archive.li/wip/zKsN3"
+      "receipt": "https://archive.li/zKsN3",
+      "receipt_history": [
+        "https://archive.li/wip/zKsN3"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T15:09:48.000Z",
+        "verified_at": "2026-12-06T15:15:43.504Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/lycoris403/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2129570702835781688",
+          "2129543199068938256",
+          "2129533174787322218"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "d274a0e5-16f7-4fab-8056-a49ade5d26e1",

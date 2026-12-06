@@ -9028,13 +9028,13 @@
       "artist_id": "mv9o0ijlkg2k",
       "registered_handle": "Minami_Eiko_42",
       "expected_x_user_id": "2078939688707248128",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T13:50:31.659Z",
       "attempt_count": 1,
       "next_attempt_at": 1796537626766,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:12:46.766Z",
+      "updated_at": "2026-12-06T06:14:46.690Z",
       "identity": {
         "id": "2078939688707248128",
         "handle": "Minami_Eiko_42",
@@ -9047,7 +9047,24 @@
       "submission_started_at": "2026-12-06T06:10:48.065Z",
       "operation_id": "f18c35d8-4995-44c8-a4f2-2790e6a3fc26",
       "lease_expires_at": 1796539248065,
-      "receipt": "https://archive.li/wip/LMg0r"
+      "receipt": "https://archive.li/LMg0r",
+      "receipt_history": [
+        "https://archive.li/wip/LMg0r"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T06:11:03.000Z",
+        "verified_at": "2026-12-06T06:14:46.690Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/minami_eiko_42",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "b300c63a-518d-46f1-8d24-43c98b4c5030",

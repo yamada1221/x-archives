@@ -8882,13 +8882,13 @@
       "registered_handle": "Wp6Block",
       "target_kind": "replies",
       "expected_x_user_id": "1957001430403076096",
-      "state": "submission_unknown",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-09T10:10:34.774Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796475634497,
+      "next_attempt_at": 1796536456591,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-05T12:55:34.497Z",
+      "updated_at": "2026-12-06T05:54:16.591Z",
       "identity": {
         "id": "1957001430403076096",
         "handle": "Wp6Block",
@@ -8901,7 +8901,9 @@
       "submission_started_at": "2026-12-05T12:49:35.651Z",
       "operation_id": "08ae35f1-ac91-4698-89d5-7454d657ca48",
       "lease_expires_at": 1796476775651,
-      "access_wait": "human"
+      "receipt": "https://archive.li/QgKRT",
+      "verification_checks": 0,
+      "receipt_recovery_started_at": "2026-12-06T05:54:16.591Z"
     },
     {
       "job_id": "2daaf645-2051-4ca7-9c5d-04ecbe45fc4d",

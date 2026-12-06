@@ -11097,13 +11097,33 @@
           "status": "done",
           "target_url": "https://x.com/wagatumakaitai/with_replies",
           "saved_at": "2026-10-20T22:53:33.575Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/5Cf8R",
+          "target_url": "https://x.com/wagatumakaitai",
+          "requested_target_url": "https://x.com/wagatumakaitai",
+          "status": "done",
+          "job_id": "f8063a17-e3b8-4367-adf3-b7bc91a71d92",
+          "event_key": "first:1319630625981173760:profile",
+          "x_user_id": "1319630625981173760",
+          "requested_at": "2026-12-06T06:38:48.412Z",
+          "captured_at": "2026-12-06T06:43:36.000Z",
+          "saved_at": "2026-12-06T06:46:46.858Z",
+          "content_verified_at": "2026-12-06T06:46:46.858Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.20-224952/https://x.com/wagatumakaitai/with_replies",
+      "archive_url": "https://archive.li/5Cf8R",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/wagatumakaitai/with_replies",
-      "archive_checked_at": "2026-10-20T22:53:33.575Z"
+      "archive_target_url": "https://x.com/wagatumakaitai",
+      "archive_checked_at": "2026-12-06T06:46:46.858Z"
     },
     {
       "id": "mvdbbj6xh34j",

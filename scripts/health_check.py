@@ -29,7 +29,7 @@ IN_FLIGHT = {"processing", "verifying", "submission_unknown", "submitting"}
 # else is noise (it rebuilds Pages and can race with real writers).
 VOLATILE = {"next_attempt_at", "updated_at", "verification_checked_at"}
 IMPORTANT_WORKFLOWS = {"Monitor X accounts", "Fetch Artist Profile", "Fetch Threads Profile", "Refresh Threads profiles"}
-SIZE_WARN = 20 * 1024 * 1024
+SIZE_WARN = 4 * 1024 * 1024  # the extension refuses GitHub responses over 8 MB (about 5.8 MB of JSON)
 NOOP_COMMIT_LIMIT = 5
 
 
@@ -48,6 +48,13 @@ def parse_time(value) -> dt.datetime | None:
 def hours(now: dt.datetime, value) -> float:
     t = parse_time(value)
     return (now - t).total_seconds() / 3600 if t else float("inf")
+
+
+def last_activity(job: dict):
+    """Latest moment the job is known to have moved (updated_at is not bumped when a send starts)."""
+    times = [parse_time(job.get(k)) for k in ("updated_at", "submission_started_at", "receipt_recovery_started_at")]
+    times = [t for t in times if t]
+    return max(times).isoformat() if times else None
 
 
 def finding(severity: str, title: str, lines: list[str] | None = None) -> dict:
@@ -92,12 +99,12 @@ def check_data(artists_doc: dict, jobs_doc: dict, now: dt.datetime) -> list[dict
 
     gone = [j for j in active if j.get("kind") != "connection_test" and not j.get("receipt")
             and not j.get("submission_started_at") and unreachable(by_id.get(j.get("artist_id"), {}))
-            and hours(now, j.get("updated_at")) > 12]
+            and hours(now, last_activity(j)) > 12]
     if gone:
         out.append(finding("error", "凍結・削除が確定したアカウントの未送信の依頼が残っています",
                            [f"@{j.get('registered_handle')}（{j.get('target_kind', 'profile')}・{j.get('state')}）" for j in gone[:10]]))
 
-    stuck = [j for j in active if j.get("state") in IN_FLIGHT and hours(now, j.get("updated_at")) > 72]
+    stuck = [j for j in active if j.get("state") in IN_FLIGHT and hours(now, last_activity(j)) > 72]
     if stuck:
         out.append(finding("error", "保存結果の確認が3日以上進んでいない依頼があります",
                            [f"@{j.get('registered_handle')}（{j.get('state')}）{j.get('last_error') or ''}" for j in stuck[:10]]))

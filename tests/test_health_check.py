@@ -63,6 +63,11 @@ class HealthCheckTests(unittest.TestCase):
         self.assertIn("保存待ちがあるのに3日以上1件も保存が完了していません", got)
         self.assertIn("アカウント監視が36時間以上実行されていません", got)
 
+    def test_a_send_that_just_started_is_not_stuck(self):
+        done = job(job_id="d", state="succeeded", updated_at=ago(1))
+        fresh = job(state="submitting", updated_at=ago(24 * 26), submission_started_at=ago(1))
+        self.assertEqual(titles(self.check([artist()], [fresh, done]), "error"), [])
+
     def test_owner_actions_are_reported_without_counting_review_as_a_bug(self):
         done = job(job_id="d", state="succeeded", updated_at=ago(1))
         jobs = [job(access_wait="human", updated_at=ago(30)), job(job_id="r", state="needs_review", last_error="x"), done]

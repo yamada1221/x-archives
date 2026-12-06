@@ -194,12 +194,29 @@ test('overlapping saves and reads do not start a second operation', async () => 
   h.reply(1, 200, { sha: 'base' }); await turn();
   h.reply(2, 200, { content: { sha: 'saved' } }); assert.equal(await save, true);
 });
-test('a conflict after the check is not retried with a newer revision', async () => {
+test('a conflict is merged onto the newer revision and saved without pressing again', async () => {
+  const h = await loaded(), save = h.ctx.syncToGitHub();
+  h.reply(1, 200, { sha: 'base' }); await turn(); h.reply(2, 409, {}); await turn();
+  const newer = { artists: [...remote.artists, { id: 'added-remotely', name: '別の更新' }] };
+  h.reply(3, 200, { sha: 'newer', content: Buffer.from(JSON.stringify(newer)).toString('base64') }); await turn();
+  const put = JSON.parse(h.calls[4].body);
+  assert.equal(put.sha, 'newer');
+  const sent = JSON.parse(Buffer.from(put.content, 'base64').toString('utf8')).artists.map(a => a.id);
+  assert.deepEqual(sent.sort(), ['added-remotely', 'remote']);
+  assert.equal(JSON.parse(Buffer.from(put.content, 'base64').toString('utf8')).artists.find(a => a.id === 'remote').note, 'ローカルの編集');
+  h.reply(4, 200, { content: { sha: 'saved' } });
+  assert.equal(await save, true);
+});
+test('repeated conflicts stop after three attempts and keep the local edits', async () => {
   const h = await loaded(), before = h.state.get('artist_tracker_v1'), save = h.ctx.syncToGitHub();
-  h.reply(1, 200, { sha: 'base' }); await turn(); h.reply(2, 409, {});
+  for (let i = 0; i < 3; i++) {
+    h.reply(1 + i * 2, 200, { sha: i ? 'v' + i : 'base', content: Buffer.from(JSON.stringify(remote)).toString('base64') });
+    await turn(); h.reply(2 + i * 2, 409, {}); await turn();
+  }
   assert.equal(await save, false);
-  assert.equal(h.calls.length, 3);
+  assert.equal(h.calls.length, 7);
   assert.equal(h.state.get('artist_tracker_v1'), before);
+  assert.match(h.messages.at(-1), /もう一度押してください/);
   assert.equal(h.ctx.document.getElementById('syncBtn').disabled, false);
 });
 test('a malformed revision check cannot start a write', async () => {

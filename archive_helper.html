@@ -181,7 +181,11 @@ async function saveArchiveResultToGitHub() {
     const path = cfg.path || 'data/artists.json';
     const api = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}`;
     const headers = { Authorization: `token ${cfg.token}`, Accept: 'application/vnd.github.v3+json', 'Content-Type': 'application/json' };
-    const current = await fetch(api, { headers });
+    // Other writers update this file every few minutes: re-read and retry on a
+    // version conflict. no-store keeps the browser from reusing a stale version.
+    let result;
+    for (let attempt = 1; ; attempt++) {
+    const current = await fetch(api, { headers, cache: 'no-store' });
     if (!current.ok) throw new Error(`GitHub読込 ${current.status}`);
     const file = await current.json();
     if (!file.sha) throw new Error('保存先の版を確認できません');
@@ -193,9 +197,12 @@ async function saveArchiveResultToGitHub() {
     if (matches.length !== 1) throw new Error(`@${x} の登録を一意に確認できません`);
     const artist = matches[0];
     if (artist.tracking_mode !== 'record') throw new Error(`@${x} は記録対象ではありません`);
-    const result = TrackerUtils.recordArchive(artist, archive, target, new Date().toISOString(), document.getElementById('contentVerified').checked);
+    result = TrackerUtils.recordArchive(artist, archive, target, new Date().toISOString(), document.getElementById('contentVerified').checked);
     const response = await fetch(api, { method: 'PUT', headers, body: JSON.stringify({ message: `chore: record browser archive [${x}]`, content: encodeGitHubContent(data), sha: file.sha }) });
+    if ((response.status === 409 || response.status === 422) && attempt < 3) continue;
     if (!response.ok) throw new Error(`GitHub保存 ${response.status}${response.status === 409 ? '（別の更新がありました。再度記録してください）' : ''}`);
+    break;
+    }
     statusEl.textContent = result.provider === 'gyotaku' && result.status === 'pending' ? `@${x} の魚拓URLを内容未確認として記録しました。プロフィール本文を自動確認します。結果は後でトラッカーの「GitHubから読込」で反映してください。` : result.status === 'pending' ? `@${x} の結果URLを内容未確認として記録しました。本文を確認してください。処理中の場合は完成URLが出たら再度更新してください。` : `@${x} の保存結果を記録しました。トラッカーで「GitHubから読込」を押すと反映されます。`;
     statusEl.classList.add('ok');
   } catch (error) { statusEl.textContent = `記録に失敗しました: ${error.message}`; statusEl.classList.remove('ok'); }

@@ -9955,13 +9955,13 @@
       "registered_handle": "korsango",
       "target_kind": "replies",
       "expected_x_user_id": "1972898967714426880",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-11T15:10:34.120Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796573680377,
+      "next_attempt_at": 1796573740473,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:13:40.377Z",
+      "updated_at": "2026-12-06T16:16:40.713Z",
       "identity": {
         "id": "1972898967714426880",
         "handle": "korsango",
@@ -9974,7 +9974,32 @@
       "submission_started_at": "2026-12-06T16:11:42.129Z",
       "operation_id": "6143c2c2-3cc4-4894-9fb2-1c48219a41db",
       "lease_expires_at": 1796575302129,
-      "receipt": "https://archive.li/wip/oif3O"
+      "receipt": "https://archive.li/oif3O",
+      "receipt_history": [
+        "https://archive.li/wip/oif3O"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T16:12:03.000Z",
+        "verified_at": "2026-12-06T16:16:40.713Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/korsango/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2121584881297989708",
+          "2121584671742156848",
+          "2121583262170857664",
+          "2121582891058733549",
+          "2121582815548723579",
+          "2121582648019866081"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

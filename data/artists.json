@@ -12792,13 +12792,33 @@
           "status": "done",
           "target_url": "https://x.com/gvahBzBIhQo3QX4/with_replies",
           "saved_at": "2026-10-24T12:06:03.109Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/agjh2",
+          "target_url": "https://x.com/gvahbzbihqo3qx4",
+          "requested_target_url": "https://x.com/gvahBzBIhQo3QX4",
+          "status": "done",
+          "job_id": "0b26c3e1-14ad-492b-ad7c-31c333f648c0",
+          "event_key": "first:1238321504992940033:profile",
+          "x_user_id": "1238321504992940033",
+          "requested_at": "2026-12-06T13:56:57.211Z",
+          "captured_at": "2026-12-06T13:57:19.000Z",
+          "saved_at": "2026-12-06T14:00:56.404Z",
+          "content_verified_at": "2026-12-06T14:00:56.404Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.24-120224/https://x.com/gvahBzBIhQo3QX4/with_replies",
+      "archive_url": "https://archive.li/agjh2",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/gvahBzBIhQo3QX4/with_replies",
-      "archive_checked_at": "2026-10-24T12:06:03.109Z",
+      "archive_target_url": "https://x.com/gvahbzbihqo3qx4",
+      "archive_checked_at": "2026-12-06T14:00:56.404Z",
       "x_mute_observations": {
         "yaoroz_clean": {
           "muted": true,

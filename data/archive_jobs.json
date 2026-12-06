@@ -1580,29 +1580,6 @@
       "resume_state": "opening"
     },
     {
-      "job_id": "4bef5b21-78de-4e19-a96d-ba574f4a8957",
-      "kind": "profile",
-      "artist_id": "mvlvphbtqix3",
-      "registered_handle": "marines_swimmer",
-      "expected_x_user_id": "630016998",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-09T22:10:34.979Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796564698339,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T13:44:56.836Z",
-      "identity": {
-        "id": "630016998",
-        "handle": "marines_swimmer",
-        "name": "ْ",
-        "bio": "テイルズ/AKB48/武藤小麟/千葉ロッテマリーンズ など"
-      },
-      "target_url": "https://x.com/marines_swimmer",
-      "event_key": "first:630016998:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "4d1666e7-11da-422f-9105-0ca0d0769bda",
       "kind": "profile",
       "artist_id": "mvm7win1lvky",
@@ -9280,6 +9257,32 @@
       "operation_id": "f6882d26-60b2-4fad-94f1-99bd3ab8662a",
       "lease_expires_at": 1796566438339,
       "receipt": "https://archive.li/wip/gSxmK"
+    },
+    {
+      "job_id": "4bef5b21-78de-4e19-a96d-ba574f4a8957",
+      "kind": "profile",
+      "artist_id": "mvlvphbtqix3",
+      "registered_handle": "marines_swimmer",
+      "expected_x_user_id": "630016998",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-09T22:10:34.979Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796564698339,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T13:44:56.836Z",
+      "identity": {
+        "id": "630016998",
+        "handle": "marines_swimmer",
+        "name": "ْ",
+        "bio": "テイルズ/AKB48/武藤小麟/千葉ロッテマリーンズ など"
+      },
+      "target_url": "https://x.com/marines_swimmer",
+      "event_key": "first:630016998:profile",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T13:46:58.339Z",
+      "operation_id": "494f4a6c-e567-468a-995c-843d167f6757",
+      "lease_expires_at": 1796566618339
     }
   ],
   "reservations": [
@@ -9341,6 +9344,11 @@
     {
       "job_id": "1ff0f94f-48cc-425d-9533-4a40345f83f0",
       "at": 1796564638339,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "4bef5b21-78de-4e19-a96d-ba574f4a8957",
+      "at": 1796564818339,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

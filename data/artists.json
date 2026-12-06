@@ -12706,13 +12706,33 @@
           "status": "done",
           "target_url": "https://x.com/pokehanhi/with_replies",
           "saved_at": "2026-10-24T11:54:33.709Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/ct663",
+          "target_url": "https://x.com/pokehanhi",
+          "requested_target_url": "https://x.com/pokehanhi",
+          "status": "done",
+          "job_id": "2ab8f714-eb67-4d03-a828-70dab872efc6",
+          "event_key": "first:2085119719464640512:profile",
+          "x_user_id": "2085119719464640512",
+          "requested_at": "2026-12-06T13:59:57.438Z",
+          "captured_at": "2026-12-06T14:00:14.000Z",
+          "saved_at": "2026-12-06T14:02:56.044Z",
+          "content_verified_at": "2026-12-06T14:02:56.044Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/RPTHd",
+      "archive_url": "https://archive.li/ct663",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/pokehanhi/with_replies",
-      "archive_checked_at": "2026-10-24T11:54:33.709Z",
+      "archive_target_url": "https://x.com/pokehanhi",
+      "archive_checked_at": "2026-12-06T14:02:56.044Z",
       "x_mute_observations": {
         "yaoroz_clean": {
           "muted": true,

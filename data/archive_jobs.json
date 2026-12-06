@@ -9925,13 +9925,13 @@
       "registered_handle": "Ranfvoi",
       "target_kind": "replies",
       "expected_x_user_id": "2102082559085797376",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-11T15:10:34.120Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796573082402,
+      "next_attempt_at": 1796573440395,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:04:41.402Z",
+      "updated_at": "2026-12-06T16:09:40.395Z",
       "identity": {
         "id": "2102082559085797376",
         "handle": "Ranfvoi",
@@ -9940,10 +9940,11 @@
       },
       "target_url": "https://x.com/Ranfvoi/with_replies",
       "event_key": "first:2102082559085797376:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-06T16:07:41.888Z",
       "operation_id": "d90f2228-d424-4f0a-8937-20ef1f59fc0a",
-      "lease_expires_at": 1796575061888
+      "lease_expires_at": 1796575061888,
+      "receipt": "https://archive.li/wip/v3RtK"
     }
   ],
   "reservations": [

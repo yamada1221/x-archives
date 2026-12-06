@@ -1580,30 +1580,6 @@
       "resume_state": "opening"
     },
     {
-      "job_id": "8cb93911-52d5-455f-b255-6c27462c511c",
-      "kind": "profile",
-      "artist_id": "mvomqk9wjkb7",
-      "registered_handle": "YOSHIKI_0819",
-      "target_kind": "replies",
-      "expected_x_user_id": "2048031363199356928",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-10T10:10:34.696Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796567475898,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T14:31:14.445Z",
-      "identity": {
-        "id": "2048031363199356928",
-        "handle": "YOSHIKI_0819",
-        "name": "佐藤幸樹（YOSHIKI. S）",
-        "bio": "旧𝓣𝔀𝓲𝓽𝓽𝓮𝓻歴參年／任意弐團体の長を預り乍ら，思想に関わらず個人的に重信房子氏をリスペクト\n動物嫌いの俺が彼女の犬だけは👌日本の究極の右翼は自衛隊だと信ずる。フォロバは慎重に。自分の女子供を護る為のトラブルなら男女問わず厭わない。 #俺の女にバンかけるな #自衛隊に敬意と感謝を #垢立直し中"
-      },
-      "target_url": "https://x.com/YOSHIKI_0819/with_replies",
-      "event_key": "first:2048031363199356928:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "a40a8273-7667-47c4-8c4d-0ea582e50f26",
       "kind": "profile",
       "artist_id": "mvowkohzw7e2",
@@ -9513,6 +9489,33 @@
       "operation_id": "8d92c8ac-bfa1-4670-94c5-4bd6a4f81449",
       "lease_expires_at": 1796569215898,
       "receipt": "https://archive.li/wip/hp61p"
+    },
+    {
+      "job_id": "8cb93911-52d5-455f-b255-6c27462c511c",
+      "kind": "profile",
+      "artist_id": "mvomqk9wjkb7",
+      "registered_handle": "YOSHIKI_0819",
+      "target_kind": "replies",
+      "expected_x_user_id": "2048031363199356928",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-10T10:10:34.696Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796567475898,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T14:31:14.445Z",
+      "identity": {
+        "id": "2048031363199356928",
+        "handle": "YOSHIKI0911onry",
+        "name": "佐藤幸樹（YOSHIKI. S）",
+        "bio": "旧𝓣𝔀𝓲𝓽𝓽𝓮𝓻歴參年／任意弐團体の長を預り乍ら，思想に関わらず個人的に重信房子氏をリスペクト。\n動物嫌いの俺が彼女の犬だけは👌日本の究極の右翼は自衛隊だと確信。フォロバは慎重に。自分の彼女(インスタしかやってない)を護る為のトラブルなら男女問わず厭わない。 #俺の女にバンかけるな #国民自衛軍\n #絆"
+      },
+      "target_url": "https://x.com/YOSHIKI0911onry/with_replies",
+      "event_key": "first:2048031363199356928:replies",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T14:34:18.069Z",
+      "operation_id": "1ab676e9-0663-42b5-a49e-4864c1aca9cb",
+      "lease_expires_at": 1796569458069
     }
   ],
   "reservations": [
@@ -9619,6 +9622,11 @@
     {
       "job_id": "7ede6acf-3158-4f18-a112-bba7a4209e0f",
       "at": 1796567415898,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "8cb93911-52d5-455f-b255-6c27462c511c",
+      "at": 1796567658069,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

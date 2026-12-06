@@ -3400,13 +3400,13 @@
       "artist_id": "mwhjnhu19o0h",
       "registered_handle": "Tecla_Farias15",
       "expected_x_user_id": "2147986303",
-      "state": "opening",
+      "state": "skipped",
       "provider": "archive.today",
       "created_at": "2026-11-15T09:11:05.860Z",
       "attempt_count": 0,
       "next_attempt_at": 1794778491308,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:34:51.308Z",
+      "updated_at": "2026-12-06T15:10:53.575Z",
       "identity": {
         "id": "2147986303",
         "handle": "Tecla_Farias15",
@@ -3415,7 +3415,7 @@
       },
       "target_url": "https://x.com/Tecla_Farias15",
       "event_key": "first:2147986303:profile",
-      "last_error": ""
+      "last_error": "Xアカウントの凍結・削除を確認したため、新しく保存できず対象外にしました"
     },
     {
       "job_id": "553e4e97-e3d0-4c78-a265-6bf6d8fc1e49",

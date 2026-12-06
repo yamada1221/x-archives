@@ -1487,29 +1487,6 @@
       "resume_state": "queued"
     },
     {
-      "job_id": "f76811f3-d3c1-47f6-a4cd-2eaaa3b94cf5",
-      "kind": "profile",
-      "artist_id": "mv8mzmraa359",
-      "registered_handle": "kei_name7",
-      "expected_x_user_id": "1483235837932601344",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-09T13:50:31.659Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794786590862,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T23:48:50.862Z",
-      "identity": {
-        "id": "1483235837932601344",
-        "handle": "kei_name7",
-        "name": "猿",
-        "bio": "Xはシコシコ右手を動かす為だけに使おうと思う。何故なら、Xに改名されてからユーザーの民度も思想も一斉に最悪の極点を目指し始めたから\n毒の吐き場所がない現実とは違って、叩けば反応を貰える都合のいいアプリ\n俺も気持ちよくなりたい。「無害な人間」を不快という理由だけで攻撃するゴミを、俺は不快という理由で攻撃しようと思う"
-      },
-      "target_url": "https://x.com/kei_name7",
-      "event_key": "first:1483235837932601344:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "fac95acd-4ee5-417c-b472-0c902988a80e",
       "kind": "profile",
       "artist_id": "mv9m4wlj634v",
@@ -9117,6 +9094,32 @@
       "operation_id": "64585f0c-a9bc-4f57-88e9-bfb21db20b37",
       "lease_expires_at": 1796539609020,
       "receipt": "https://archive.li/wip/Fuxtb"
+    },
+    {
+      "job_id": "f76811f3-d3c1-47f6-a4cd-2eaaa3b94cf5",
+      "kind": "profile",
+      "artist_id": "mv8mzmraa359",
+      "registered_handle": "kei_name7",
+      "expected_x_user_id": "1483235837932601344",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-09T13:50:31.659Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794786590862,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T23:48:50.862Z",
+      "identity": {
+        "id": "1483235837932601344",
+        "handle": "kei_name7",
+        "name": "猿",
+        "bio": "現実世界に吐きどころがない鬱積を晴らす為だけに「無害な人間」を利用して攻撃するゴミを、俺は同じく普段の鬱積を晴らすためだけに攻撃しようと思う。目には目を、歯には歯を、冷笑には冷笑を"
+      },
+      "target_url": "https://x.com/kei_name7",
+      "event_key": "first:1483235837932601344:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-06T06:20:48.171Z",
+      "operation_id": "a6bd8de2-2fc4-4bb6-96e0-c4063b3a25da",
+      "lease_expires_at": 1796539848171
     }
   ],
   "reservations": [
@@ -9258,6 +9261,11 @@
     {
       "job_id": "f0866ca8-8f3e-4ec1-b877-f18fe915f42f",
       "at": 1796537809020,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "f76811f3-d3c1-47f6-a4cd-2eaaa3b94cf5",
+      "at": 1796538048171,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

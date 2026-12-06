@@ -72,6 +72,7 @@ def save_artists(data: dict) -> None:
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")  # same format as every other writer; avoids no-op commits
 
 
 def find_artist(data: dict, artist_id: str, x_account: str) -> tuple[dict | None, str]:

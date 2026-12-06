@@ -22,6 +22,7 @@ def load_data() -> dict:
 def save_data(data: dict) -> None:
     with DATA_PATH.open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")  # same format as every other writer; avoids no-op commits
 
 
 def normalize_x_account(value: object) -> str:

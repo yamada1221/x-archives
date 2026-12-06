@@ -67,7 +67,9 @@ def verify(entry, account, fetch=fetch_html):
         return 'invalid_url'
     expected = '/' + account.lower().lstrip('@')
     if not re.fullmatch(r'/[a-z0-9_]{1,15}', expected): return 'invalid_account'
-    if x_path(match[1]) != expected or x_path(entry.get('target_url', '')) != expected:
+    # The replies tab shows the same profile header, so it is checked the same way.
+    target = x_path(match[1])
+    if target not in (expected, expected + '/with_replies') or x_path(entry.get('target_url', '')) != target:
         return 'target_unconfirmed'
     outer = Page(fetch(entry['url']))
     ref = urllib.parse.urlunsplit(('https', 'megalodon.jp', '/ref' + u.path, u.query, ''))
@@ -82,6 +84,12 @@ def verify(entry, account, fetch=fetch_html):
     if len(bio) < 4 or bio not in text: return 'body_unconfirmed'
     return 'profile_body_confirmed'
 
+def _hours_since(value, now):
+    try:
+        return (dt.datetime.fromisoformat(now) - dt.datetime.fromisoformat(value)).total_seconds() / 3600
+    except (TypeError, ValueError):
+        return float('inf')
+
 def update(data, fetch=fetch_html, pause=time.sleep):
     stamp = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     pending = [(a, e) for a in data.get('artists', []) if a.get('tracking_mode') == 'record'
@@ -91,6 +99,11 @@ def update(data, fetch=fetch_html, pause=time.sleep):
         if i: pause(5)
         try: result = verify(entry, artist.get('x_account', ''), fetch)
         except Exception: result = 'fetch_failed'
+        # Record an unchanged result at most once a day so a pending entry does
+        # not create a timestamp-only commit on every run.
+        if result == entry.get('verification_result') and result != 'profile_body_confirmed' and \
+                _hours_since(entry.get('verification_checked_at'), stamp) < 24:
+            continue
         entry['verification_checked_at'] = stamp
         entry['verification_result'] = result
         if result == 'profile_body_confirmed':
@@ -105,6 +118,8 @@ def update(data, fetch=fetch_html, pause=time.sleep):
 if __name__ == '__main__':
     path = Path('data/artists.json')
     data = json.loads(path.read_text())
+    before = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
     count = update(data)
-    if count: path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+    after = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+    if after != before: path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
     print(f'Checked {count} pending archives')

@@ -1209,16 +1209,16 @@ test('waiting for human confirmation does not push a commit every minute',async(
 });
 
 const suspendedMonitoring={status:'unavailable',confirmed_reason:'suspended',last_reason:'suspended',last_result:'unavailable',consecutive_unavailable:3};
-test('confirmed-suspended accounts with nothing saved are excluded from new save requests',async()=>{
+test('confirmed-suspended accounts get no new save requests, even with earlier saves',async()=>{
   const rows=[{...artist(),monitoring:suspendedMonitoring},
     {...artist(),id:'suspect',x_account:'Suspect',x_user_id:'222',monitoring:{status:'active',last_reason:'suspended',last_result:'unavailable',consecutive_unavailable:1}},
     {...artist(),id:'saved',x_account:'Saved',x_user_id:'333',note:'クソリプ',monitoring:suspendedMonitoring,
       archives:[{status:'done',url:'https://archive.li/Ab123',target_url:'https://x.com/Saved',verified_scope:['profile']}]}];
   const a=setup(rows,'archive.today');await a.run(true);
   const jobs=(await a.state()).jobs;
-  assert.deepEqual(jobs.map(j=>j.artist_id).sort(),['saved','suspect']);
-  assert.equal(jobs.find(j=>j.artist_id==='saved').target_kind,'replies');
-  assert.equal((await a.state()).candidateCount,2);
+  assert.deepEqual(jobs.map(j=>j.artist_id).sort(),['suspect']);
+  assert.equal((await a.state()).candidateCount,1);
+  assert.equal(C.unreachable(rows[2]),true);assert.equal(C.unreachable(rows[1]),false);
   assert.equal(C.suspendedUnsaved(rows[0]),true);assert.equal(C.suspendedUnsaved(rows[1]),false);assert.equal(C.suspendedUnsaved(rows[2]),false);
   assert.equal(C.suspendedUnsaved({...rows[0],monitoring:{...suspendedMonitoring,status:'unknown'}}),false);
   assert.equal(C.suspendedUnsaved({...rows[0],monitoring:{status:'unavailable',confirmed_reason:'deleted',last_reason:'deleted'}}),true);
@@ -1258,4 +1258,19 @@ test('waiting, retrying and review requests of a suspended account are set aside
   const after=(await a.state()).jobs;
   for(const id of ['one','two','three'])assert.equal(after.find(j=>j.artist_id===id).state,'skipped',id);
   assert.equal(a.calls.post,0);
+});
+
+test('unsent requests of a suspended account that has earlier saves are set aside, sent ones keep verifying',async()=>{
+  const row={...artist(),note:'クソリプ',archives:[{status:'done',url:'https://archive.li/Ab123',target_url:'https://x.com/Example/with_replies',verified_scope:['replies']}]};
+  const a=setup([row],'archive.today');await a.run(true);
+  const s=await a.state();const job=s.jobs.find(j=>(j.target_kind||'profile')==='profile');assert.ok(job);
+  job.state='retry_wait';job.resume_state='queued';job.last_error='プロフィール取得は判定不能です';job.next_attempt_at=a.now()+6*C.HOUR;
+  s.jobs.push({...clone(job),job_id:'sent',target_kind:'replies',state:'processing',receipt:'https://archive.li/Zz999',submission_started_at:new Date(a.now()).toISOString()});
+  await a.engine.store.set(a.engine.key,s);
+  a.docs.get(a.config.path).artists[0].monitoring=suspendedMonitoring;
+  a.advance(6*C.HOUR+C.MINUTE);await a.run(true);
+  const after=(await a.state()).jobs;
+  assert.equal(after.find(j=>j.job_id===job.job_id).state,'skipped');
+  assert.notEqual(after.find(j=>j.job_id==='sent').state,'skipped');
+  assert.equal(after.length,2);assert.equal(a.calls.post,0);
 });

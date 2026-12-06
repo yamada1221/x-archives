@@ -166,7 +166,7 @@ function openHatenaArchive() {
   window.open(hatenaUrl(u), '_blank', 'noopener');
 }
 function getConfig() { try { return JSON.parse(localStorage.getItem(CONFIG_KEY) || '{}'); } catch (_) { return {}; } }
-function encodeGitHubContent(value) { return btoa(unescape(encodeURIComponent(JSON.stringify(value, null, 2)))); }
+function encodeGitHubContent(value) { return btoa(unescape(encodeURIComponent(JSON.stringify(value, null, 2) + '\n'))); }
 let savingResult = false;
 async function saveArchiveResultToGitHub() {
   if (savingResult || !requireAccount()) return;

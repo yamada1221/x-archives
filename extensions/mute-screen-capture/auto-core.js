@@ -108,6 +108,9 @@
   const suspended = a => a?.monitoring?.status === 'unavailable' && ['suspended', 'deleted'].includes(a.monitoring.confirmed_reason);
   const hasAnySave = a => Boolean(a?.archive_status === 'done' && a.archive_url) || (a?.archives || []).some(e => e?.status === 'done');
   const suspendedUnsaved = a => suspended(a) && !hasAnySave(a);
+  // A new save needs the live profile for verification, so nothing more can be
+  // captured from a suspended or deleted account, whatever was saved before.
+  const unreachable = a => suspended(a);
   function sameAccount(a, job) {
     if (!a || a.id !== job.artist_id || !eligible(a, job.provider || 'ghostarchive')) return false;
     if (job.target_kind === 'replies' && !repliesTagged(a)) return false;
@@ -204,6 +207,6 @@
   }
   const api = { MINUTE, HOUR, DAY, DEFAULT_PROVIDER, ARCHIVE_HOSTS, ADAPTERS, ADAPTER_VERSION, provider, adapterVersion, providerLabel, homeURL, origins,
     LABELS, TERMINAL, UNKNOWN_RECEIPT_ERRORS, attention, jobLabel, submissionHold, norm, handle, config, scope, profileURL, targetURL, targetCovers, repliesTagged, searchTarget, resultURL, resultProvider, processingURL, receiptTransition,
-    dailyLimit, eligible, completed, sameAccount, suspendedUnsaved, classifyProfile, validateArtists, ledger, verify, applyResult };
+    dailyLimit, eligible, completed, sameAccount, suspendedUnsaved, unreachable, classifyProfile, validateArtists, ledger, verify, applyResult };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.AutoArchiveCore = api;
 })(globalThis);

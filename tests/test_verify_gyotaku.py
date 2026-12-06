@@ -29,4 +29,22 @@ class Tests(unittest.TestCase):
         update({'artists':[a]},fail,lambda _:None)
         self.assertEqual(a['archive_status'],'done');self.assertEqual(a['archives'][0]['status'],'pending')
         self.assertEqual(a['archives'][0]['verification_result'],'fetch_failed')
+    def test_replies_tab_is_verified_the_same_way(self):
+        e=entry(); e['url']=URL+'/with_replies'; e['target_url']='https://x.com/X/with_replies'
+        outer=OUTER.replace('/X"','/X/with_replies"')
+        self.assertEqual(verify(e,'X',self.fake(outer=outer)),'profile_body_confirmed')
+        e['target_url']='https://x.com/X'
+        self.assertEqual(verify(e,'X',self.fake(outer=outer)),'target_unconfirmed')
+    def test_unchanged_result_is_not_rewritten_within_a_day(self):
+        import datetime as dt
+        a=dict(x_account='X',tracking_mode='record',archives=[entry()])
+        update({'artists':[a]},self.fake(outer='<body>取得中です</body>'),lambda _:None)
+        first=a['archives'][0]['verification_checked_at']
+        a['archives'][0]['verification_checked_at']=(dt.datetime.fromisoformat(first)-dt.timedelta(hours=1)).isoformat()
+        kept=a['archives'][0]['verification_checked_at']
+        update({'artists':[a]},self.fake(outer='<body>取得中です</body>'),lambda _:None)
+        self.assertEqual(a['archives'][0]['verification_checked_at'],kept)
+        a['archives'][0]['verification_checked_at']=(dt.datetime.fromisoformat(first)-dt.timedelta(hours=25)).isoformat()
+        update({'artists':[a]},self.fake(outer='<body>取得中です</body>'),lambda _:None)
+        self.assertNotEqual(a['archives'][0]['verification_checked_at'],kept)
 if __name__ == '__main__': unittest.main()

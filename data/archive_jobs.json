@@ -1469,29 +1469,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "0697c465-964f-4120-b05a-1b18728b76fb",
-      "kind": "profile",
-      "artist_id": "mv5201nw6fop",
-      "registered_handle": "heartcakra7",
-      "expected_x_user_id": "957308479303073792",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-09T10:10:34.775Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796535925242,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T05:44:25.242Z",
-      "identity": {
-        "id": "957308479303073792",
-        "handle": "heartcakra7",
-        "name": "ハートチャクラ",
-        "bio": "てきとうに生きてます\n右金玉しかないです\nユーモアユーモア"
-      },
-      "target_url": "https://x.com/heartcakra7",
-      "event_key": "first:957308479303073792:profile",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
-    },
-    {
       "job_id": "9b30512c-503a-4ccb-8db2-2324db0d7fee",
       "kind": "profile",
       "artist_id": "mv5201nw6fop",
@@ -8996,149 +8973,35 @@
       "next_attempt_at": 1796483450555,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-05T15:10:50.555Z"
+    },
+    {
+      "job_id": "0697c465-964f-4120-b05a-1b18728b76fb",
+      "kind": "profile",
+      "artist_id": "mv5201nw6fop",
+      "registered_handle": "heartcakra7",
+      "expected_x_user_id": "957308479303073792",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-09T10:10:34.775Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796536463907,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T05:44:25.242Z",
+      "identity": {
+        "id": "957308479303073792",
+        "handle": "heartcakra7",
+        "name": "ハートチャクラ",
+        "bio": "てきとうに生きてます\n右金玉しかないです\nユーモアユーモア\nゾウさんです🐘"
+      },
+      "target_url": "https://x.com/heartcakra7",
+      "event_key": "first:957308479303073792:profile",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "submission_started_at": "2026-12-06T05:56:25.453Z",
+      "operation_id": "45882224-6df4-4cc3-8bfc-4067e1cccc78",
+      "lease_expires_at": 1796538385453
     }
   ],
   "reservations": [
-    {
-      "job_id": "d19b7ddc-eb29-443d-be1d-284e9f4b1a9e",
-      "at": 1796400910788,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "94227ef2-257e-4fe9-9c23-28c0d714c166",
-      "at": 1796401090947,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a805d8c6-fe36-4ce7-8f2c-efe08f1b214c",
-      "at": 1796401511153,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "99c801f3-1bf6-4ad9-a76e-0cc395400a4e",
-      "at": 1796401751062,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "257ce8f4-6121-4a07-a5cf-fecf148e9461",
-      "at": 1796401990666,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "49c7bdd6-01ac-4559-83c8-3da02a5b5129",
-      "at": 1796402290823,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "e06be46c-d1af-42d7-aa9a-bd51816cd771",
-      "at": 1796402470918,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "15d3acf4-3491-40c4-a368-41cb82a9a0cd",
-      "at": 1796402711793,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "782b77ad-0fcf-4298-9849-0ba665889520",
-      "at": 1796402891142,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "cb878e64-c71a-4e71-8369-a6ee291c7899",
-      "at": 1796403310820,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "2b214718-3c61-4663-a6b3-692b78913a56",
-      "at": 1796403491379,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "e60b2021-2fd6-463e-ab45-6c4831e64476",
-      "at": 1796403731715,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "c63b18ca-f87a-4f3b-ac54-f331fa995969",
-      "at": 1796403910676,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4251be77-5550-4425-8ce7-c31555ec14b6",
-      "at": 1796404151597,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "87f54c29-203b-44a1-b23c-84b12278e448",
-      "at": 1796404330936,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d7d27fb1-d377-45c8-8e10-83639b4a840f",
-      "at": 1796404691008,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "0824a2a9-ffea-41c9-bb03-cea47ae04efe",
-      "at": 1796404931080,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6f89c810-aa4f-4e14-a8f5-40bbb5c2c4b9",
-      "at": 1796405110828,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "79f2a15e-6bb2-420d-beda-968b516bc5d3",
-      "at": 1796405412054,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ad5b0062-3a7d-4147-a63d-55a1913a2700",
-      "at": 1796405711549,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "bccaa042-8667-417a-88ae-5a5ea728038e",
-      "at": 1796405950586,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d295c4f9-0ab8-4c5c-b4f2-742e09e650ef",
-      "at": 1796406251571,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "5eb7e0b7-38c3-4015-8f49-a9a2fb0c4892",
-      "at": 1796406550999,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "b6bcd2f6-c40a-48e6-bb35-1c68a484ff21",
-      "at": 1796406911361,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f0ccf82b-8918-4179-a8de-31f394b66a36",
-      "at": 1796407331275,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ff958b92-b93d-4d51-adec-b8a9d64837ce",
-      "at": 1796407510720,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "36f3bffc-09c6-4c68-84f5-ebbc71764c46",
-      "at": 1796407930844,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "760bbeb4-a2ab-414f-8720-9aaf3d5596fe",
-      "at": 1796407991591,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
     {
       "job_id": "92a1eedd-b01a-48ac-9151-6fa83ed90b8e",
       "at": 1796468316374,
@@ -9247,6 +9110,11 @@
     {
       "job_id": "92d4f690-37a9-471c-a4ff-f42fe40ea0a0",
       "at": 1796474975651,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "0697c465-964f-4120-b05a-1b18728b76fb",
+      "at": 1796536585453,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

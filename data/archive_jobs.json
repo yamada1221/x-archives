@@ -3354,13 +3354,13 @@
       "artist_id": "mwhdjjekdzu8",
       "registered_handle": "deepdiscountsco",
       "expected_x_user_id": "1305435278",
-      "state": "opening",
+      "state": "skipped",
       "provider": "archive.today",
       "created_at": "2026-11-15T09:11:05.860Z",
       "attempt_count": 0,
       "next_attempt_at": 1794778370712,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:32:50.712Z",
+      "updated_at": "2026-12-06T15:10:53.575Z",
       "identity": {
         "id": "1305435278",
         "handle": "DeepDiscountsco",
@@ -3369,7 +3369,7 @@
       },
       "target_url": "https://x.com/DeepDiscountsco",
       "event_key": "first:1305435278:profile",
-      "last_error": ""
+      "last_error": "Xアカウントの凍結・削除を確認したため、新しく保存できず対象外にしました"
     },
     {
       "job_id": "305b2551-abeb-4e67-b40a-b5a21127498a",

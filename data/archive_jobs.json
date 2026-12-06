@@ -9674,13 +9674,13 @@
       "registered_handle": "mJng1GGsSaoPBaf",
       "target_kind": "replies",
       "expected_x_user_id": "1192082075186126848",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-10T22:10:34.402Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794770511209,
+      "next_attempt_at": 1796571041027,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:21:51.209Z",
+      "updated_at": "2026-12-06T15:29:41.027Z",
       "identity": {
         "id": "1192082075186126848",
         "handle": "mJng1GGsSaoPBaf",
@@ -9692,7 +9692,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-06T15:26:45.595Z",
       "operation_id": "b5aacf92-df3e-4580-8f86-cde4f407f7e8",
-      "lease_expires_at": 1796572605595
+      "lease_expires_at": 1796572605595,
+      "receipt": "https://archive.li/CVDet"
     }
   ],
   "reservations": [

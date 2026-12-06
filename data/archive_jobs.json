@@ -9001,13 +9001,13 @@
       "artist_id": "mv8l2nkon3x0",
       "registered_handle": "pGR2MB4YjU8459",
       "expected_x_user_id": "2012908023946391552",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-09T10:10:34.775Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794786531549,
+      "next_attempt_at": 1796537123441,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T23:47:51.549Z",
+      "updated_at": "2026-12-06T06:04:23.441Z",
       "identity": {
         "id": "2012908023946391552",
         "handle": "pGR2MB4YjU8459",
@@ -9019,7 +9019,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-06T06:02:25.657Z",
       "operation_id": "2aa74be3-4237-48c1-804b-3face788c493",
-      "lease_expires_at": 1796538745657
+      "lease_expires_at": 1796538745657,
+      "receipt": "https://archive.li/mlr0A"
     }
   ],
   "reservations": [

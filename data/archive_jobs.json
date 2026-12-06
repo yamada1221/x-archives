@@ -9587,13 +9587,13 @@
       "registered_handle": "hiropon170207",
       "target_kind": "replies",
       "expected_x_user_id": "838733713743630337",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-10T16:10:35.401Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796568855426,
+      "next_attempt_at": 1796569333487,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T14:54:14.426Z",
+      "updated_at": "2026-12-06T15:01:13.487Z",
       "identity": {
         "id": "838733713743630337",
         "handle": "hiropon170207",
@@ -9602,10 +9602,11 @@
       },
       "target_url": "https://x.com/hiropon170207/with_replies",
       "event_key": "first:838733713743630337:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-06T14:58:14.546Z",
       "operation_id": "f563b867-a520-4228-a605-56266432761b",
-      "lease_expires_at": 1796570894546
+      "lease_expires_at": 1796570894546,
+      "receipt": "https://archive.li/tEJ0C"
     }
   ],
   "reservations": [

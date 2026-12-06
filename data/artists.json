@@ -26279,6 +26279,21 @@
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1533372266607628289; screen_name=waru_chan7"
         }
       ]
+    },
+    {
+      "id": "mxbs7g5b22a5",
+      "name": "tweehigh",
+      "x_account": "tweehigh",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "インプレゾンビ",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-06",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

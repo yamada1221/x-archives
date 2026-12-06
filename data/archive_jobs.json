@@ -9027,13 +9027,13 @@
       "registered_handle": "heartcakra7",
       "target_kind": "replies",
       "expected_x_user_id": "957308479303073792",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-09T10:10:34.775Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796537005657,
+      "next_attempt_at": 1796537386512,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:03:24.371Z",
+      "updated_at": "2026-12-06T06:08:46.512Z",
       "identity": {
         "id": "957308479303073792",
         "handle": "heartcakra7",
@@ -9042,10 +9042,11 @@
       },
       "target_url": "https://x.com/heartcakra7/with_replies",
       "event_key": "first:957308479303073792:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-06T06:06:48.613Z",
       "operation_id": "0badd9e4-ecf8-4fbf-9f85-1eda96007344",
-      "lease_expires_at": 1796539008613
+      "lease_expires_at": 1796539008613,
+      "receipt": "https://archive.li/jKjZ2"
     }
   ],
   "reservations": [

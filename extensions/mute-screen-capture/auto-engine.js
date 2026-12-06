@@ -11,7 +11,10 @@
   const BODY_READER_ERRORS = new Set(['プロフィール本文・対象ハンドルを確認できません', ...IDENTITY_RECHECK_ERRORS]);
   const MANUAL_RECEIPT_REPLACEMENT_ERRORS = new Set(['保存先の対象URLが一致しません', '保存先の対象アカウントが一致しません',
     '保存先は返信タブです。プロフィールの保存結果を選んでください', '保存先はプロフィールです。返信タブの保存結果を選んでください',
-    '保存対象の種類が一致しません']);
+    '保存対象の種類が一致しません',
+    // The saved page could not be read or did not show enough evidence. Another
+    // save may be readable; it still goes through the full verification.
+    ...BODY_READER_ERRORS]);
   // Waiting jobs are rescheduled every minute. Those timestamps only matter to
   // this browser, so pushing them to GitHub would create a commit per minute.
   const canonical = value => Array.isArray(value) ? value.map(canonical) :

@@ -494,7 +494,8 @@ test('receipt diagnostics accept profile coverage from replies while rejecting r
 test('manual correction of a mismatched receipt preserves the profile job and history without another save request',async()=>{
   for(const last_error of ['保存先の対象URLが一致しません','保存先の対象アカウントが一致しません',
     '保存先は返信タブです。プロフィールの保存結果を選んでください','保存先はプロフィールです。返信タブの保存結果を選んでください',
-    '保存対象の種類が一致しません']){
+    '保存対象の種類が一致しません','プロフィール本文・対象ハンドルを確認できません',
+    '本文から同じアカウントだと確認する証拠が不足しています','過去の保存を採用するには、保存本文の数値IDによる照合が必要です']){
     const a=setup([artist()],'archive.today');a.config.enabled=false;
     const old=await seedBodyFailure(a,{receipt:'https://archive.li/Rep01',receipt_history:['https://archive.li/wip/Rep01'],last_error});
     await a.engine.adopt(old.job_id,'https://archive.li/Pro01');
@@ -536,13 +537,11 @@ test('a corrected receipt still fails full account and numeric-ID verification',
   }
 });
 
-test('manual receipt replacement is unavailable outside target-mismatch review or across providers',async()=>{
+test('manual receipt replacement is unavailable outside mismatch or unreadable-body review or across providers',async()=>{
   const mismatch='保存先は返信タブです。プロフィールの保存結果を選んでください';
   const cases=[
     {state:'succeeded',last_error:mismatch,error:/すでに保存済み/},
     {state:'processing',last_error:mismatch},{state:'verifying',last_error:mismatch},
-    {last_error:'本文から同じアカウントだと確認する証拠が不足しています'},
-    {last_error:'プロフィール本文・対象ハンドルを確認できません'},
     {last_error:'保存本文の数値IDが別のアカウントです'},
     {last_error:'保存先の対象URLを確認できません'},
     {last_error:'保存先で人間確認・アクセス制限が必要です'},

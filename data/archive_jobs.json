@@ -1617,30 +1617,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "e43d32a0-d914-4134-8bab-5811d9891df7",
-      "kind": "profile",
-      "artist_id": "mvxuaz0kunbm",
-      "registered_handle": "medaka003",
-      "target_kind": "replies",
-      "expected_x_user_id": "1583702149590298624",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-11T04:10:35.297Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794770691680,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:24:51.680Z",
-      "identity": {
-        "id": "1583702149590298624",
-        "handle": "medaka003",
-        "name": "人生は仕事だ！！",
-        "bio": "・お米と読書が好き\n・海、山、川がきれいなとこに住みたい"
-      },
-      "target_url": "https://x.com/medaka003/with_replies",
-      "event_key": "first:1583702149590298624:replies",
-      "last_error": ""
-    },
-    {
       "job_id": "fccb9b8c-5b95-47a2-9d1a-2de4c5378d07",
       "kind": "profile",
       "artist_id": "mw1z42tk0odi",
@@ -9801,6 +9777,33 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "e43d32a0-d914-4134-8bab-5811d9891df7",
+      "kind": "profile",
+      "artist_id": "mvxuaz0kunbm",
+      "registered_handle": "medaka003",
+      "target_kind": "replies",
+      "expected_x_user_id": "1583702149590298624",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-11T04:10:35.297Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794770691680,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T19:24:51.680Z",
+      "identity": {
+        "id": "1583702149590298624",
+        "handle": "medaka003",
+        "name": "人生は仕事だ！！",
+        "bio": "・お米と読書が好き\n・海、山、川がきれいなとこに住みたい"
+      },
+      "target_url": "https://x.com/medaka003/with_replies",
+      "event_key": "first:1583702149590298624:replies",
+      "last_error": "",
+      "submission_started_at": "2026-12-06T15:45:41.967Z",
+      "operation_id": "18b43a02-5547-4cfd-85fd-98c5a66bdec4",
+      "lease_expires_at": 1796573741967
     }
   ],
   "reservations": [
@@ -9972,6 +9975,11 @@
     {
       "job_id": "d7cffeca-cbeb-49e3-914d-77956a056377",
       "at": 1796571642822,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "e43d32a0-d914-4134-8bab-5811d9891df7",
+      "at": 1796571941967,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

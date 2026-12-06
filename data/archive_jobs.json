@@ -9955,13 +9955,13 @@
       "registered_handle": "korsango",
       "target_kind": "replies",
       "expected_x_user_id": "1972898967714426880",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-11T15:10:34.120Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796573322819,
+      "next_attempt_at": 1796573680377,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:08:41.819Z",
+      "updated_at": "2026-12-06T16:13:40.377Z",
       "identity": {
         "id": "1972898967714426880",
         "handle": "korsango",
@@ -9970,10 +9970,11 @@
       },
       "target_url": "https://x.com/korsango/with_replies",
       "event_key": "first:1972898967714426880:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-06T16:11:42.129Z",
       "operation_id": "6143c2c2-3cc4-4894-9fb2-1c48219a41db",
-      "lease_expires_at": 1796575302129
+      "lease_expires_at": 1796575302129,
+      "receipt": "https://archive.li/wip/oif3O"
     }
   ],
   "reservations": [

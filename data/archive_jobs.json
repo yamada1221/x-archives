@@ -1680,30 +1680,6 @@
       "last_error": ""
     },
     {
-      "job_id": "d240e9e1-6720-42fd-9761-0c7b94b4bfc1",
-      "kind": "profile",
-      "artist_id": "mw6dtn76pm26",
-      "registered_handle": "korsango",
-      "target_kind": "replies",
-      "expected_x_user_id": "1972898967714426880",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-11T15:10:34.120Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796573322819,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:08:41.819Z",
-      "identity": {
-        "id": "1972898967714426880",
-        "handle": "korsango",
-        "name": "@八百長サッカー",
-        "bio": "あんまりピキるなよ？"
-      },
-      "target_url": "https://x.com/korsango/with_replies",
-      "event_key": "first:1972898967714426880:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "0f552c42-9de7-4dd0-b6d6-4a3402bc29bb",
       "kind": "profile",
       "artist_id": "mw6e3bafmyyo",
@@ -9945,6 +9921,33 @@
       "operation_id": "d90f2228-d424-4f0a-8937-20ef1f59fc0a",
       "lease_expires_at": 1796575061888,
       "receipt": "https://archive.li/wip/v3RtK"
+    },
+    {
+      "job_id": "d240e9e1-6720-42fd-9761-0c7b94b4bfc1",
+      "kind": "profile",
+      "artist_id": "mw6dtn76pm26",
+      "registered_handle": "korsango",
+      "target_kind": "replies",
+      "expected_x_user_id": "1972898967714426880",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-11T15:10:34.120Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796573322819,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T16:08:41.819Z",
+      "identity": {
+        "id": "1972898967714426880",
+        "handle": "korsango",
+        "name": "@八百長サッカー",
+        "bio": "あんまりピキるなよ？"
+      },
+      "target_url": "https://x.com/korsango/with_replies",
+      "event_key": "first:1972898967714426880:replies",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T16:11:42.129Z",
+      "operation_id": "6143c2c2-3cc4-4894-9fb2-1c48219a41db",
+      "lease_expires_at": 1796575302129
     }
   ],
   "reservations": [
@@ -10151,6 +10154,11 @@
     {
       "job_id": "520a2a96-7b8b-4858-947a-899fa7bad044",
       "at": 1796573261888,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "d240e9e1-6720-42fd-9761-0c7b94b4bfc1",
+      "at": 1796573502129,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

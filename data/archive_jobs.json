@@ -1675,9 +1675,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-11T10:10:34.968Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794771051061,
+      "next_attempt_at": 1796572002699,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:30:51.061Z",
+      "updated_at": "2026-12-06T15:46:41.699Z",
       "identity": {
         "id": "2071547054674092032",
         "handle": "5cohp",
@@ -1686,7 +1686,7 @@
       },
       "target_url": "https://x.com/5cohp/with_replies",
       "event_key": "first:2071547054674092032:replies",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "85b1e94c-1bb3-4f5c-b3c3-537aae5d0389",

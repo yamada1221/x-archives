@@ -9473,9 +9473,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-10T10:10:34.696Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796567593104,
+      "next_attempt_at": 1796568013010,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T14:32:13.104Z",
+      "updated_at": "2026-12-06T14:39:13.010Z",
       "identity": {
         "id": "2583111457",
         "handle": "kipikyapi",
@@ -9484,11 +9484,15 @@
       },
       "target_url": "https://x.com/kipikyapi/with_replies",
       "event_key": "first:2583111457:replies",
-      "last_error": "",
+      "last_error": "保存先の対象URLを確認できません",
       "submission_started_at": "2026-12-06T14:30:15.898Z",
       "operation_id": "8d92c8ac-bfa1-4670-94c5-4bd6a4f81449",
       "lease_expires_at": 1796569215898,
-      "receipt": "https://archive.li/wip/hp61p"
+      "receipt": "https://archive.li/hp61p",
+      "receipt_history": [
+        "https://archive.li/wip/hp61p"
+      ],
+      "verification_checks": 1
     },
     {
       "job_id": "8cb93911-52d5-455f-b255-6c27462c511c",

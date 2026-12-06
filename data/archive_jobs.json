@@ -1469,30 +1469,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "9b30512c-503a-4ccb-8db2-2324db0d7fee",
-      "kind": "profile",
-      "artist_id": "mv5201nw6fop",
-      "registered_handle": "heartcakra7",
-      "target_kind": "replies",
-      "expected_x_user_id": "957308479303073792",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-09T10:10:34.775Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796537005657,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:03:24.371Z",
-      "identity": {
-        "id": "957308479303073792",
-        "handle": "heartcakra7",
-        "name": "ハートチャクラ",
-        "bio": "てきとうに生きてます\n右金玉しかないです\nユーモアユーモア"
-      },
-      "target_url": "https://x.com/heartcakra7/with_replies",
-      "event_key": "first:957308479303073792:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "fb4eb150-15bc-4bd1-8b35-d41c219c6459",
       "kind": "profile",
       "artist_id": "mv7sibyjm91s",
@@ -9021,6 +8997,33 @@
       "operation_id": "2aa74be3-4237-48c1-804b-3face788c493",
       "lease_expires_at": 1796538745657,
       "receipt": "https://archive.li/mlr0A"
+    },
+    {
+      "job_id": "9b30512c-503a-4ccb-8db2-2324db0d7fee",
+      "kind": "profile",
+      "artist_id": "mv5201nw6fop",
+      "registered_handle": "heartcakra7",
+      "target_kind": "replies",
+      "expected_x_user_id": "957308479303073792",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-09T10:10:34.775Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796537005657,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T06:03:24.371Z",
+      "identity": {
+        "id": "957308479303073792",
+        "handle": "heartcakra7",
+        "name": "ハートチャクラ",
+        "bio": "てきとうに生きてます\n右金玉しかないです\nユーモアユーモア\nゾウさんです🐘"
+      },
+      "target_url": "https://x.com/heartcakra7/with_replies",
+      "event_key": "first:957308479303073792:replies",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T06:06:48.613Z",
+      "operation_id": "0badd9e4-ecf8-4fbf-9f85-1eda96007344",
+      "lease_expires_at": 1796539008613
     }
   ],
   "reservations": [
@@ -9142,6 +9145,11 @@
     {
       "job_id": "6757b036-c67c-46cd-a170-eb3e6fcef7ce",
       "at": 1796536945657,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "9b30512c-503a-4ccb-8db2-2324db0d7fee",
+      "at": 1796537208613,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

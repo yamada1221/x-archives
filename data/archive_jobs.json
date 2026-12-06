@@ -9900,13 +9900,13 @@
       "registered_handle": "GurukunSaa",
       "target_kind": "replies",
       "expected_x_user_id": "2109561889734995968",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-11T10:10:34.968Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794770930643,
+      "next_attempt_at": 1796573200382,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:28:50.643Z",
+      "updated_at": "2026-12-06T16:05:40.382Z",
       "identity": {
         "id": "2109561889734995968",
         "handle": "GurukunSaa",
@@ -9918,7 +9918,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-06T16:03:42.018Z",
       "operation_id": "140425cf-b3f4-4c34-ba61-8fd9c692108d",
-      "lease_expires_at": 1796574822018
+      "lease_expires_at": 1796574822018,
+      "receipt": "https://archive.li/BVndd"
     }
   ],
   "reservations": [

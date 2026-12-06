@@ -9900,13 +9900,13 @@
       "registered_handle": "GurukunSaa",
       "target_kind": "replies",
       "expected_x_user_id": "2109561889734995968",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-11T10:10:34.968Z",
       "attempt_count": 1,
       "next_attempt_at": 1796573200382,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:05:40.382Z",
+      "updated_at": "2026-12-06T16:06:40.474Z",
       "identity": {
         "id": "2109561889734995968",
         "handle": "GurukunSaa",
@@ -9919,7 +9919,28 @@
       "submission_started_at": "2026-12-06T16:03:42.018Z",
       "operation_id": "140425cf-b3f4-4c34-ba61-8fd9c692108d",
       "lease_expires_at": 1796574822018,
-      "receipt": "https://archive.li/BVndd"
+      "receipt": "https://archive.li/BVndd",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-11-30T07:59:42.000Z",
+        "verified_at": "2026-12-06T16:06:40.474Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/gurukunsaa/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2127310177229824206",
+          "2127296822066786545",
+          "2127274836183695587",
+          "2127266197645504630",
+          "2127265696589689262"
+        ],
+        "archived_user_id": "2109561889734995968",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

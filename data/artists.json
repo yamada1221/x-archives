@@ -10496,13 +10496,33 @@
           "status": "done",
           "target_url": "https://x.com/zoomertrek1/with_replies",
           "saved_at": "2026-10-16T18:19:11.545Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Fuxtb",
+          "target_url": "https://x.com/zoomertrek1",
+          "requested_target_url": "https://x.com/zoomertrek1",
+          "status": "done",
+          "job_id": "f0866ca8-8f3e-4ec1-b877-f18fe915f42f",
+          "event_key": "first:149419437:profile",
+          "x_user_id": "149419437",
+          "requested_at": "2026-12-06T06:16:49.020Z",
+          "captured_at": "2026-12-06T06:27:35.000Z",
+          "saved_at": "2026-12-06T06:29:46.608Z",
+          "content_verified_at": "2026-12-06T06:29:46.608Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.16-181551/https://x.com/zoomertrek1/with_replies",
+      "archive_url": "https://archive.li/Fuxtb",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/zoomertrek1/with_replies",
-      "archive_checked_at": "2026-10-16T18:19:11.545Z",
+      "archive_target_url": "https://x.com/zoomertrek1",
+      "archive_checked_at": "2026-12-06T06:29:46.608Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T13:30:19+00:00",

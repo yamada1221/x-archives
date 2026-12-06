@@ -9606,13 +9606,13 @@
       "registered_handle": "lycoris403",
       "target_kind": "replies",
       "expected_x_user_id": "1415140052523384832",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-10T16:10:35.401Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794769851196,
+      "next_attempt_at": 1796569573045,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:10:51.196Z",
+      "updated_at": "2026-12-06T15:05:13.045Z",
       "identity": {
         "id": "1415140052523384832",
         "handle": "lycoris403",
@@ -9624,7 +9624,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-06T15:03:24.052Z",
       "operation_id": "a5741ef8-9421-4eb8-b300-703d09d1b0a7",
-      "lease_expires_at": 1796571204052
+      "lease_expires_at": 1796571204052,
+      "receipt_checks": 1
     }
   ],
   "reservations": [

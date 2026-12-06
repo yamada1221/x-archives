@@ -9118,9 +9118,9 @@
         }
       },
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.12-093319/https://x.com/heartcakra7/with_replies",
-      "archive_target_url": "https://x.com/heartcakra7/with_replies",
-      "archive_checked_at": "2026-10-12T09:36:09.665Z",
+      "archive_url": "https://archive.li/EHp8v",
+      "archive_target_url": "https://x.com/heartcakra7",
+      "archive_checked_at": "2026-12-06T06:00:23.670Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T13:30:19+00:00",
@@ -9146,7 +9146,30 @@
       ],
       "x_bio": "てきとうに生きてます\n右金玉しかないです\nユーモアユーモア\nゾウさんです🐘",
       "x_bio_fetched_at": "2026-12-05T13:30:19+00:00",
-      "x_bio_source": "fxtwitter"
+      "x_bio_source": "fxtwitter",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/EHp8v",
+          "target_url": "https://x.com/heartcakra7",
+          "requested_target_url": "https://x.com/heartcakra7",
+          "status": "done",
+          "job_id": "0697c465-964f-4120-b05a-1b18728b76fb",
+          "event_key": "first:957308479303073792:profile",
+          "x_user_id": "957308479303073792",
+          "requested_at": "2026-12-06T05:56:25.453Z",
+          "captured_at": "2026-12-06T05:56:48.000Z",
+          "saved_at": "2026-12-06T06:00:23.670Z",
+          "content_verified_at": "2026-12-06T06:00:23.670Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_provider": "archive.today"
     },
     {
       "id": "mv56i2431fyw",

@@ -5123,8 +5123,8 @@
           "timestamp": "2026-12-06T13:49:24+00:00",
           "permalink": "https://www.threads.com/@f00744/post/Dgm_95pEf_D",
           "is_reply": true,
-          "like_count": 1,
-          "reply_count": 0,
+          "like_count": 2,
+          "reply_count": 1,
           "repost_count": 0,
           "quote_count": 0
         },
@@ -5211,7 +5211,7 @@
           "timestamp": "2026-12-06T00:59:08+00:00",
           "permalink": "https://www.threads.com/@f00744/post/Dgln0VgkRUY",
           "is_reply": true,
-          "like_count": 89,
+          "like_count": 93,
           "reply_count": 1,
           "repost_count": 1,
           "quote_count": 0
@@ -7157,13 +7157,13 @@
       "fetch_status": "none",
       "threads_fetch_status": "done",
       "threads_profile_url": "https://www.threads.com/@f00744",
-      "threads_profile_fetched_at": "2026-12-06T13:59:47.156291+00:00",
+      "threads_profile_fetched_at": "2026-12-06T15:29:03.419408+00:00",
       "threads_profile_source": "threads_html",
-      "threads_posts_fetched_at": "2026-12-06T13:59:47.156291+00:00",
+      "threads_posts_fetched_at": "2026-12-06T15:29:03.419408+00:00",
       "threads_posts_last_fetch_count": 30,
       "threads_name": "Kazu-O",
       "threads_bio": "フォロワー252人・スレッド28 件・特定したがる人が多いので、プロフ写真を含め、投稿や画像、FBリンクは他所からテキトーに持ってきた画像や内容を適当に貼り付けてます。\nよって記載内容については一切責任を負いません。\nもし「オレの画像使うな！」と仰る方は、オリジナルデータをご提示の上で、直コメントください。\n至急差し替えます。@f00744の最新の会話をチェック。",
-      "threads_avatar_url": "https://scontent-ord5-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=-hDEzq7evi0Q7kNvwEGDq-x&_nc_oc=AdoSvyKA0-tLHYB_QeHWIkNXNtTxS1mUdekdS7issYhA5paeylfm9QseWgINLcFK5JU&_nc_zt=24&_nc_ht=scontent-ord5-1.cdninstagram.com&_nc_ss=7b30f&oh=00_AQVn_nNxOE-X0kaA5PMxU6RPJuLBntVEDaHu3aAENprfSA&oe=6B1B43F5",
+      "threads_avatar_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=-hDEzq7evi0Q7kNvwGw0qg8&_nc_oc=Adq-FzOJa3ieuP1w6RVdK8RzzXYtSHdpc3qi3Y9EzfFWzyKYJ9CZBeDIqP7eI0XwQGY&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b30f&oh=00_AQUy44RWf0qMD-A9yR5ZfkdFDj71QVS7OCuK0DAMxpk_0A&oe=6B1B43F5",
       "avatar_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=h-R4_sm-vGUQ7kNvwHQIMXh&_nc_oc=AdrbyRTsb3LRxLn94z86gBAWfJowPswjCiziR64yARWn2JySdXC-1VlFEOoz_QnYVD8&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ss=78100&oh=00_AQMpDD_5kTlH8QSFYpbkDJStZZ45iEZnrMaL0Id91EzDwA&oe=6ABFDBF5"
     },
     {
@@ -26702,7 +26702,7 @@
     "unknown": 14
   },
   "threads_refresh_summary": {
-    "checked_at": "2026-12-06T13:59:47.174052+00:00",
+    "checked_at": "2026-12-06T15:29:03.447375+00:00",
     "checked": 1,
     "success": 1,
     "failed": 0

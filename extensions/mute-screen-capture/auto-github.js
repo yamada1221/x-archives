@@ -6,10 +6,10 @@
       // Native WorkerGlobalScope.fetch must receive the worker as its receiver.
       this.fetcher = (...args) => Reflect.apply(fetcher, globalThis, args);
     }
-    async request(path, method = 'GET', body) {
+    async request(path, method = 'GET', body, endpoint = 'contents/') {
       const c = this.config, controller = new AbortController(), timeout = setTimeout(() => controller.abort(), 25000);
       try {
-        const response = await this.fetcher(`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${path.split('/').map(encodeURIComponent).join('/')}`, {
+        const response = await this.fetcher(`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/${endpoint}${path.split('/').map(encodeURIComponent).join('/')}`, {
           method, signal: controller.signal, redirect: 'error', credentials: 'omit', cache: 'no-store',
           headers: { Authorization: `Bearer ${c.token}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json', 'X-GitHub-Api-Version': '2022-11-28' },
           ...(body ? { body: JSON.stringify(body) } : {}) });
@@ -22,8 +22,16 @@
       const r = await this.request(path);
       if (missing && r.status === 404) return { data: null, sha: null };
       if (!r.ok) throw Error(`GitHubの読み込みに失敗しました（HTTP ${r.status}）`);
-      const f = await r.json();
-      if (typeof f.sha !== 'string' || f.encoding !== 'base64' || typeof f.content !== 'string') throw Error('GitHubのファイル形式を確認できません');
+      let f = await r.json();
+      if (typeof f.sha !== 'string' || !f.sha) throw Error('GitHubのファイル形式を確認できません');
+      // Files over 1 MB come back without content; read the same version as a Git blob.
+      if (f.encoding === 'none' || f.content === '') {
+        if (!/^[0-9a-f]{40}$/.test(f.sha)) throw Error('GitHubのファイル形式を確認できません');
+        const b = await this.request(f.sha, 'GET', undefined, 'git/blobs/');
+        if (!b.ok) throw Error(`GitHubの読み込みに失敗しました（HTTP ${b.status}）`);
+        f = { sha: f.sha, ...(await b.json()) };
+      }
+      if (f.encoding !== 'base64' || typeof f.content !== 'string') throw Error('GitHubのファイル形式を確認できません');
       const bytes = Uint8Array.from(atob(f.content.replace(/\s/g, '')), c => c.charCodeAt(0));
       return { sha: f.sha, data: JSON.parse(new TextDecoder().decode(bytes)) };
     }

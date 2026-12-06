@@ -124,7 +124,23 @@
     delete artist.archive_error;
     return parsed;
   }
-  const api = { parseXInput, normalizePhrases, suggestPhrases, appendPhrase, providers, archiveResult, archiveLabel, archiveResults, recordArchive };
+  // The Contents API omits `content` (encoding "none") for files over 1 MB.
+  // Fall back to the Git blob API, which returns the same file as base64.
+  async function githubFileJSON(file, cfg, fetcher = fetch) {
+    let content = file?.content;
+    if (!content) {
+      if (typeof file?.sha !== 'string' || !/^[0-9a-f]{40}$/.test(file.sha)) throw new Error('GitHubのファイル版を確認できません');
+      const url = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/git/blobs/${file.sha}`;
+      const response = await fetcher(url, { cache: 'no-store', headers: { Authorization: `token ${cfg.token}`, Accept: 'application/vnd.github.v3+json' } });
+      if (!response.ok) throw new Error(`GitHub読込 ${response.status}`);
+      const blob = await response.json();
+      if (blob?.encoding !== 'base64' || typeof blob.content !== 'string') throw new Error('GitHubのファイル形式を確認できません');
+      content = blob.content;
+    }
+    const binary = atob(String(content).replace(/\s/g, ''));
+    return JSON.parse(new TextDecoder().decode(Uint8Array.from(binary, c => c.charCodeAt(0))));
+  }
+  const api = { parseXInput, normalizePhrases, suggestPhrases, appendPhrase, providers, archiveResult, archiveLabel, archiveResults, recordArchive, githubFileJSON };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.TrackerUtils = api;
 })(globalThis);

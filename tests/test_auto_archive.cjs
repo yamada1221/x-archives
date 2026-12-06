@@ -1236,3 +1236,13 @@ test('a request that was already sent keeps being checked after suspension',asyn
   a.docs.get(a.config.path).artists[0].monitoring=suspendedMonitoring;a.advance();await a.run();
   assert.notEqual((await a.state()).jobs[0].state,'skipped');
 });
+
+test('files over 1 MB are read through the Git blob API with the same version',async()=>{
+  const data={artists:[{id:'big',note:'日本語'.repeat(10)}]},sha='a'.repeat(40),urls=[];
+  const b64=Buffer.from(JSON.stringify(data),'utf8').toString('base64');
+  const client=new GitHub(C.config({token:'fixture'}),async url=>{urls.push(url);
+    return new Response(JSON.stringify(url.includes('/git/blobs/')?{sha,encoding:'base64',content:b64,size:1}:{sha,encoding:'none',content:'',size:1049063}));});
+  const got=await client.get('data/artists.json');
+  assert.equal(got.sha,sha);assert.deepEqual(got.data,data);
+  assert.ok(urls[1].endsWith('/git/blobs/'+sha),urls[1]);
+});

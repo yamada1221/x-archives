@@ -10,7 +10,7 @@ function harness() {
   const elements = new Map();
   let failStorage = false;
   const ctx = vm.createContext({
-    URL, console, setTimeout: () => {}, clearTimeout() {},
+    URL, console, TextDecoder, setTimeout: () => {}, clearTimeout() {},
     atob: value => Buffer.from(value, 'base64').toString('binary'),
     btoa: value => Buffer.from(value, 'binary').toString('base64'),
     document: { getElementById: id => {
@@ -22,6 +22,7 @@ function harness() {
     } },
     fetch: (url, options) => new Promise(resolve => { calls.push({ url, ...options }); pending.push(resolve); })
   });
+  vm.runInContext(fs.readFileSync('tracker-utils.js', 'utf8'), ctx);
   vm.runInContext(script.slice(0, script.lastIndexOf('\nloadLocal();')), ctx);
   vm.runInContext(`artists = ${JSON.stringify(seed)}; renderList = () => {}; showToast = message => messages.push(message);`,
     Object.assign(ctx, { messages }));

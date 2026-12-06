@@ -128,3 +128,12 @@ test('gyotaku URL starts unverified and can be confirmed without duplication', (
 for (const url of ['https://megalodon.jp/', 'https://megalodon.jp/pc/main?url=https://x.com/X', 'https://megalodon.jp.evil.test/2026-1017-0547-37/https://x.com/X', 'https://megalodon.jp/2026-1017-0547-37/javascript:alert(1)', 'https://megalodon.jp/2026-1017-0547-37/https://user:pass@x.com/X']) {
   test(`rejects invalid fish result: ${url}`,()=>assert.equal(u.archiveResult(url),null));
 }
+
+test('tracker pages read files over 1 MB through the Git blob API', async () => {
+  const data = { artists: [{ id: 'big', x_account: 'Example', note: '日本語' }] }, sha = 'b'.repeat(40), seen = [];
+  const content = Buffer.from(JSON.stringify(data), 'utf8').toString('base64');
+  const fetcher = async (url, init) => { seen.push([url, init.headers.Authorization]); return { ok: true, json: async () => ({ sha, encoding: 'base64', content }) }; };
+  assert.deepEqual(await u.githubFileJSON({ sha, encoding: 'none', content: '' }, { owner: 'o', repo: 'r', token: 't' }, fetcher), data);
+  assert.deepEqual(seen, [[`https://api.github.com/repos/o/r/git/blobs/${sha}`, 'token t']]);
+  assert.deepEqual(await u.githubFileJSON({ sha, encoding: 'base64', content }, {}, () => { throw Error('no fetch'); }), data);
+});

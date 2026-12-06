@@ -166,7 +166,6 @@ function openHatenaArchive() {
   window.open(hatenaUrl(u), '_blank', 'noopener');
 }
 function getConfig() { try { return JSON.parse(localStorage.getItem(CONFIG_KEY) || '{}'); } catch (_) { return {}; } }
-function decodeGitHubContent(content) { return JSON.parse(decodeURIComponent(escape(atob(String(content || '').replace(/\n/g, ''))))); }
 function encodeGitHubContent(value) { return btoa(unescape(encodeURIComponent(JSON.stringify(value, null, 2)))); }
 let savingResult = false;
 async function saveArchiveResultToGitHub() {
@@ -186,7 +185,7 @@ async function saveArchiveResultToGitHub() {
     if (!current.ok) throw new Error(`GitHub読込 ${current.status}`);
     const file = await current.json();
     if (!file.sha) throw new Error('保存先の版を確認できません');
-    const data = decodeGitHubContent(file.content);
+    const data = await TrackerUtils.githubFileJSON(file, cfg);
     if (!Array.isArray(data.artists)) throw new Error('保存先の形式が不正です');
     const matches = data.artists.filter(item => {
       try { return cleanAccount(item.x_account).toLowerCase() === x.toLowerCase(); } catch (_) { return false; }

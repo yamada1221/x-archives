@@ -9050,13 +9050,13 @@
       "artist_id": "mvaraz5zujr5",
       "registered_handle": "zoomertrek1",
       "expected_x_user_id": "149419437",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T13:50:31.659Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796537986552,
+      "next_attempt_at": 1796538526616,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:18:46.552Z",
+      "updated_at": "2026-12-06T06:29:46.608Z",
       "identity": {
         "id": "149419437",
         "handle": "zoomertrek1",
@@ -9069,7 +9069,24 @@
       "submission_started_at": "2026-12-06T06:16:49.020Z",
       "operation_id": "64585f0c-a9bc-4f57-88e9-bfb21db20b37",
       "lease_expires_at": 1796539609020,
-      "receipt": "https://archive.li/wip/Fuxtb"
+      "receipt": "https://archive.li/Fuxtb",
+      "receipt_history": [
+        "https://archive.li/wip/Fuxtb"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T06:27:35.000Z",
+        "verified_at": "2026-12-06T06:29:46.608Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/zoomertrek1",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "f76811f3-d3c1-47f6-a4cd-2eaaa3b94cf5",

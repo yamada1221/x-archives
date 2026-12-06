@@ -14962,6 +14962,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/tEJ0C",
+          "target_url": "https://x.com/hiropon170207/with_replies",
+          "requested_target_url": "https://x.com/hiropon170207/with_replies",
+          "status": "done",
+          "job_id": "78e45d2c-dac3-47ca-ae4a-00c9f995b3c9",
+          "event_key": "first:838733713743630337:replies",
+          "x_user_id": "838733713743630337",
+          "requested_at": "2026-12-06T14:58:14.546Z",
+          "captured_at": "2026-12-06T14:58:39.000Z",
+          "saved_at": "2026-12-06T15:02:16.214Z",
+          "content_verified_at": "2026-12-06T15:02:16.214Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

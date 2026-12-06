@@ -10737,6 +10737,27 @@
           "content_verified_at": "2026-10-17",
           "verification_method": "browser_profile_confirmed",
           "verification_note": "プロフィール本文を確認。投稿一覧は「ポストしていません」表示のため投稿本文は未確認。"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/uFTSB",
+          "target_url": "https://x.com/noysc1024/with_replies",
+          "requested_target_url": "https://x.com/NoYsc1024/with_replies",
+          "status": "done",
+          "job_id": "6cdfb407-98e9-44b3-a6c1-0ea298eea688",
+          "event_key": "first:1660286722230599681:replies",
+          "x_user_id": "1660286722230599681",
+          "requested_at": "2026-12-06T06:34:47.675Z",
+          "captured_at": "2026-12-06T06:35:09.000Z",
+          "saved_at": "2026-12-06T06:37:46.948Z",
+          "content_verified_at": "2026-12-06T06:37:46.948Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

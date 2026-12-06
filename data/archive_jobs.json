@@ -9761,13 +9761,13 @@
       "registered_handle": "medaka003",
       "target_kind": "replies",
       "expected_x_user_id": "1583702149590298624",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-11T04:10:35.297Z",
       "attempt_count": 1,
       "next_attempt_at": 1796572120695,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T15:47:40.695Z",
+      "updated_at": "2026-12-06T15:49:40.852Z",
       "identity": {
         "id": "1583702149590298624",
         "handle": "medaka003",
@@ -9780,7 +9780,29 @@
       "submission_started_at": "2026-12-06T15:45:41.967Z",
       "operation_id": "18b43a02-5547-4cfd-85fd-98c5a66bdec4",
       "lease_expires_at": 1796573741967,
-      "receipt": "https://archive.li/wip/79WC5"
+      "receipt": "https://archive.li/79WC5",
+      "receipt_history": [
+        "https://archive.li/wip/79WC5"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T15:46:03.000Z",
+        "verified_at": "2026-12-06T15:49:40.852Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/medaka003/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2129599501883314469",
+          "2129583708994928750",
+          "2129580908395352445"
+        ],
+        "archived_user_id": "1583702149590298624",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "1e0eea76-a7e0-4598-9d04-e07b0f4b3843",

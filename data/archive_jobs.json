@@ -9901,13 +9901,13 @@
       "registered_handle": "Ranfvoi",
       "target_kind": "replies",
       "expected_x_user_id": "2102082559085797376",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-11T15:10:34.120Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796573440395,
+      "next_attempt_at": 1796573500472,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:09:40.395Z",
+      "updated_at": "2026-12-06T16:12:40.333Z",
       "identity": {
         "id": "2102082559085797376",
         "handle": "Ranfvoi",
@@ -9920,7 +9920,33 @@
       "submission_started_at": "2026-12-06T16:07:41.888Z",
       "operation_id": "d90f2228-d424-4f0a-8937-20ef1f59fc0a",
       "lease_expires_at": 1796575061888,
-      "receipt": "https://archive.li/wip/v3RtK"
+      "receipt": "https://archive.li/v3RtK",
+      "receipt_history": [
+        "https://archive.li/wip/v3RtK"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T16:08:51.000Z",
+        "verified_at": "2026-12-06T16:12:40.333Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/ranfvoi/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2127232278539686200",
+          "2127231737927438844",
+          "2127216942801096977",
+          "2127215005007532284",
+          "2126349673535566221",
+          "2126338983462662389",
+          "2126312284981248411"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "d240e9e1-6720-42fd-9761-0c7b94b4bfc1",

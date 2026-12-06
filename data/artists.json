@@ -25893,6 +25893,21 @@
           "reason": "FxTwitter HTTP 404; code=404; message=User not found; fallback: non-JSON public response; HTTP 200; content-type=unknown; body=''; profile page HTTP 200; content-type=text/html; charset=UTF-8; final_url=https://x.com/sp7c0p; contains_username=True; suspended_marker=False; missing_marker=False; bytes=87713; body='<!DOCTYPE html><html lang=\"en\" dir=\"ltr\" data-app-language=\"en\" data-app-env=\"prod\" data-app-version=\"336c6df5df1e398505f32260bb14b4119b0e87c0\"><head><meta char'"
         }
       ]
+    },
+    {
+      "id": "mxbcrgy089yi",
+      "name": "waru_chan7",
+      "x_account": "waru_chan7",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-06",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

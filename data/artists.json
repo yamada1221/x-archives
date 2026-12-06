@@ -14584,6 +14584,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/zKsN3",
+          "target_url": "https://x.com/lycoris403/with_replies",
+          "requested_target_url": "https://x.com/lycoris403/with_replies",
+          "status": "done",
+          "job_id": "8e4ade9d-6666-4677-ba03-fad2a8e5f2ca",
+          "event_key": "first:1415140052523384832:replies",
+          "x_user_id": "1415140052523384832",
+          "requested_at": "2026-12-06T15:03:24.052Z",
+          "captured_at": "2026-12-06T15:09:48.000Z",
+          "saved_at": "2026-12-06T15:15:43.504Z",
+          "content_verified_at": "2026-12-06T15:15:43.504Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

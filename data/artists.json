@@ -10320,13 +10320,33 @@
           "status": "done",
           "target_url": "https://x.com/Minami_Eiko_42/with_replies",
           "saved_at": "2026-10-15T15:06:32.565Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/LMg0r",
+          "target_url": "https://x.com/minami_eiko_42",
+          "requested_target_url": "https://x.com/Minami_Eiko_42",
+          "status": "done",
+          "job_id": "ae142a46-a85b-45ca-8428-c4c3c69a7709",
+          "event_key": "first:2078939688707248128:profile",
+          "x_user_id": "2078939688707248128",
+          "requested_at": "2026-12-06T06:10:48.065Z",
+          "captured_at": "2026-12-06T06:11:03.000Z",
+          "saved_at": "2026-12-06T06:14:46.690Z",
+          "content_verified_at": "2026-12-06T06:14:46.690Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.15-150106/https://x.com/Minami_Eiko_42/with_replies",
+      "archive_url": "https://archive.li/LMg0r",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/Minami_Eiko_42/with_replies",
-      "archive_checked_at": "2026-10-15T15:06:32.565Z",
+      "archive_target_url": "https://x.com/minami_eiko_42",
+      "archive_checked_at": "2026-12-06T06:14:46.690Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T13:30:19+00:00",

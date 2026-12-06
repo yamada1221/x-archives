@@ -1569,30 +1569,6 @@
       "preflight_failures": 3
     },
     {
-      "job_id": "93d301c9-8e3b-4d6c-8d64-231806b68482",
-      "kind": "profile",
-      "artist_id": "mvt4ipy3h8sb",
-      "registered_handle": "m_naoking",
-      "target_kind": "replies",
-      "expected_x_user_id": "175038458",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-10T22:10:34.402Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796570024333,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T15:12:44.334Z",
-      "identity": {
-        "id": "175038458",
-        "handle": "m_naoking",
-        "name": "なおきんぐ🍥",
-        "bio": "東京在住のお気楽サラリーマン。 のんびりまったりゆったりが生きがい・・・。争いは嫌い。争いはお腹が減るだけだよ！ 争うくらいならラーメン食べようぜ(✌'ω' ✌) 好き：#ヨッシースタンプ、#筋トレ、#スポーツジム、#DANCE、#レザークラフト、#ラーメン、 #ダイエット"
-      },
-      "target_url": "https://x.com/m_naoking/with_replies",
-      "event_key": "first:175038458:replies",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
-    },
-    {
       "job_id": "2cb6fff3-8aca-4400-958b-21f473340e2f",
       "kind": "profile",
       "artist_id": "mvt4jj0wkgcs",
@@ -9668,6 +9644,33 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "93d301c9-8e3b-4d6c-8d64-231806b68482",
+      "kind": "profile",
+      "artist_id": "mvt4ipy3h8sb",
+      "registered_handle": "m_naoking",
+      "target_kind": "replies",
+      "expected_x_user_id": "175038458",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-10T22:10:34.402Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796570024333,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T15:12:44.334Z",
+      "identity": {
+        "id": "175038458",
+        "handle": "m_naoking",
+        "name": "なおきんぐ🍥",
+        "bio": "東京在住のお気楽サラリーマン。 のんびりまったりゆったりが生きがい・・・。争いは嫌い。争いはお腹が減るだけだよ！ 争うくらいならラーメン食べようぜ(✌'ω' ✌) 好き：#ヨッシースタンプ、#筋トレ、#スポーツジム、#DANCE、#レザークラフト、#ラーメン、 #ダイエット"
+      },
+      "target_url": "https://x.com/m_naoking/with_replies",
+      "event_key": "first:175038458:replies",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "submission_started_at": "2026-12-06T15:18:45.095Z",
+      "operation_id": "39d1703d-dffe-4d9c-b88c-4d54321b43e9",
+      "lease_expires_at": 1796572125095
     }
   ],
   "reservations": [
@@ -9809,6 +9812,11 @@
     {
       "job_id": "d274a0e5-16f7-4fab-8056-a49ade5d26e1",
       "at": 1796569635533,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "93d301c9-8e3b-4d6c-8d64-231806b68482",
+      "at": 1796570325095,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

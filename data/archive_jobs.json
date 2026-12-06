@@ -1560,13 +1560,13 @@
       "artist_id": "mviaxw1fw66r",
       "registered_handle": "_watta_me",
       "expected_x_user_id": "1792197771740819456",
-      "state": "opening",
+      "state": "retry_wait",
       "provider": "archive.today",
       "created_at": "2026-11-09T22:10:34.978Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796539188711,
+      "next_attempt_at": 1796542909352,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:39:47.711Z",
+      "updated_at": "2026-12-06T06:41:49.352Z",
       "identity": {
         "id": "1792197771740819456",
         "handle": "_watta_me",
@@ -1575,7 +1575,9 @@
       },
       "target_url": "https://x.com/_watta_me",
       "event_key": "first:1792197771740819456:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています"
+      "last_error": "プロフィール取得は判定不能です",
+      "preflight_failures": 1,
+      "resume_state": "opening"
     },
     {
       "job_id": "1ff0f94f-48cc-425d-9533-4a40345f83f0",

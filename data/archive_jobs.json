@@ -1665,30 +1665,6 @@
       "last_error": ""
     },
     {
-      "job_id": "1e0eea76-a7e0-4598-9d04-e07b0f4b3843",
-      "kind": "profile",
-      "artist_id": "mw4ri2jz1l54",
-      "registered_handle": "5cohp",
-      "target_kind": "replies",
-      "expected_x_user_id": "2071547054674092032",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-11T10:10:34.968Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796572002699,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T15:46:41.699Z",
-      "identity": {
-        "id": "2071547054674092032",
-        "handle": "5cohp",
-        "name": "佐藤勝男",
-        "bio": "國士舘大学武道学科卒業\n元國士舘大学剣道部三将\n戈を止めると書いて「武」"
-      },
-      "target_url": "https://x.com/5cohp/with_replies",
-      "event_key": "first:2071547054674092032:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "85b1e94c-1bb3-4f5c-b3c3-537aae5d0389",
       "kind": "profile",
       "artist_id": "mw56bvjidr0i",
@@ -9805,6 +9781,33 @@
       "operation_id": "18b43a02-5547-4cfd-85fd-98c5a66bdec4",
       "lease_expires_at": 1796573741967,
       "receipt": "https://archive.li/wip/79WC5"
+    },
+    {
+      "job_id": "1e0eea76-a7e0-4598-9d04-e07b0f4b3843",
+      "kind": "profile",
+      "artist_id": "mw4ri2jz1l54",
+      "registered_handle": "5cohp",
+      "target_kind": "replies",
+      "expected_x_user_id": "2071547054674092032",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-11T10:10:34.968Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796572002699,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T15:46:41.699Z",
+      "identity": {
+        "id": "2071547054674092032",
+        "handle": "5cohp",
+        "name": "佐藤勝男",
+        "bio": "國士舘大学武道学科卒業\n元國士舘大学剣道部三将\n年下からのタメ口、馴れ馴れしい態度は絶対に許しません"
+      },
+      "target_url": "https://x.com/5cohp/with_replies",
+      "event_key": "first:2071547054674092032:replies",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T15:48:41.726Z",
+      "operation_id": "9474b6f2-1e8a-4653-b493-8bc3e55985c1",
+      "lease_expires_at": 1796573921726
     }
   ],
   "reservations": [
@@ -9981,6 +9984,11 @@
     {
       "job_id": "e43d32a0-d914-4134-8bab-5811d9891df7",
       "at": 1796571941967,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "1e0eea76-a7e0-4598-9d04-e07b0f4b3843",
+      "at": 1796572121726,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

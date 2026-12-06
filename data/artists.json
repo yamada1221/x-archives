@@ -18485,13 +18485,33 @@
           "verification_method": "manual",
           "target_url": "https://x.com/GS_GOGAT/with_replies",
           "saved_at": "2026-11-08T18:55:09.377Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/qsSuu",
+          "target_url": "https://x.com/gs_gogat",
+          "requested_target_url": "https://x.com/GS_GOGAT",
+          "status": "done",
+          "job_id": "344b65b8-b5a2-4738-81da-4f602ac95d41",
+          "event_key": "first:3384884932:profile",
+          "x_user_id": "3384884932",
+          "requested_at": "2026-12-06T15:51:42.177Z",
+          "captured_at": "2026-12-06T15:51:55.000Z",
+          "saved_at": "2026-12-06T15:54:40.720Z",
+          "content_verified_at": "2026-12-06T15:54:40.720Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.11.08-180535/https://x.com/GS_GOGAT/with_replies",
+      "archive_url": "https://archive.li/qsSuu",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/GS_GOGAT/with_replies",
-      "archive_checked_at": "2026-11-08T18:55:09.377Z"
+      "archive_target_url": "https://x.com/gs_gogat",
+      "archive_checked_at": "2026-12-06T15:54:40.720Z"
     },
     {
       "id": "mw60rh77g4qb",

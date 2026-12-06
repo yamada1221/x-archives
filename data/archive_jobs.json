@@ -1580,30 +1580,6 @@
       "resume_state": "opening"
     },
     {
-      "job_id": "d274a0e5-16f7-4fab-8056-a49ade5d26e1",
-      "kind": "profile",
-      "artist_id": "mvqbe4m2vkza",
-      "registered_handle": "omgwst128549",
-      "target_kind": "replies",
-      "expected_x_user_id": "2012819906455392256",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-10T16:10:35.401Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796569464052,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T15:04:15.237Z",
-      "identity": {
-        "id": "2012819906455392256",
-        "handle": "omgwst128549",
-        "name": "オーマイガット出水トゥギャ樹",
-        "bio": "雑魚ですが、ネットの流れに疑問が多いので、自分の心で信じた事を呟きたい/金持ちフォロワー持ちの言う事が正しいとは限らない/"
-      },
-      "target_url": "https://x.com/omgwst128549/with_replies",
-      "event_key": "first:2012819906455392256:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています"
-    },
-    {
       "job_id": "93d301c9-8e3b-4d6c-8d64-231806b68482",
       "kind": "profile",
       "artist_id": "mvt4ipy3h8sb",
@@ -9627,6 +9603,33 @@
       "lease_expires_at": 1796571204052,
       "receipt_checks": 1,
       "receipt": "https://archive.li/wip/zKsN3"
+    },
+    {
+      "job_id": "d274a0e5-16f7-4fab-8056-a49ade5d26e1",
+      "kind": "profile",
+      "artist_id": "mvqbe4m2vkza",
+      "registered_handle": "omgwst128549",
+      "target_kind": "replies",
+      "expected_x_user_id": "2012819906455392256",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-10T16:10:35.401Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796569464052,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T15:04:15.237Z",
+      "identity": {
+        "id": "2012819906455392256",
+        "handle": "omgwst128549",
+        "name": "オーマイガット出水トゥギャ樹",
+        "bio": "雑魚ですが、ネットの流れに疑問が多いので、自分の心で信じた事を呟きたい/金持ちフォロワー持ちの言う事が正しいとは限らない/"
+      },
+      "target_url": "https://x.com/omgwst128549/with_replies",
+      "event_key": "first:2012819906455392256:replies",
+      "last_error": "保存依頼の間隔を空けて待機しています",
+      "submission_started_at": "2026-12-06T15:07:15.533Z",
+      "operation_id": "23a89cc0-51fd-4a8a-9745-d5e603c2c674",
+      "lease_expires_at": 1796571435533
     }
   ],
   "reservations": [
@@ -9763,6 +9766,11 @@
     {
       "job_id": "8e4ade9d-6666-4677-ba03-fad2a8e5f2ca",
       "at": 1796569404052,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "d274a0e5-16f7-4fab-8056-a49ade5d26e1",
+      "at": 1796569635533,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

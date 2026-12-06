@@ -9186,13 +9186,13 @@
       "registered_handle": "NoYsc1024",
       "target_kind": "replies",
       "expected_x_user_id": "1660286722230599681",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T16:10:34.827Z",
       "attempt_count": 1,
       "next_attempt_at": 1796539066550,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T06:36:46.550Z",
+      "updated_at": "2026-12-06T06:37:46.948Z",
       "identity": {
         "id": "1660286722230599681",
         "handle": "NoYsc1024",
@@ -9205,7 +9205,25 @@
       "submission_started_at": "2026-12-06T06:34:47.675Z",
       "operation_id": "5935eebf-03ec-4244-a21c-78b4807b73a2",
       "lease_expires_at": 1796540687675,
-      "receipt": "https://archive.li/wip/uFTSB"
+      "receipt": "https://archive.li/uFTSB",
+      "receipt_history": [
+        "https://archive.li/wip/uFTSB"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T06:35:09.000Z",
+        "verified_at": "2026-12-06T06:37:46.948Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/noysc1024/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

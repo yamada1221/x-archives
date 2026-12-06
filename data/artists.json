@@ -25908,9 +25908,26 @@
       "added_at": "2026-12-06",
       "fetch_status": "done",
       "threads_fetch_status": "none",
-      "avatar_url": "https://pbs.twimg.com/profile_images/1533372665993363457/Mzzc39Jp_400x400.jpg",
+      "avatar_url": "https://unavatar.io/x/waru_chan7?fallback=false",
       "profile_fetched_at": "2026-12-06",
-      "profile_source": "x_html"
+      "profile_source": "unavatar",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-06T04:40:26+00:00",
+        "x_account": "waru_chan7",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=waru_chan7",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/waru_chan7",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

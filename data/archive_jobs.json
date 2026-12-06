@@ -3377,13 +3377,13 @@
       "artist_id": "mwheys0bgsrr",
       "registered_handle": "SNSunyou_Master",
       "expected_x_user_id": "2013481330450022400",
-      "state": "opening",
+      "state": "skipped",
       "provider": "archive.today",
       "created_at": "2026-11-15T09:11:05.860Z",
       "attempt_count": 0,
       "next_attempt_at": 1794778431006,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:33:51.006Z",
+      "updated_at": "2026-12-06T15:10:53.575Z",
       "identity": {
         "id": "2013481330450022400",
         "handle": "SNSunyou_Master",
@@ -3392,7 +3392,7 @@
       },
       "target_url": "https://x.com/SNSunyou_Master",
       "event_key": "first:2013481330450022400:profile",
-      "last_error": ""
+      "last_error": "Xアカウントの凍結・削除を確認したため、新しく保存できず対象外にしました"
     },
     {
       "job_id": "733991f2-8bd3-4cc1-b242-4ed1f3be931c",

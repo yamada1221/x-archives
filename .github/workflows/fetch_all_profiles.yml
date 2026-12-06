@@ -43,7 +43,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5 6; do
             echo "Attempt $attempt: sync with latest main"
             git fetch origin main
             git reset --hard origin/main
@@ -65,5 +65,5 @@ jobs:
             sleep $((attempt * 2))
           done
 
-          echo "Failed to push profile updates after 3 attempts."
+          echo "Failed to push profile updates after 6 attempts."
           exit 1

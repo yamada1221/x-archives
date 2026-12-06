@@ -1,0 +1,24 @@
+name: Test daily self-check
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/health_check.py'
+      - 'tests/test_health_check.py'
+      - '.github/workflows/self_check.yml'
+      - '.github/workflows/test_health_check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run self-check tests
+        run: python -m unittest -v tests/test_health_check.py

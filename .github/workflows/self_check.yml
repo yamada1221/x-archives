@@ -1,0 +1,33 @@
+name: Daily self-check
+
+on:
+  schedule:
+    # 08:17 JST every day
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: x-archives-self-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Fetch the last two days of history for the commit check
+        run: git fetch --shallow-since="2 days ago" origin main && git reset --hard origin/main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check data, history and workflow runs, then update the self-check Issue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/health_check.py

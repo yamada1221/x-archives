@@ -9237,13 +9237,13 @@
       "artist_id": "mvkirz52abe6",
       "registered_handle": "soccer07011e",
       "expected_x_user_id": "1397197799566069768",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-09T22:10:34.979Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796564816466,
+      "next_attempt_at": 1796565056284,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T13:45:56.466Z",
+      "updated_at": "2026-12-06T13:51:56.000Z",
       "identity": {
         "id": "1397197799566069768",
         "handle": "soccer07011e",
@@ -9256,7 +9256,35 @@
       "submission_started_at": "2026-12-06T13:43:58.339Z",
       "operation_id": "f6882d26-60b2-4fad-94f1-99bd3ab8662a",
       "lease_expires_at": 1796566438339,
-      "receipt": "https://archive.li/wip/gSxmK"
+      "receipt": "https://archive.li/gSxmK",
+      "receipt_history": [
+        "https://archive.li/wip/gSxmK"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T13:47:26.000Z",
+        "verified_at": "2026-12-06T13:51:56.000Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/soccer07011e",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2129295627377152186",
+          "2129284891875619170",
+          "2124532976122024183",
+          "2110925775461556418",
+          "2110924332461601192",
+          "2071686464455532876",
+          "2067055703437836754",
+          "2065237475451347126",
+          "2060653377365946476",
+          "2059428985688535362"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "4bef5b21-78de-4e19-a96d-ba574f4a8957",

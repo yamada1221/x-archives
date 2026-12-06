@@ -9978,13 +9978,33 @@
           "status": "done",
           "target_url": "https://x.com/kei_name7/with_replies",
           "saved_at": "2026-10-15T02:30:13.633Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/cgfGF",
+          "target_url": "https://x.com/kei_name7",
+          "requested_target_url": "https://x.com/kei_name7",
+          "status": "done",
+          "job_id": "f76811f3-d3c1-47f6-a4cd-2eaaa3b94cf5",
+          "event_key": "first:1483235837932601344:profile",
+          "x_user_id": "1483235837932601344",
+          "requested_at": "2026-12-06T06:20:48.171Z",
+          "captured_at": "2026-12-06T06:21:15.000Z",
+          "saved_at": "2026-12-06T06:24:46.507Z",
+          "content_verified_at": "2026-12-06T06:24:46.507Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.14-214402/https://x.com/kei_name7/with_replies",
+      "archive_url": "https://archive.li/cgfGF",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/kei_name7/with_replies",
-      "archive_checked_at": "2026-10-15T02:30:13.633Z",
+      "archive_target_url": "https://x.com/kei_name7",
+      "archive_checked_at": "2026-12-06T06:24:46.507Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-05T13:30:19+00:00",

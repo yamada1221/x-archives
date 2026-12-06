@@ -1589,9 +1589,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-09T22:10:34.979Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794768891584,
+      "next_attempt_at": 1796564698339,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T18:54:51.584Z",
+      "updated_at": "2026-12-06T13:44:56.836Z",
       "identity": {
         "id": "630016998",
         "handle": "marines_swimmer",
@@ -1600,7 +1600,7 @@
       },
       "target_url": "https://x.com/marines_swimmer",
       "event_key": "first:630016998:profile",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "4d1666e7-11da-422f-9105-0ca0d0769bda",

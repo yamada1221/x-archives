@@ -12277,13 +12277,33 @@
           "status": "done",
           "target_url": "https://x.com/soccer07011e/with_replies",
           "saved_at": "2026-10-23T05:22:33.910Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/gSxmK",
+          "target_url": "https://x.com/soccer07011e",
+          "requested_target_url": "https://x.com/soccer07011e",
+          "status": "done",
+          "job_id": "1ff0f94f-48cc-425d-9533-4a40345f83f0",
+          "event_key": "first:1397197799566069768:profile",
+          "x_user_id": "1397197799566069768",
+          "requested_at": "2026-12-06T13:43:58.339Z",
+          "captured_at": "2026-12-06T13:47:26.000Z",
+          "saved_at": "2026-12-06T13:51:56.000Z",
+          "content_verified_at": "2026-12-06T13:51:56.000Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.23-051928/https://x.com/soccer07011e/with_replies",
+      "archive_url": "https://archive.li/gSxmK",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/soccer07011e/with_replies",
-      "archive_checked_at": "2026-10-23T05:22:33.910Z",
+      "archive_target_url": "https://x.com/soccer07011e",
+      "archive_checked_at": "2026-12-06T13:51:56.000Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-06T13:43:31+00:00",

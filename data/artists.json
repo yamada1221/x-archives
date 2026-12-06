@@ -12442,13 +12442,33 @@
           "status": "done",
           "target_url": "https://x.com/marines_swimmer/with_replies",
           "saved_at": "2026-10-24T04:11:56.066Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/9pE1a",
+          "target_url": "https://x.com/marines_swimmer",
+          "requested_target_url": "https://x.com/marines_swimmer",
+          "status": "done",
+          "job_id": "4bef5b21-78de-4e19-a96d-ba574f4a8957",
+          "event_key": "first:630016998:profile",
+          "x_user_id": "630016998",
+          "requested_at": "2026-12-06T13:46:58.339Z",
+          "captured_at": "2026-12-06T13:47:20.000Z",
+          "saved_at": "2026-12-06T13:50:56.525Z",
+          "content_verified_at": "2026-12-06T13:50:56.525Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.10.24-040915/https://x.com/marines_swimmer/with_replies",
+      "archive_url": "https://archive.li/9pE1a",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/marines_swimmer/with_replies",
-      "archive_checked_at": "2026-10-24T04:11:56.066Z",
+      "archive_target_url": "https://x.com/marines_swimmer",
+      "archive_checked_at": "2026-12-06T13:50:56.525Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-06T13:43:31+00:00",

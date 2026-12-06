@@ -265,7 +265,7 @@
       let added = 0;
       for (const a of data.artists) {
         if (added >= 5) break;
-        if (!C.eligible(a, this.config.provider)) continue;
+        if (!C.eligible(a, this.config.provider) || C.suspendedUnsaved(a)) continue;
         for (const targetKind of C.repliesTagged(a) ? ['profile', 'replies'] : ['profile']) {
         if (added >= 5) break;
         if (C.completed(a, targetKind)) continue;
@@ -284,7 +284,7 @@
         added++;
         }
       }
-      state.candidateCount = data.artists.reduce((n,a) => n + (C.eligible(a, this.config.provider) ? Number(!C.completed(a)) + Number(C.repliesTagged(a) && !C.completed(a, 'replies')) : 0), 0);
+      state.candidateCount = data.artists.reduce((n,a) => n + (C.eligible(a, this.config.provider) && !C.suspendedUnsaved(a) ? Number(!C.completed(a)) + Number(C.repliesTagged(a) && !C.completed(a, 'replies')) : 0), 0);
       state.nextScanAt = this.now() + 6 * C.HOUR;
       await this.save(state);
     }
@@ -304,6 +304,10 @@
       const a = await this.currentArtist(job);
       if (!C.sameAccount(a, job) || (job.kind !== 'connection_test' && C.completed(a, job.target_kind || 'profile'))) {
         job.state = 'canceled'; job.last_error = '登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました';
+        this.put(state, job); await this.save(state); await this.ghost.close(job); return null;
+      }
+      if (job.kind !== 'connection_test' && C.suspendedUnsaved(a) && !job.receipt && !job.submission_started_at) {
+        job.state = 'skipped'; job.last_error = 'Xアカウントの凍結を確認し、保存済みの記録もないため対象外にしました';
         this.put(state, job); await this.save(state); await this.ghost.close(job); return null;
       }
       return a;
@@ -505,7 +509,7 @@
         // Re-read registration after the reservation: concurrent edits cannot
         // silently redirect the capture to a different person.
         const current = await this.currentArtist(job);
-        if (!C.sameAccount(current, job) || !await this.canSubmit(job)) {
+        if (!C.sameAccount(current, job) || C.suspendedUnsaved(current) || !await this.canSubmit(job)) {
           job.state = 'canceled'; job.last_error = '送信直前に設定または対象が変わったため中止しました'; this.put(state, job); return;
         }
         const sent = await this.ghost.submit(job);

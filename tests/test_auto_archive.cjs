@@ -1208,3 +1208,31 @@ test('waiting for human confirmation does not push a commit every minute',async(
   const shared=a.docs.get(JOBS).jobs.find(r=>r.job_id===original.job_id);
   assert.ok(['processing','succeeded'].includes(shared.state));assert.equal(shared.access_wait,undefined);assert.equal(shared.attempt_count,1);
 });
+
+const suspendedMonitoring={status:'unavailable',confirmed_reason:'suspended',last_reason:'suspended',last_result:'unavailable',consecutive_unavailable:3};
+test('confirmed-suspended accounts with nothing saved are excluded from new save requests',async()=>{
+  const rows=[{...artist(),monitoring:suspendedMonitoring},
+    {...artist(),id:'suspect',x_account:'Suspect',x_user_id:'222',monitoring:{status:'active',last_reason:'suspended',last_result:'unavailable',consecutive_unavailable:1}},
+    {...artist(),id:'saved',x_account:'Saved',x_user_id:'333',note:'クソリプ',monitoring:suspendedMonitoring,
+      archives:[{status:'done',url:'https://archive.li/Ab123',target_url:'https://x.com/Saved',verified_scope:['profile']}]}];
+  const a=setup(rows,'archive.today');await a.run(true);
+  const jobs=(await a.state()).jobs;
+  assert.deepEqual(jobs.map(j=>j.artist_id).sort(),['saved','suspect']);
+  assert.equal(jobs.find(j=>j.artist_id==='saved').target_kind,'replies');
+  assert.equal((await a.state()).candidateCount,2);
+  assert.equal(C.suspendedUnsaved(rows[0]),true);assert.equal(C.suspendedUnsaved(rows[1]),false);assert.equal(C.suspendedUnsaved(rows[2]),false);
+  assert.equal(C.suspendedUnsaved({...rows[0],monitoring:{...suspendedMonitoring,status:'unknown'}}),false);
+});
+test('a queued request is set aside without a POST once the account is confirmed suspended',async()=>{
+  const a=setup();await a.run(true);
+  a.docs.get(a.config.path).artists[0].monitoring=suspendedMonitoring;a.advance();await a.run();
+  const job=(await a.state()).jobs[0];
+  assert.equal(job.state,'skipped');assert.match(job.last_error,/凍結/);assert.equal(a.calls.post,0);
+  a.advance(6*C.HOUR);await a.run(true);
+  assert.equal((await a.state()).jobs.length,1,'no new request while still suspended');
+});
+test('a request that was already sent keeps being checked after suspension',async()=>{
+  const a=setup();await a.run(true);a.advance();await a.run();assert.equal(a.calls.post,1);
+  a.docs.get(a.config.path).artists[0].monitoring=suspendedMonitoring;a.advance();await a.run();
+  assert.notEqual((await a.state()).jobs[0].state,'skipped');
+});

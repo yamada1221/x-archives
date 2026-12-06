@@ -11129,8 +11129,8 @@
           "status": "pending",
           "target_url": "https://x.com/wagatumakaitai/with_replies",
           "saved_at": "2026-10-18T23:44:21.455Z",
-          "verification_checked_at": "2026-12-06T14:28:27+00:00",
-          "verification_result": "target_unconfirmed"
+          "verification_checked_at": "2026-12-06T14:32:26+00:00",
+          "verification_result": "body_unconfirmed"
         },
         {
           "url": "https://archive.li/2026.10.20-224952/https://x.com/wagatumakaitai/with_replies",
@@ -11271,8 +11271,8 @@
           "status": "pending",
           "target_url": "https://x.com/kurfaraway/with_replies",
           "saved_at": "2026-10-18T23:45:47.764Z",
-          "verification_checked_at": "2026-12-06T14:28:27+00:00",
-          "verification_result": "target_unconfirmed"
+          "verification_checked_at": "2026-12-06T14:32:26+00:00",
+          "verification_result": "body_unconfirmed"
         },
         {
           "url": "https://archive.li/2026.10.20-231356/https://x.com/kurfaraway/status/2111901664617865432",

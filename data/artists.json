@@ -1175,7 +1175,9 @@
         "last_source": "fxtwitter",
         "last_reason": "identity_mismatch",
         "observed_username": "bumneetan",
-        "protected": false
+        "protected": false,
+        "not_found_since": "2026-10-22T09:29:26+00:00",
+        "not_found_checks": 31
       },
       "status_history": [
         {
@@ -2296,7 +2298,9 @@
         "last_source": "fxtwitter",
         "last_reason": "not_found",
         "observed_username": "Lizzy1997",
-        "protected": false
+        "protected": false,
+        "not_found_since": "2026-10-26T10:17:27+00:00",
+        "not_found_checks": 27
       },
       "avatar_url": "https://unavatar.io/x/Lizzy1997?fallback=false",
       "profile_fetched_at": "2026-09-09",
@@ -3729,7 +3733,9 @@
         "last_source": "fxtwitter",
         "last_reason": "not_found",
         "observed_username": "TIGokn4UZX61490",
-        "protected": false
+        "protected": false,
+        "not_found_since": "2026-10-18T08:55:29+00:00",
+        "not_found_checks": 35
       },
       "x_user_id": "2003125479466008577",
       "status_history": [
@@ -3786,7 +3792,9 @@
         "last_source": "fxtwitter",
         "last_reason": "not_found",
         "observed_username": "zPDUoiHH9J52MyV",
-        "protected": false
+        "protected": false,
+        "not_found_since": "2026-09-26T09:25:13+00:00",
+        "not_found_checks": 59
       },
       "x_user_id": "1084035780832505857",
       "status_history": [
@@ -7950,7 +7958,9 @@
         "last_source": "fxtwitter",
         "last_reason": "not_found",
         "observed_username": "bot164736",
-        "protected": false
+        "protected": false,
+        "not_found_since": "2026-10-14T09:35:50+00:00",
+        "not_found_checks": 41
       },
       "x_user_id": "1900933923896782849",
       "status_history": [
@@ -18066,7 +18076,9 @@
         "last_source": "fxtwitter",
         "last_reason": "not_found",
         "observed_username": "HBDrr56",
-        "protected": false
+        "protected": false,
+        "not_found_since": "2026-11-08T11:23:09+00:00",
+        "not_found_checks": 14
       },
       "x_user_id": "2084189935977017344",
       "status_history": [

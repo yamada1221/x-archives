@@ -1564,9 +1564,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-09T22:10:34.978Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794768770826,
+      "next_attempt_at": 1796539188711,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T18:52:50.826Z",
+      "updated_at": "2026-12-06T06:39:47.711Z",
       "identity": {
         "id": "1792197771740819456",
         "handle": "_watta_me",
@@ -1575,7 +1575,7 @@
       },
       "target_url": "https://x.com/_watta_me",
       "event_key": "first:1792197771740819456:profile",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "1ff0f94f-48cc-425d-9533-4a40345f83f0",

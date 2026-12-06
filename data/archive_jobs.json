@@ -9520,13 +9520,13 @@
       "registered_handle": "tkgria",
       "target_kind": "replies",
       "expected_x_user_id": "1363522164549242886",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-10T10:10:34.696Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794769611227,
+      "next_attempt_at": 1796568373252,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:06:51.227Z",
+      "updated_at": "2026-12-06T14:45:13.252Z",
       "identity": {
         "id": "1363522164549242886",
         "handle": "TKGRia",
@@ -9538,7 +9538,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-06T14:42:14.945Z",
       "operation_id": "79f7b4aa-6bf3-4595-bae6-7ef43b7bd0a0",
-      "lease_expires_at": 1796569934945
+      "lease_expires_at": 1796569934945,
+      "receipt": "https://archive.li/wip/fSIcx"
     }
   ],
   "reservations": [

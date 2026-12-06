@@ -9497,13 +9497,13 @@
       "registered_handle": "YOSHIKI_0819",
       "target_kind": "replies",
       "expected_x_user_id": "2048031363199356928",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-10T10:10:34.696Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796567475898,
+      "next_attempt_at": 1796567952956,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T14:31:14.445Z",
+      "updated_at": "2026-12-06T14:38:12.956Z",
       "identity": {
         "id": "2048031363199356928",
         "handle": "YOSHIKI0911onry",
@@ -9512,10 +9512,11 @@
       },
       "target_url": "https://x.com/YOSHIKI0911onry/with_replies",
       "event_key": "first:2048031363199356928:replies",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-06T14:34:18.069Z",
       "operation_id": "1ab676e9-0663-42b5-a49e-4864c1aca9cb",
-      "lease_expires_at": 1796569458069
+      "lease_expires_at": 1796569458069,
+      "receipt": "https://archive.li/t4wXm"
     }
   ],
   "reservations": [

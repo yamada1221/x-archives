@@ -3423,13 +3423,13 @@
       "artist_id": "mwhjwuhqzlri",
       "registered_handle": "_bebotodasqvier",
       "expected_x_user_id": "91477194",
-      "state": "opening",
+      "state": "skipped",
       "provider": "archive.today",
       "created_at": "2026-11-15T15:10:39.259Z",
       "attempt_count": 0,
       "next_attempt_at": 1794778551554,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:35:51.554Z",
+      "updated_at": "2026-12-06T15:10:53.576Z",
       "identity": {
         "id": "91477194",
         "handle": "_bebotodasqvier",
@@ -3438,7 +3438,7 @@
       },
       "target_url": "https://x.com/_bebotodasqvier",
       "event_key": "first:91477194:profile",
-      "last_error": ""
+      "last_error": "Xアカウントの凍結・削除を確認したため、新しく保存できず対象外にしました"
     },
     {
       "job_id": "c88c8538-8788-42d2-84d8-e9e3f7f56595",

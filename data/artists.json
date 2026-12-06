@@ -16764,7 +16764,21 @@
           "at": "2026-11-04T12:18:16+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2109561889734995968; screen_name=GurukunSaa"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "url": "https://archive.li/oZX1U",
+          "provider": "archive.today",
+          "status": "pending",
+          "target_url": "https://x.com/GurukunSaa",
+          "saved_at": "2026-12-06T07:45:25.391Z"
+        }
+      ],
+      "archive_status": "pending",
+      "archive_url": "https://archive.li/oZX1U",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/GurukunSaa",
+      "archive_checked_at": "2026-12-06T07:45:25.391Z"
     },
     {
       "id": "mw2qs08k0ujt",

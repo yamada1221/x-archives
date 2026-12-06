@@ -9167,6 +9167,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/jKjZ2",
+          "target_url": "https://x.com/heartcakra7/with_replies",
+          "requested_target_url": "https://x.com/heartcakra7/with_replies",
+          "status": "done",
+          "job_id": "9b30512c-503a-4ccb-8db2-2324db0d7fee",
+          "event_key": "first:957308479303073792:replies",
+          "x_user_id": "957308479303073792",
+          "requested_at": "2026-12-06T06:06:48.613Z",
+          "captured_at": "2026-10-12T09:33:19.000Z",
+          "saved_at": "2026-12-06T06:09:47.105Z",
+          "content_verified_at": "2026-12-06T06:09:47.105Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_provider": "archive.today"

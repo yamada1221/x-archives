@@ -1675,9 +1675,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-11T04:10:35.297Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794770871120,
+      "next_attempt_at": 1796571342740,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:27:51.120Z",
+      "updated_at": "2026-12-06T15:35:41.667Z",
       "identity": {
         "id": "1066854790427103232",
         "handle": "karako_mori",
@@ -1686,7 +1686,7 @@
       },
       "target_url": "https://x.com/karako_mori/with_replies",
       "event_key": "first:1066854790427103232:replies",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "fccb9b8c-5b95-47a2-9d1a-2de4c5378d07",

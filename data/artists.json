@@ -17052,6 +17052,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/sBJr4",
+          "target_url": "https://x.com/karako_mori/with_replies",
+          "requested_target_url": "https://x.com/karako_mori/with_replies",
+          "status": "done",
+          "job_id": "a2861078-5aa2-4b86-bc71-2a9d448a6e84",
+          "event_key": "first:1066854790427103232:replies",
+          "x_user_id": "1066854790427103232",
+          "requested_at": "2026-12-06T15:37:41.809Z",
+          "captured_at": "2026-12-06T15:38:11.000Z",
+          "saved_at": "2026-12-06T15:43:40.987Z",
+          "content_verified_at": "2026-12-06T15:43:40.987Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

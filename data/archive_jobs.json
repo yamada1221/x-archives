@@ -9364,13 +9364,13 @@
       "artist_id": "mvmc3sh5h12k",
       "registered_handle": "pokehanhi",
       "expected_x_user_id": "2085119719464640512",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-10T04:10:34.394Z",
       "attempt_count": 1,
       "next_attempt_at": 1796565775945,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T14:01:55.945Z",
+      "updated_at": "2026-12-06T14:02:56.044Z",
       "identity": {
         "id": "2085119719464640512",
         "handle": "pokehanhi",
@@ -9383,7 +9383,24 @@
       "submission_started_at": "2026-12-06T13:59:57.438Z",
       "operation_id": "4ceca722-0f16-4f2a-b1c1-864076f38324",
       "lease_expires_at": 1796567397438,
-      "receipt": "https://archive.li/wip/ct663"
+      "receipt": "https://archive.li/ct663",
+      "receipt_history": [
+        "https://archive.li/wip/ct663"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-06T14:00:14.000Z",
+        "verified_at": "2026-12-06T14:02:56.044Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/pokehanhi",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

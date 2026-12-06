@@ -1487,29 +1487,6 @@
       "resume_state": "queued"
     },
     {
-      "job_id": "f8063a17-e3b8-4367-adf3-b7bc91a71d92",
-      "kind": "profile",
-      "artist_id": "mvcdxsk3j3sp",
-      "registered_handle": "wagatumakaitai",
-      "expected_x_user_id": "1319630625981173760",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-09T16:10:34.827Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794787371011,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-16T00:01:51.011Z",
-      "identity": {
-        "id": "1319630625981173760",
-        "handle": "wagatumakaitai",
-        "name": "でぶねこ提督🔰（遭難者）🪼",
-        "bio": "夢は住所不定無職。泥酔してヤフオクで40年前のレトロ船ポチる→レストア→九十九島でエンジン燃えて遭難→借金して新品のエンジン買う→キャンピングカー第二形態完成→家を追い出される←🆕"
-      },
-      "target_url": "https://x.com/wagatumakaitai",
-      "event_key": "first:1319630625981173760:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "a84bab4c-b0e9-4d8c-8f8f-debc4dcfe9d2",
       "kind": "profile",
       "artist_id": "mvfhy7yt99h9",
@@ -9224,6 +9201,32 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "f8063a17-e3b8-4367-adf3-b7bc91a71d92",
+      "kind": "profile",
+      "artist_id": "mvcdxsk3j3sp",
+      "registered_handle": "wagatumakaitai",
+      "expected_x_user_id": "1319630625981173760",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-09T16:10:34.827Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794787371011,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-16T00:01:51.011Z",
+      "identity": {
+        "id": "1319630625981173760",
+        "handle": "wagatumakaitai",
+        "name": "でぶねこ提督🔰（遭難者）🪼",
+        "bio": "夢は住所不定無職。泥酔してヤフオクで40年前のレトロ船ポチる→レストア→九十九島でエンジン燃えて遭難→借金して新品のエンジン買う→キャンピングカー第二形態完成→家を追い出される←🆕"
+      },
+      "target_url": "https://x.com/wagatumakaitai",
+      "event_key": "first:1319630625981173760:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-06T06:38:48.412Z",
+      "operation_id": "dd33b6b4-4609-43c8-9d9e-2122119271dc",
+      "lease_expires_at": 1796540928412
     }
   ],
   "reservations": [
@@ -9385,6 +9388,11 @@
     {
       "job_id": "6cdfb407-98e9-44b3-a6c1-0ea298eea688",
       "at": 1796538887675,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "f8063a17-e3b8-4367-adf3-b7bc91a71d92",
+      "at": 1796539128412,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

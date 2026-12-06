@@ -6623,9 +6623,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-04T14:26:55.590Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796536381297,
+      "next_attempt_at": 1796536519172,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T05:53:01.297Z",
+      "updated_at": "2026-12-06T05:54:19.172Z",
       "identity": {
         "id": "2109561889734995968",
         "handle": "GurukunSaa",
@@ -6639,7 +6639,7 @@
       "operation_id": "81de159a-9785-43e7-b647-e0f4619922cb",
       "lease_expires_at": 1796402710788,
       "receipt": "https://archive.li/ZtnBb",
-      "verification_checks": 0,
+      "verification_checks": 1,
       "receipt_recovery_started_at": "2026-12-06T05:53:01.297Z"
     },
     {

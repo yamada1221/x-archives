@@ -20287,6 +20287,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/J53TV",
+          "target_url": "https://x.com/kitarou08/with_replies",
+          "requested_target_url": "https://x.com/kitarou08/with_replies",
+          "status": "done",
+          "job_id": "6c8b1838-2933-4e9f-98fc-03e3c1ed854f",
+          "event_key": "first:1557530345964453888:replies",
+          "x_user_id": "1557530345964453888",
+          "requested_at": "2026-12-07T19:17:37.299Z",
+          "captured_at": "2026-12-07T19:19:02.000Z",
+          "saved_at": "2026-12-07T19:21:35.328Z",
+          "content_verified_at": "2026-12-07T19:21:35.328Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

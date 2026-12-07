@@ -27169,10 +27169,27 @@
       "threads_fetch_status": "none",
       "avatar_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
       "x_bio": "",
-      "x_bio_fetched_at": "2026-12-07T15:55:21.406981+00:00",
+      "x_bio_fetched_at": "2026-12-07T15:55:24.782020+00:00",
       "x_bio_source": "fxtwitter",
       "profile_fetched_at": "2026-12-07",
-      "profile_source": "fxtwitter"
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-07T15:55:24+00:00",
+        "x_account": "f4rfdaf4",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=f4rfdaf4",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/f4rfdaf4",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

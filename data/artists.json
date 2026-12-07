@@ -19173,6 +19173,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/pUcx7",
+          "target_url": "https://x.com/amyu_kurusu/with_replies",
+          "requested_target_url": "https://x.com/amyu_kurusu/with_replies",
+          "status": "done",
+          "job_id": "8d00701e-18e9-42d4-92a4-392a40064a49",
+          "event_key": "first:800188905517551616:replies",
+          "x_user_id": "800188905517551616",
+          "requested_at": "2026-12-07T18:08:37.813Z",
+          "captured_at": "2026-11-08T05:52:36.000Z",
+          "saved_at": "2026-12-07T18:11:35.593Z",
+          "content_verified_at": "2026-12-07T18:11:35.593Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_status": "done",

@@ -10419,13 +10419,13 @@
       "artist_id": "mw7yh4e2r1jh",
       "registered_handle": "hzbselijst26213",
       "expected_x_user_id": "1972235551664377856",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T15:10:37.702Z",
       "attempt_count": 1,
       "next_attempt_at": 1796670275338,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:03:35.338Z",
+      "updated_at": "2026-12-07T19:05:35.341Z",
       "identity": {
         "id": "1972235551664377856",
         "handle": "hZbseLIjsT26213",
@@ -10438,7 +10438,24 @@
       "submission_started_at": "2026-12-07T19:01:36.771Z",
       "operation_id": "96be6b7f-59a0-4054-9a04-38f313e49f4f",
       "lease_expires_at": 1796671896771,
-      "receipt": "https://archive.li/U9HHa"
+      "receipt": "https://archive.li/U9HHa",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-10-10T11:18:28.000Z",
+        "verified_at": "2026-12-07T19:05:35.340Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/hzbselijst26213",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2108877565796692175",
+          "2108499507982065731"
+        ],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     },
     {
       "job_id": "cd77eaae-ae76-499c-a6bc-db8008770083",

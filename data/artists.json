@@ -20564,13 +20564,33 @@
           "verification_method": "manual",
           "target_url": "https://x.com/abstruct3/with_replies",
           "saved_at": "2026-11-09T11:48:37.385Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/jG148",
+          "target_url": "https://x.com/abstruct3",
+          "requested_target_url": "https://x.com/abstruct3",
+          "status": "done",
+          "job_id": "7c52275c-97a8-497b-b7b8-1116b5dc6410",
+          "event_key": "first:1119409296184205313:profile",
+          "x_user_id": "1119409296184205313",
+          "requested_at": "2026-12-07T19:22:37.373Z",
+          "captured_at": "2026-12-07T19:24:13.000Z",
+          "saved_at": "2026-12-07T19:27:35.244Z",
+          "content_verified_at": "2026-12-07T19:27:35.244Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/1DxPN",
+      "archive_url": "https://archive.li/jG148",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/abstruct3/with_replies",
-      "archive_checked_at": "2026-11-09T11:48:37.385Z",
+      "archive_target_url": "https://x.com/abstruct3",
+      "archive_checked_at": "2026-12-07T19:27:35.244Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-07T15:46:05+00:00",

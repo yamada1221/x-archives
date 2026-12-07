@@ -10667,13 +10667,13 @@
       "artist_id": "mwd90f6mexc5",
       "registered_handle": "tCoba33",
       "expected_x_user_id": "1552302620244844546",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-13T09:10:36.012Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796672257183,
+      "next_attempt_at": 1796672615300,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:37:36.183Z",
+      "updated_at": "2026-12-07T19:42:35.300Z",
       "identity": {
         "id": "1552302620244844546",
         "handle": "tCoba33",
@@ -10682,10 +10682,11 @@
       },
       "target_url": "https://x.com/tCoba33",
       "event_key": "first:1552302620244844546:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-07T19:40:36.722Z",
       "operation_id": "771193d8-d2bb-41ad-a86d-94208e941b73",
-      "lease_expires_at": 1796674236722
+      "lease_expires_at": 1796674236722,
+      "receipt": "https://archive.li/T9ZhP"
     }
   ],
   "reservations": [

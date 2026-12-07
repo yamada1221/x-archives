@@ -19509,7 +19509,34 @@
           "at": "2026-11-09T13:03:25+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1804862802143649792; screen_name=coppenhagenx"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Mfgpm",
+          "target_url": "https://x.com/coppenhagenx",
+          "requested_target_url": "https://x.com/coppenhagenx",
+          "status": "done",
+          "job_id": "a7cac152-c3a4-430e-97f5-3908f6893f92",
+          "event_key": "first:1804862802143649792:profile",
+          "x_user_id": "1804862802143649792",
+          "requested_at": "2026-12-07T18:29:37.558Z",
+          "captured_at": "2026-12-07T18:31:43.000Z",
+          "saved_at": "2026-12-07T18:33:35.420Z",
+          "content_verified_at": "2026-12-07T18:33:35.420Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/Mfgpm",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/coppenhagenx",
+      "archive_checked_at": "2026-12-07T18:33:35.420Z"
     },
     {
       "id": "mw7dfti35ffs",

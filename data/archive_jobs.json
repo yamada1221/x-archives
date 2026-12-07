@@ -10593,13 +10593,13 @@
       "artist_id": "mw8vwqip2omf",
       "registered_handle": "87zono_erika",
       "expected_x_user_id": "751308930664443904",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-12T21:10:35.373Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796671417586,
+      "next_attempt_at": 1796671775182,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:23:36.586Z",
+      "updated_at": "2026-12-07T19:28:35.182Z",
       "identity": {
         "id": "751308930664443904",
         "handle": "87zono_erika",
@@ -10608,10 +10608,11 @@
       },
       "target_url": "https://x.com/87zono_erika",
       "event_key": "first:751308930664443904:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-07T19:26:37.002Z",
       "operation_id": "85eb4d09-7eff-4d21-b1b8-b27cfdff8bb9",
-      "lease_expires_at": 1796673397002
+      "lease_expires_at": 1796673397002,
+      "receipt": "https://archive.li/nd4tF"
     }
   ],
   "reservations": [

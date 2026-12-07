@@ -19639,6 +19639,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/PRDHL",
+          "target_url": "https://x.com/ranken00/with_replies",
+          "requested_target_url": "https://x.com/ranken00/with_replies",
+          "status": "done",
+          "job_id": "dbb91b49-336a-4478-b770-3cdadbb0abf6",
+          "event_key": "first:2882168778:replies",
+          "x_user_id": "2882168778",
+          "requested_at": "2026-12-07T18:53:38.867Z",
+          "captured_at": "2026-12-07T18:53:55.000Z",
+          "saved_at": "2026-12-07T18:57:35.169Z",
+          "content_verified_at": "2026-12-07T18:57:35.169Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

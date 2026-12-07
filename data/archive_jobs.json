@@ -10139,13 +10139,13 @@
       "artist_id": "mw6fvigavlye",
       "registered_handle": "bellaernes816",
       "expected_x_user_id": "2039942720081244160",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-11T21:10:35.651Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796666978219,
+      "next_attempt_at": 1796667335208,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T18:09:37.219Z",
+      "updated_at": "2026-12-07T18:14:35.208Z",
       "identity": {
         "id": "2039942720081244160",
         "handle": "BellaErnes816",
@@ -10154,10 +10154,11 @@
       },
       "target_url": "https://x.com/BellaErnes816",
       "event_key": "first:2039942720081244160:profile",
-      "last_error": "保存依頼の間隔を空けて待機しています",
+      "last_error": "",
       "submission_started_at": "2026-12-07T18:12:36.835Z",
       "operation_id": "28512f8f-b625-49a8-954c-5661f6144c4e",
-      "lease_expires_at": 1796668956835
+      "lease_expires_at": 1796668956835,
+      "receipt": "https://archive.li/wip/WTEJd"
     }
   ],
   "reservations": [

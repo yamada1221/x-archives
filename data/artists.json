@@ -20919,7 +20919,34 @@
           "at": "2026-11-12T12:57:00+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2056563884988026880; screen_name=GoemonBolognese"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/S7KZC",
+          "target_url": "https://x.com/goemonbolognese",
+          "requested_target_url": "https://x.com/GoemonBolognese",
+          "status": "done",
+          "job_id": "83eeb3af-d14f-4a3b-8206-8fa977d73078",
+          "event_key": "first:2056563884988026880:profile",
+          "x_user_id": "2056563884988026880",
+          "requested_at": "2026-12-07T19:31:38.720Z",
+          "captured_at": "2026-12-07T19:32:00.000Z",
+          "saved_at": "2026-12-07T19:35:36.058Z",
+          "content_verified_at": "2026-12-07T19:35:36.058Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/S7KZC",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/goemonbolognese",
+      "archive_checked_at": "2026-12-07T19:35:36.058Z"
     },
     {
       "id": "mwc59rp2wwx9",

@@ -27024,7 +27024,7 @@
     },
     {
       "id": "mxd61kwfz8b0",
-      "name": "oq0iq",
+      "name": "ＭＩＴＵＲＵ",
       "x_account": "oq0iq",
       "threads_account": "",
       "threads_share_url": "",
@@ -27041,8 +27041,14 @@
       ],
       "threads_posts": [],
       "added_at": "2026-12-07",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1917408031115206657/S3nOCDbA_normal.jpg",
+      "x_bio": "世界情勢、国内情勢を歴史的視点から見つめています。趣味は詩や論文を書くことです。よろしくお願いします。",
+      "x_bio_fetched_at": "2026-12-07T11:07:33.079515+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-07",
+      "profile_source": "fxtwitter"
     }
   ],
   "monitoring_summary": {

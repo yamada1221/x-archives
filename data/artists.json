@@ -21306,6 +21306,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/y1SDk",
+          "target_url": "https://x.com/tcoba33/with_replies",
+          "requested_target_url": "https://x.com/tCoba33/with_replies",
+          "status": "done",
+          "job_id": "8cefe6ac-bebf-485f-a996-09f4b4d73ebe",
+          "event_key": "first:1552302620244844546:replies",
+          "x_user_id": "1552302620244844546",
+          "requested_at": "2026-12-07T19:59:37.344Z",
+          "captured_at": "2026-12-07T20:00:02.000Z",
+          "saved_at": "2026-12-07T20:03:35.183Z",
+          "content_verified_at": "2026-12-07T20:03:35.183Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

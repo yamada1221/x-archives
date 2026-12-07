@@ -1689,9 +1689,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-12T03:10:35.240Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794772610817,
+      "next_attempt_at": 1796667697534,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:56:50.817Z",
+      "updated_at": "2026-12-07T18:21:36.534Z",
       "identity": {
         "id": "1828459645029228548",
         "handle": "t_asuka_2003",
@@ -1700,7 +1700,7 @@
       },
       "target_url": "https://x.com/t_asuka_2003",
       "event_key": "first:1828459645029228548:profile",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "ced57796-9641-46ef-9ea0-02211941452b",

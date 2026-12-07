@@ -10707,13 +10707,13 @@
       "artist_id": "mwc67duha5v2",
       "registered_handle": "gudetama339",
       "expected_x_user_id": "4679384198",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-13T09:10:36.012Z",
       "attempt_count": 1,
       "next_attempt_at": 1796672975249,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:48:35.249Z",
+      "updated_at": "2026-12-07T19:49:35.599Z",
       "identity": {
         "id": "4679384198",
         "handle": "gudetama339",
@@ -10726,7 +10726,30 @@
       "submission_started_at": "2026-12-07T19:46:36.651Z",
       "operation_id": "b90d3c64-8e7d-4df9-8221-58de40ad61ae",
       "lease_expires_at": 1796674596651,
-      "receipt": "https://archive.li/PV7n2"
+      "receipt": "https://archive.li/PV7n2",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-04-22T02:02:50.000Z",
+        "verified_at": "2026-12-07T19:49:35.599Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/gudetama339",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2046613702171152388",
+          "2046242648206594049",
+          "2044983309617569896",
+          "2044738976561746173",
+          "2043564487933133143",
+          "2043394893813518794",
+          "2043254739941638208",
+          "2043076770187088267"
+        ],
+        "archived_user_id": "4679384198",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

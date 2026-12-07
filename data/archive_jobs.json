@@ -10593,13 +10593,13 @@
       "artist_id": "mw8vwqip2omf",
       "registered_handle": "87zono_erika",
       "expected_x_user_id": "751308930664443904",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T21:10:35.373Z",
       "attempt_count": 1,
       "next_attempt_at": 1796671775182,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:28:35.182Z",
+      "updated_at": "2026-12-07T19:29:35.638Z",
       "identity": {
         "id": "751308930664443904",
         "handle": "87zono_erika",
@@ -10612,7 +10612,27 @@
       "submission_started_at": "2026-12-07T19:26:37.002Z",
       "operation_id": "85eb4d09-7eff-4d21-b1b8-b27cfdff8bb9",
       "lease_expires_at": 1796673397002,
-      "receipt": "https://archive.li/nd4tF"
+      "receipt": "https://archive.li/nd4tF",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-11-14T00:26:37.000Z",
+        "verified_at": "2026-12-07T19:29:35.638Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/87zono_erika",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2121200346920075726",
+          "2119731737077170206",
+          "2119325715867058234",
+          "2119290658968289374",
+          "2119278422258225312"
+        ],
+        "archived_user_id": "751308930664443904",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

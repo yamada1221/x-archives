@@ -10572,13 +10572,13 @@
       "artist_id": "mw9714575rdq",
       "registered_handle": "abstruct3",
       "expected_x_user_id": "1119409296184205313",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-12T21:10:35.373Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794774830915,
+      "next_attempt_at": 1796671535189,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:33:50.915Z",
+      "updated_at": "2026-12-07T19:24:35.189Z",
       "identity": {
         "id": "1119409296184205313",
         "handle": "abstruct3",
@@ -10590,7 +10590,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-07T19:22:37.373Z",
       "operation_id": "ef0be904-fd65-4793-9e18-d897b12e9678",
-      "lease_expires_at": 1796673157373
+      "lease_expires_at": 1796673157373,
+      "receipt": "https://archive.li/wip/jG148"
     }
   ],
   "reservations": [

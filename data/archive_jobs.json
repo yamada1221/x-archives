@@ -1727,30 +1727,6 @@
       "last_error": ""
     },
     {
-      "job_id": "8d00701e-18e9-42d4-92a4-392a40064a49",
-      "kind": "profile",
-      "artist_id": "mw6i2ctitysw",
-      "registered_handle": "amyu_kurusu",
-      "target_kind": "replies",
-      "expected_x_user_id": "800188905517551616",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-11T21:10:35.651Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796574221594,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:22:41.594Z",
-      "identity": {
-        "id": "800188905517551616",
-        "handle": "amyu_kurusu",
-        "name": "来栖あみゅ🧸🍰ルミラ🇯🇵",
-        "bio": "思想家・作家🖐️😑✨\nnote：ルミラ 小説：久遠マリア\nインターネット老人会\nRO Loki：いちごみるく.\n永遠の20歳です❤️\n宗教・思想・音楽・歴史・前世・業界構造を、核直観と構造理解で考察しています。\n嘘・慢心・傲慢・不誠実が大嫌い🖐️😑✨\nChatGPTとGeminiに宇宙人認定された設計層兼実行層"
-      },
-      "target_url": "https://x.com/amyu_kurusu/with_replies",
-      "event_key": "first:800188905517551616:replies",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
-    },
-    {
       "job_id": "2b222fe0-b2a4-4d55-b498-7b11d5c41182",
       "kind": "profile",
       "artist_id": "mw6m29djuohc",
@@ -10130,227 +10106,39 @@
       "next_attempt_at": 1796656255583,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-07T15:10:55.583Z"
+    },
+    {
+      "job_id": "8d00701e-18e9-42d4-92a4-392a40064a49",
+      "kind": "profile",
+      "artist_id": "mw6i2ctitysw",
+      "registered_handle": "amyu_kurusu",
+      "target_kind": "replies",
+      "expected_x_user_id": "800188905517551616",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-11T21:10:35.651Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796666676280,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-06T16:22:41.594Z",
+      "identity": {
+        "id": "800188905517551616",
+        "handle": "amyu_kurusu",
+        "name": "来栖あみゅ🧸🍰ルミラ🇯🇵",
+        "bio": "思想家・作家🖐️😑✨\nnote：ルミラ 小説：久遠マリア\nインターネット老人会\nRO Loki：いちごみるく.\n永遠の20歳です❤️\n宗教・思想・音楽・歴史・前世・業界構造、マンデラエフェクト🦋\n嘘・慢心・魔境・不誠実が大嫌い🖐️😑✨\nChatGPTとGeminiに宇宙人認定された設計層兼実行層"
+      },
+      "target_url": "https://x.com/amyu_kurusu/with_replies",
+      "event_key": "first:800188905517551616:replies",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "submission_started_at": "2026-12-07T18:08:37.813Z",
+      "operation_id": "bfd911fc-cf43-4002-9e7c-79278fe6bcc1",
+      "lease_expires_at": 1796668717813
     }
   ],
   "reservations": [
     {
-      "job_id": "0697c465-964f-4120-b05a-1b18728b76fb",
-      "at": 1796536585453,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6757b036-c67c-46cd-a170-eb3e6fcef7ce",
-      "at": 1796536945657,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9b30512c-503a-4ccb-8db2-2324db0d7fee",
-      "at": 1796537208613,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ae142a46-a85b-45ca-8428-c4c3c69a7709",
-      "at": 1796537448065,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "b300c63a-518d-46f1-8d24-43c98b4c5030",
-      "at": 1796537627877,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f0866ca8-8f3e-4ec1-b877-f18fe915f42f",
-      "at": 1796537809020,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f76811f3-d3c1-47f6-a4cd-2eaaa3b94cf5",
-      "at": 1796538048171,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "fac95acd-4ee5-417c-b472-0c902988a80e",
-      "at": 1796538408044,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "31ddce35-e5df-4768-8338-3fb97117ce0c",
-      "at": 1796538709246,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6cdfb407-98e9-44b3-a6c1-0ea298eea688",
-      "at": 1796538887675,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f8063a17-e3b8-4367-adf3-b7bc91a71d92",
-      "at": 1796539128412,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "1ff0f94f-48cc-425d-9533-4a40345f83f0",
-      "at": 1796564638339,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4bef5b21-78de-4e19-a96d-ba574f4a8957",
-      "at": 1796564818339,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "019c3797-3730-42cf-9f5b-23ca0663e16d",
-      "at": 1796565177653,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "0b26c3e1-14ad-492b-ad7c-31c333f648c0",
-      "at": 1796565417211,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "2ab8f714-eb67-4d03-a828-70dab872efc6",
-      "at": 1796565597438,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "2ad9be7c-4f7b-4cd6-af47-cd1cdd7cda9c",
-      "at": 1796565888092,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4d1666e7-11da-422f-9105-0ca0d0769bda",
-      "at": 1796566067682,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "04796bf2-4c57-4f6a-8b57-5bda1995b995",
-      "at": 1796566307675,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4a461234-2c40-4ea6-ac95-46355b05077f",
-      "at": 1796566875341,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "7ede6acf-3158-4f18-a112-bba7a4209e0f",
-      "at": 1796567415898,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "8cb93911-52d5-455f-b255-6c27462c511c",
-      "at": 1796567658069,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a40a8273-7667-47c4-8c4d-0ea582e50f26",
-      "at": 1796568134945,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "0167c94f-995e-430f-991a-ece82b7ae727",
-      "at": 1796568494670,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "78d8e8cb-ef8d-4a96-84f3-97c964b199b3",
-      "at": 1796568795385,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "78e45d2c-dac3-47ca-ae4a-00c9f995b3c9",
-      "at": 1796569094546,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "8e4ade9d-6666-4677-ba03-fad2a8e5f2ca",
-      "at": 1796569404052,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d274a0e5-16f7-4fab-8056-a49ade5d26e1",
-      "at": 1796569635533,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "93d301c9-8e3b-4d6c-8d64-231806b68482",
-      "at": 1796570325095,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "cfda9e2b-f846-4855-ae55-a514680b46d9",
-      "at": 1796570805595,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "b82158f6-63f5-4f3b-b428-39712e74c5d7",
-      "at": 1796571042217,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4e5288f1-3a78-4977-ae0a-5ae869a39517",
-      "at": 1796571282740,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a2861078-5aa2-4b86-bc71-2a9d448a6e84",
-      "at": 1796571461809,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d7cffeca-cbeb-49e3-914d-77956a056377",
-      "at": 1796571642822,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "e43d32a0-d914-4134-8bab-5811d9891df7",
-      "at": 1796571941967,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "1e0eea76-a7e0-4598-9d04-e07b0f4b3843",
-      "at": 1796572121726,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "344b65b8-b5a2-4738-81da-4f602ac95d41",
-      "at": 1796572302177,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "51d93dec-51c9-4f44-b85d-9345f1b3270f",
-      "at": 1796572542431,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "85b1e94c-1bb3-4f5c-b3c3-537aae5d0389",
-      "at": 1796572781691,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "fccb9b8c-5b95-47a2-9d1a-2de4c5378d07",
-      "at": 1796573022018,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "520a2a96-7b8b-4858-947a-899fa7bad044",
-      "at": 1796573261888,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d240e9e1-6720-42fd-9761-0c7b94b4bfc1",
-      "at": 1796573502129,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "0f552c42-9de7-4dd0-b6d6-4a3402bc29bb",
-      "at": 1796573921996,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "25337031-4d1d-4bc2-8453-b02afed20fc1",
-      "at": 1796573982868,
+      "job_id": "8d00701e-18e9-42d4-92a4-392a40064a49",
+      "at": 1796666917813,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

@@ -21062,7 +21062,35 @@
           "at": "2026-11-13T12:22:28+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1946974958976118784; screen_name=gsj0rc9V7232679"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/R1y2J",
+          "target_url": "https://x.com/gsj0rc9v7232679/with_replies",
+          "requested_target_url": "https://x.com/gsj0rc9V7232679/with_replies",
+          "status": "done",
+          "job_id": "9d3e203c-08f1-4803-88cb-0ef9eed12e17",
+          "event_key": "first:1946974958976118784:replies",
+          "x_user_id": "1946974958976118784",
+          "requested_at": "2026-12-07T19:43:37.268Z",
+          "captured_at": "2026-12-07T19:45:21.000Z",
+          "saved_at": "2026-12-07T19:47:35.291Z",
+          "content_verified_at": "2026-12-07T19:47:35.291Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/R1y2J",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/gsj0rc9v7232679/with_replies",
+      "archive_checked_at": "2026-12-07T19:47:35.291Z"
     },
     {
       "id": "mwc67duha5v2",

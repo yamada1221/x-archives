@@ -10765,13 +10765,13 @@
       "artist_id": "mwdiirjw3cjy",
       "registered_handle": "zri7nj",
       "expected_x_user_id": "2071676580209086464",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-13T15:10:40.427Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794776391564,
+      "next_attempt_at": 1796673515255,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:59:51.564Z",
+      "updated_at": "2026-12-07T19:57:35.255Z",
       "identity": {
         "id": "2071676580209086464",
         "handle": "zri7nj",
@@ -10783,7 +10783,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-07T19:55:37.257Z",
       "operation_id": "5edd7270-6b1b-48dc-8df9-9a1c780a555f",
-      "lease_expires_at": 1796675137257
+      "lease_expires_at": 1796675137257,
+      "receipt": "https://archive.li/rUsUj"
     }
   ],
   "reservations": [

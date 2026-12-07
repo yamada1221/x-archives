@@ -1685,13 +1685,13 @@
       "artist_id": "mw7pog7b55z2",
       "registered_handle": "goto5535525",
       "expected_x_user_id": "2087067932459491328",
-      "state": "opening",
+      "state": "canceled",
       "provider": "archive.today",
       "created_at": "2026-11-12T15:10:37.702Z",
       "attempt_count": 0,
       "next_attempt_at": 1794773750809,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:15:50.809Z",
+      "updated_at": "2026-12-07T19:08:36.691Z",
       "identity": {
         "id": "2087067932459491328",
         "handle": "goto5535525",
@@ -1700,7 +1700,7 @@
       },
       "target_url": "https://x.com/goto5535525",
       "event_key": "first:2087067932459491328:profile",
-      "last_error": ""
+      "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
       "job_id": "4a46ce46-3ed0-4bc9-b409-80493db98ec4",

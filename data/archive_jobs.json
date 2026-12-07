@@ -9977,13 +9977,13 @@
       "artist_id": "mw6e3bafmyyo",
       "registered_handle": "LrI25SQCDcQsLMv",
       "expected_x_user_id": "1588547386842185730",
-      "state": "submission_unknown",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-11T21:10:35.651Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796574340942,
+      "next_attempt_at": 1796666795876,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-06T16:20:40.942Z",
+      "updated_at": "2026-12-07T18:05:35.876Z",
       "identity": {
         "id": "1588547386842185730",
         "handle": "LrI25SQCDcQsLMv",
@@ -9992,11 +9992,11 @@
       },
       "target_url": "https://x.com/LrI25SQCDcQsLMv",
       "event_key": "first:1588547386842185730:profile",
-      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
+      "last_error": "",
       "submission_started_at": "2026-12-06T16:18:41.996Z",
       "operation_id": "226f4383-7474-4a7d-8c8b-f05b4eeec7c2",
       "lease_expires_at": 1796575721996,
-      "access_wait": "human"
+      "receipt": "https://archive.li/bfIKL"
     },
     {
       "job_id": "25337031-4d1d-4bc2-8453-b02afed20fc1",

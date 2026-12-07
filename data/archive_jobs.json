@@ -1713,9 +1713,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-12T09:10:35.505Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794772971216,
+      "next_attempt_at": 1796668597607,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:02:51.216Z",
+      "updated_at": "2026-12-07T18:36:36.607Z",
       "identity": {
         "id": "1943753777041092610",
         "handle": "aburaageuruf",
@@ -1724,7 +1724,7 @@
       },
       "target_url": "https://x.com/aburaageuruf",
       "event_key": "first:1943753777041092610:profile",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "9c0ef815-733b-4326-beed-8060c41404ec",

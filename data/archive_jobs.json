@@ -10374,13 +10374,13 @@
       "registered_handle": "ranken00",
       "target_kind": "replies",
       "expected_x_user_id": "2882168778",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T09:10:35.505Z",
       "attempt_count": 1,
       "next_attempt_at": 1796669795825,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T18:55:35.825Z",
+      "updated_at": "2026-12-07T18:57:35.169Z",
       "identity": {
         "id": "2882168778",
         "handle": "ranken00",
@@ -10393,7 +10393,30 @@
       "submission_started_at": "2026-12-07T18:53:38.867Z",
       "operation_id": "25201d0e-984d-4e48-8c1f-942aa9e449e1",
       "lease_expires_at": 1796671418867,
-      "receipt": "https://archive.li/wip/PRDHL"
+      "receipt": "https://archive.li/PRDHL",
+      "receipt_history": [
+        "https://archive.li/wip/PRDHL"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-07T18:53:55.000Z",
+        "verified_at": "2026-12-07T18:57:35.169Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/ranken00/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2129779891487043629",
+          "2129780294316384590",
+          "2129698293118914959",
+          "2129613662520574273"
+        ],
+        "archived_user_id": "2882168778",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "baab4af1-de4b-4fbc-8e38-e3788c7889b4",

@@ -10397,13 +10397,13 @@
       "registered_handle": "ranken00",
       "target_kind": "replies",
       "expected_x_user_id": "2882168778",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-12T09:10:35.505Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794772910936,
+      "next_attempt_at": 1796669795825,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:01:50.936Z",
+      "updated_at": "2026-12-07T18:55:35.825Z",
       "identity": {
         "id": "2882168778",
         "handle": "ranken00",
@@ -10415,7 +10415,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-07T18:53:38.867Z",
       "operation_id": "25201d0e-984d-4e48-8c1f-942aa9e449e1",
-      "lease_expires_at": 1796671418867
+      "lease_expires_at": 1796671418867,
+      "receipt": "https://archive.li/wip/PRDHL"
     }
   ],
   "reservations": [

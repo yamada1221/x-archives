@@ -1816,30 +1816,6 @@
       "last_error": ""
     },
     {
-      "job_id": "9d3e203c-08f1-4803-88cb-0ef9eed12e17",
-      "kind": "profile",
-      "artist_id": "mwc59rp2wwx9",
-      "registered_handle": "gsj0rc9v7232679",
-      "target_kind": "replies",
-      "expected_x_user_id": "1946974958976118784",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-13T09:10:36.012Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794775611217,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:46:51.217Z",
-      "identity": {
-        "id": "1946974958976118784",
-        "handle": "gsj0rc9V7232679",
-        "name": "こ",
-        "bio": ""
-      },
-      "target_url": "https://x.com/gsj0rc9V7232679/with_replies",
-      "event_key": "first:1946974958976118784:replies",
-      "last_error": ""
-    },
-    {
       "job_id": "ada9eac2-cbb0-46c2-aad3-563cbbac49bf",
       "kind": "profile",
       "artist_id": "mwc67duha5v2",
@@ -10687,6 +10663,33 @@
       "operation_id": "771193d8-d2bb-41ad-a86d-94208e941b73",
       "lease_expires_at": 1796674236722,
       "receipt": "https://archive.li/T9ZhP"
+    },
+    {
+      "job_id": "9d3e203c-08f1-4803-88cb-0ef9eed12e17",
+      "kind": "profile",
+      "artist_id": "mwc59rp2wwx9",
+      "registered_handle": "gsj0rc9v7232679",
+      "target_kind": "replies",
+      "expected_x_user_id": "1946974958976118784",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-13T09:10:36.012Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794775611217,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T20:46:51.217Z",
+      "identity": {
+        "id": "1946974958976118784",
+        "handle": "gsj0rc9V7232679",
+        "name": "こ",
+        "bio": ""
+      },
+      "target_url": "https://x.com/gsj0rc9V7232679/with_replies",
+      "event_key": "first:1946974958976118784:replies",
+      "last_error": "",
+      "submission_started_at": "2026-12-07T19:43:37.268Z",
+      "operation_id": "91edc363-0761-4115-88fb-43488c5704e6",
+      "lease_expires_at": 1796674417268
     }
   ],
   "reservations": [
@@ -10813,6 +10816,11 @@
     {
       "job_id": "4410f8e9-0329-4b21-b400-9dbef9efdbc3",
       "at": 1796672436722,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "9d3e203c-08f1-4803-88cb-0ef9eed12e17",
+      "at": 1796672617268,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

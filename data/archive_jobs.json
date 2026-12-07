@@ -1803,9 +1803,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-13T03:10:35.053Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794775490766,
+      "next_attempt_at": 1796671958720,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:44:50.766Z",
+      "updated_at": "2026-12-07T19:32:36.357Z",
       "identity": {
         "id": "2056563884988026880",
         "handle": "GoemonBolognese",
@@ -1814,7 +1814,7 @@
       },
       "target_url": "https://x.com/GoemonBolognese/with_replies",
       "event_key": "first:2056563884988026880:replies",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "f8d005ef-3e5f-4128-8d89-78d2f01717b4",

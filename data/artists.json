@@ -27045,10 +27045,27 @@
       "threads_fetch_status": "none",
       "avatar_url": "https://pbs.twimg.com/profile_images/1917408031115206657/S3nOCDbA_normal.jpg",
       "x_bio": "世界情勢、国内情勢を歴史的視点から見つめています。趣味は詩や論文を書くことです。よろしくお願いします。",
-      "x_bio_fetched_at": "2026-12-07T11:07:33.079515+00:00",
+      "x_bio_fetched_at": "2026-12-07T11:07:37.029581+00:00",
       "x_bio_source": "fxtwitter",
       "profile_fetched_at": "2026-12-07",
-      "profile_source": "fxtwitter"
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-07T11:07:37+00:00",
+        "x_account": "oq0iq",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=oq0iq",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/oq0iq",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

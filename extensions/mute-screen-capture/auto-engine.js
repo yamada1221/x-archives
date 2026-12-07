@@ -12,8 +12,11 @@
   const MANUAL_RECEIPT_REPLACEMENT_ERRORS = new Set(['保存先の対象URLが一致しません', '保存先の対象アカウントが一致しません',
     '保存先は返信タブです。プロフィールの保存結果を選んでください', '保存先はプロフィールです。返信タブの保存結果を選んでください',
     '保存対象の種類が一致しません',
-    // The saved page could not be read or did not show enough evidence. Another
-    // save may be readable; it still goes through the full verification.
+    // Every other way a saved result can fail its check: the page could not be
+    // read, showed too little, or belonged to someone else. Another save may
+    // pass, and it still goes through the full verification.
+    '保存対象のURLを確認できません', '保存先の対象URLを確認できません', '保存先の取得時刻を確認できません',
+    '返信タブの本文を確認できません', '保存本文の数値IDが別のアカウントです',
     ...BODY_READER_ERRORS]);
   // Waiting jobs are rescheduled every minute. Those timestamps only matter to
   // this browser, so pushing them to GitHub would create a commit per minute.

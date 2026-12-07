@@ -495,7 +495,9 @@ test('manual correction of a mismatched receipt preserves the profile job and hi
   for(const last_error of ['保存先の対象URLが一致しません','保存先の対象アカウントが一致しません',
     '保存先は返信タブです。プロフィールの保存結果を選んでください','保存先はプロフィールです。返信タブの保存結果を選んでください',
     '保存対象の種類が一致しません','プロフィール本文・対象ハンドルを確認できません',
-    '本文から同じアカウントだと確認する証拠が不足しています','過去の保存を採用するには、保存本文の数値IDによる照合が必要です']){
+    '本文から同じアカウントだと確認する証拠が不足しています','過去の保存を採用するには、保存本文の数値IDによる照合が必要です',
+    '保存対象のURLを確認できません','保存先の対象URLを確認できません','保存先の取得時刻を確認できません',
+    '返信タブの本文を確認できません','保存本文の数値IDが別のアカウントです']){
     const a=setup([artist()],'archive.today');a.config.enabled=false;
     const old=await seedBodyFailure(a,{receipt:'https://archive.li/Rep01',receipt_history:['https://archive.li/wip/Rep01'],last_error});
     await a.engine.adopt(old.job_id,'https://archive.li/Pro01');
@@ -542,8 +544,6 @@ test('manual receipt replacement is unavailable outside mismatch or unreadable-b
   const cases=[
     {state:'succeeded',last_error:mismatch,error:/すでに保存済み/},
     {state:'processing',last_error:mismatch},{state:'verifying',last_error:mismatch},
-    {last_error:'保存本文の数値IDが別のアカウントです'},
-    {last_error:'保存先の対象URLを確認できません'},
     {last_error:'保存先で人間確認・アクセス制限が必要です'},
     {last_error:mismatch,newReceipt:'https://ghostarchive.org/archive/Pro01',error:/同じ保存先/}
   ];
@@ -1273,4 +1273,17 @@ test('unsent requests of a suspended account that has earlier saves are set asid
   assert.equal(after.find(j=>j.job_id===job.job_id).state,'skipped');
   assert.notEqual(after.find(j=>j.job_id==='sent').state,'skipped');
   assert.equal(after.length,2);assert.equal(a.calls.post,0);
+});
+
+test('every receipt verification failure reason can be corrected by choosing another save',async()=>{
+  const src=require('fs').readFileSync(require('path').join(__dirname,'../extensions/mute-screen-capture/auto-core.js'),'utf8');
+  const reasons=[...new Set([...src.matchAll(/return \{ ok: false, reason: '([^']+)' \}/g)].map(m=>m[1]))];
+  assert.ok(reasons.includes('保存先の対象URLを確認できません'),'reason list found');
+  for(const reason of reasons){
+    const a=setup([artist()],'archive.today');a.config.enabled=false;
+    const old=await seedBodyFailure(a,{receipt:'https://archive.li/Rep01',last_error:reason});
+    await a.engine.adopt(old.job_id,'https://archive.li/Pro01');
+    const job=(await a.state()).jobs.find(j=>j.job_id===old.job_id);
+    assert.equal(job.receipt,'https://archive.li/Pro01',reason);
+  }
 });

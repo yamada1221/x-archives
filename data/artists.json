@@ -27193,7 +27193,7 @@
     },
     {
       "id": "mxdksblbe2zv",
-      "name": "yisvin",
+      "name": "蚊子",
       "x_account": "yisvin",
       "threads_account": "",
       "threads_share_url": "",
@@ -27203,8 +27203,31 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-07",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2014145046950412289/7nLv9XAI_normal.jpg",
+      "x_bio": "🤖 AI｜商业｜金钱与人性  \n🛠️ 折腾产品，折腾生意  \n👀 聊点真实的社会观察",
+      "x_bio_fetched_at": "2026-12-07T18:00:16.350783+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-07",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-07T18:00:16+00:00",
+        "x_account": "yisvin",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=yisvin",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/yisvin",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

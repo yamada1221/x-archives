@@ -10549,13 +10549,13 @@
       "artist_id": "mw9714575rdq",
       "registered_handle": "abstruct3",
       "expected_x_user_id": "1119409296184205313",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T21:10:35.373Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796671535189,
+      "next_attempt_at": 1796671595327,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:24:35.189Z",
+      "updated_at": "2026-12-07T19:27:35.244Z",
       "identity": {
         "id": "1119409296184205313",
         "handle": "abstruct3",
@@ -10568,7 +10568,24 @@
       "submission_started_at": "2026-12-07T19:22:37.373Z",
       "operation_id": "ef0be904-fd65-4793-9e18-d897b12e9678",
       "lease_expires_at": 1796673157373,
-      "receipt": "https://archive.li/wip/jG148"
+      "receipt": "https://archive.li/jG148",
+      "receipt_history": [
+        "https://archive.li/wip/jG148"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-07T19:24:13.000Z",
+        "verified_at": "2026-12-07T19:27:35.244Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/abstruct3",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "ea83c1c9-1176-4f0c-8e20-4ab98cc43d81",

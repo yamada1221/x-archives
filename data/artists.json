@@ -19062,13 +19062,33 @@
           "verification_method": "manual",
           "target_url": "https://x.com/bellaernes816/with_replies",
           "saved_at": "2026-11-07T13:40:01.451Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/WTEJd",
+          "target_url": "https://x.com/bellaernes816",
+          "requested_target_url": "https://x.com/BellaErnes816",
+          "status": "done",
+          "job_id": "bbd868d7-3eb8-4a4c-b2fe-29c36cb78b3f",
+          "event_key": "first:2039942720081244160:profile",
+          "x_user_id": "2039942720081244160",
+          "requested_at": "2026-12-07T18:12:36.835Z",
+          "captured_at": "2026-12-07T18:14:19.000Z",
+          "saved_at": "2026-12-07T18:17:35.196Z",
+          "content_verified_at": "2026-12-07T18:17:35.196Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.11.07-133657/https://x.com/bellaernes816/with_replies",
+      "archive_url": "https://archive.li/WTEJd",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/bellaernes816/with_replies",
-      "archive_checked_at": "2026-11-07T13:40:01.451Z",
+      "archive_target_url": "https://x.com/bellaernes816",
+      "archive_checked_at": "2026-12-07T18:17:35.196Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-07T15:46:05+00:00",

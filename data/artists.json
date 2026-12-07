@@ -26986,7 +26986,7 @@
     },
     {
       "id": "mxcw62ollvqp",
-      "name": "_Ashukoma_",
+      "name": "あしゅこま",
       "x_account": "_Ashukoma_",
       "threads_account": "",
       "threads_share_url": "",
@@ -26996,8 +26996,31 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-07",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1757816165953597440/TvTInJM6_normal.jpg",
+      "x_bio": "ふてくされた魂 この色をなんと呼ぼう",
+      "x_bio_fetched_at": "2026-12-07T06:31:06.198586+00:00",
+      "x_bio_source": "fxtwitter",
+      "profile_fetched_at": "2026-12-07",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-07T06:31:06+00:00",
+        "x_account": "_Ashukoma_",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=_Ashukoma_",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/_Ashukoma_",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

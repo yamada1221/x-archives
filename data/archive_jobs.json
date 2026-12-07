@@ -10346,13 +10346,13 @@
       "registered_handle": "Yamadaawvh",
       "target_kind": "replies",
       "expected_x_user_id": "2014885701381455879",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-12T09:10:35.505Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794773391407,
+      "next_attempt_at": 1796669315383,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:09:51.407Z",
+      "updated_at": "2026-12-07T18:47:35.383Z",
       "identity": {
         "id": "2014885701381455879",
         "handle": "Yamadaawvh",
@@ -10364,7 +10364,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-07T18:45:36.639Z",
       "operation_id": "a0af03dd-7256-4b10-bd0d-3bbe22b06334",
-      "lease_expires_at": 1796670936639
+      "lease_expires_at": 1796670936639,
+      "receipt": "https://archive.li/wip/haQJC"
     }
   ],
   "reservations": [

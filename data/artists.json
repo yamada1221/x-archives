@@ -27190,6 +27190,21 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "mxdksblbe2zv",
+      "name": "yisvin",
+      "x_account": "yisvin",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "青バッチ / インプ稼ぎ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-07",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

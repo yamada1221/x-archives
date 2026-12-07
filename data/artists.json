@@ -19597,7 +19597,34 @@
           "at": "2026-11-09T13:03:25+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2882168778; screen_name=ranken00"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/ZmEGo",
+          "target_url": "https://x.com/ranken00",
+          "requested_target_url": "https://x.com/ranken00",
+          "status": "done",
+          "job_id": "9040a70b-8c8a-48dc-840a-dc09e20d2195",
+          "event_key": "first:2882168778:profile",
+          "x_user_id": "2882168778",
+          "requested_at": "2026-12-07T18:28:36.827Z",
+          "captured_at": "2026-12-07T18:28:49.000Z",
+          "saved_at": "2026-12-07T18:34:35.407Z",
+          "content_verified_at": "2026-12-07T18:34:35.407Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/ZmEGo",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/ranken00",
+      "archive_checked_at": "2026-12-07T18:34:35.407Z"
     },
     {
       "id": "mw7gjb4zt15l",

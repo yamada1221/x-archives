@@ -20940,6 +20940,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/Vt2Cg",
+          "target_url": "https://x.com/goemonbolognese/with_replies",
+          "requested_target_url": "https://x.com/GoemonBolognese/with_replies",
+          "status": "done",
+          "job_id": "b4161aab-fddf-4a90-93d0-68dc35f54dab",
+          "event_key": "first:2056563884988026880:replies",
+          "x_user_id": "2056563884988026880",
+          "requested_at": "2026-12-07T19:36:36.844Z",
+          "captured_at": "2026-12-07T19:36:53.000Z",
+          "saved_at": "2026-12-07T19:41:35.175Z",
+          "content_verified_at": "2026-12-07T19:41:35.175Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

@@ -10325,13 +10325,13 @@
       "artist_id": "mw7lsucmfz2q",
       "registered_handle": "Yamadaawvh",
       "expected_x_user_id": "2014885701381455879",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-12T09:10:35.505Z",
       "attempt_count": 1,
-      "next_attempt_at": 1794773331198,
+      "next_attempt_at": 1796669135413,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T20:08:51.198Z",
+      "updated_at": "2026-12-07T18:44:35.413Z",
       "identity": {
         "id": "2014885701381455879",
         "handle": "Yamadaawvh",
@@ -10343,7 +10343,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-07T18:42:37.202Z",
       "operation_id": "f43271e6-8814-45ac-94d8-dc9a26c268eb",
-      "lease_expires_at": 1796670757202
+      "lease_expires_at": 1796670757202,
+      "receipt": "https://archive.li/wip/NeotR"
     }
   ],
   "reservations": [

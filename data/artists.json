@@ -20178,6 +20178,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/ruoYa",
+          "target_url": "https://x.com/hzbselijst26213/with_replies",
+          "requested_target_url": "https://x.com/hZbseLIjsT26213/with_replies",
+          "status": "done",
+          "job_id": "4a46ce46-3ed0-4bc9-b409-80493db98ec4",
+          "event_key": "first:1972235551664377856:replies",
+          "x_user_id": "1972235551664377856",
+          "requested_at": "2026-12-07T19:13:37.277Z",
+          "captured_at": "2026-12-07T19:17:18.000Z",
+          "saved_at": "2026-12-07T19:20:35.300Z",
+          "content_verified_at": "2026-12-07T19:20:35.300Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

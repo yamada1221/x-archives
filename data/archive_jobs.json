@@ -10504,13 +10504,13 @@
       "registered_handle": "hzbselijst26213",
       "target_kind": "replies",
       "expected_x_user_id": "1972235551664377856",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T21:10:35.373Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796670995439,
+      "next_attempt_at": 1796671175412,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:15:35.439Z",
+      "updated_at": "2026-12-07T19:20:35.300Z",
       "identity": {
         "id": "1972235551664377856",
         "handle": "hZbseLIjsT26213",
@@ -10523,7 +10523,25 @@
       "submission_started_at": "2026-12-07T19:13:37.277Z",
       "operation_id": "540d2083-1924-4b24-8e7a-62396234eaa2",
       "lease_expires_at": 1796672617277,
-      "receipt": "https://archive.li/wip/ruoYa"
+      "receipt": "https://archive.li/ruoYa",
+      "receipt_history": [
+        "https://archive.li/wip/ruoYa"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-07T19:17:18.000Z",
+        "verified_at": "2026-12-07T19:20:35.300Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/hzbselijst26213/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "6c8b1838-2933-4e9f-98fc-03e3c1ed854f",

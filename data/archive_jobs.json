@@ -10037,6 +10037,20 @@
       "next_attempt_at": 1796634655982,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-07T09:10:55.982Z"
+    },
+    {
+      "job_id": "a88a7f59-b6c0-41df-a693-324e6bef67d6",
+      "kind": "profile",
+      "artist_id": "mxd61kwfz8b0",
+      "registered_handle": "oq0iq",
+      "expected_x_user_id": "",
+      "state": "queued",
+      "provider": "archive.today",
+      "created_at": "2026-12-07T15:10:55.582Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1796656255582,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-07T15:10:55.582Z"
     }
   ],
   "reservations": [

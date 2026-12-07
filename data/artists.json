@@ -21193,7 +21193,34 @@
           "at": "2026-11-17T13:43:36+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=4679384198; screen_name=gudetama339"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/PV7n2",
+          "target_url": "https://x.com/gudetama339",
+          "requested_target_url": "https://x.com/gudetama339",
+          "status": "done",
+          "job_id": "ada9eac2-cbb0-46c2-aad3-563cbbac49bf",
+          "event_key": "first:4679384198:profile",
+          "x_user_id": "4679384198",
+          "requested_at": "2026-12-07T19:46:36.651Z",
+          "captured_at": "2026-04-22T02:02:50.000Z",
+          "saved_at": "2026-12-07T19:49:35.599Z",
+          "content_verified_at": "2026-12-07T19:49:35.599Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/PV7n2",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/gudetama339",
+      "archive_checked_at": "2026-12-07T19:49:35.599Z"
     },
     {
       "id": "mwd90f6mexc5",

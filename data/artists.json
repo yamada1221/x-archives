@@ -20411,7 +20411,34 @@
           "at": "2026-11-09T13:03:25+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=751308930664443904; screen_name=87zono_erika"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/nd4tF",
+          "target_url": "https://x.com/87zono_erika",
+          "requested_target_url": "https://x.com/87zono_erika",
+          "status": "done",
+          "job_id": "ea83c1c9-1176-4f0c-8e20-4ab98cc43d81",
+          "event_key": "first:751308930664443904:profile",
+          "x_user_id": "751308930664443904",
+          "requested_at": "2026-12-07T19:26:37.002Z",
+          "captured_at": "2026-11-14T00:26:37.000Z",
+          "saved_at": "2026-12-07T19:29:35.638Z",
+          "content_verified_at": "2026-12-07T19:29:35.638Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/nd4tF",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/87zono_erika",
+      "archive_checked_at": "2026-12-07T19:29:35.638Z"
     },
     {
       "id": "mw93mlva7vzr",

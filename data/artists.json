@@ -27021,6 +27021,28 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "mxd61kwfz8b0",
+      "name": "oq0iq",
+      "x_account": "oq0iq",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "ネトウヨ",
+      "tracking_mode": "record",
+      "works": [
+        {
+          "url": "https://x.com/oq0iq/status/2129525855877800148",
+          "type": "x_post",
+          "memo": "",
+          "saved_at": "2026-12-07"
+        }
+      ],
+      "threads_posts": [],
+      "added_at": "2026-12-07",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

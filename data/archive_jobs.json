@@ -10550,13 +10550,13 @@
       "registered_handle": "kitarou08",
       "target_kind": "replies",
       "expected_x_user_id": "1557530345964453888",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T21:10:35.373Z",
       "attempt_count": 1,
       "next_attempt_at": 1796671235201,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T19:19:35.201Z",
+      "updated_at": "2026-12-07T19:21:35.328Z",
       "identity": {
         "id": "1557530345964453888",
         "handle": "kitarou08",
@@ -10569,7 +10569,25 @@
       "submission_started_at": "2026-12-07T19:17:37.299Z",
       "operation_id": "9450ace3-70bc-41cb-a03e-507b72eba8a4",
       "lease_expires_at": 1796672857299,
-      "receipt": "https://archive.li/wip/J53TV"
+      "receipt": "https://archive.li/J53TV",
+      "receipt_history": [
+        "https://archive.li/wip/J53TV"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-07T19:19:02.000Z",
+        "verified_at": "2026-12-07T19:21:35.328Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/kitarou08/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

@@ -10273,13 +10273,13 @@
       "artist_id": "mw7gjb4zt15l",
       "registered_handle": "aburaageuruf",
       "expected_x_user_id": "1943753777041092610",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-12T09:10:35.505Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796668895321,
+      "next_attempt_at": 1796668955872,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-07T18:40:35.321Z",
+      "updated_at": "2026-12-07T18:43:35.441Z",
       "identity": {
         "id": "1943753777041092610",
         "handle": "aburaageuruf",
@@ -10292,7 +10292,32 @@
       "submission_started_at": "2026-12-07T18:38:37.072Z",
       "operation_id": "5d4bfe3d-4f4a-4630-a408-68f92e870064",
       "lease_expires_at": 1796670517072,
-      "receipt": "https://archive.li/wip/yuEww"
+      "receipt": "https://archive.li/yuEww",
+      "receipt_history": [
+        "https://archive.li/wip/yuEww"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-07T18:38:54.000Z",
+        "verified_at": "2026-12-07T18:43:35.441Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/aburaageuruf",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2126211695282663758",
+          "2116801157616312823",
+          "2114154691181543875",
+          "2111246758550647106",
+          "2109998024768487495",
+          "2109840736749510847",
+          "2109202157195198514"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "4ec27af0-17c9-4a69-8f49-2c9e3c3c8e43",

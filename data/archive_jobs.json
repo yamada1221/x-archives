@@ -1704,29 +1704,6 @@
       "last_error": ""
     },
     {
-      "job_id": "a7cac152-c3a4-430e-97f5-3908f6893f92",
-      "kind": "profile",
-      "artist_id": "mw7cnt6f92so",
-      "registered_handle": "coppenhagenx",
-      "expected_x_user_id": "1804862802143649792",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-12T03:10:35.240Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794772790673,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T19:59:50.673Z",
-      "identity": {
-        "id": "1804862802143649792",
-        "handle": "coppenhagenx",
-        "name": "コメント返信は見ませんので不要です。",
-        "bio": ""
-      },
-      "target_url": "https://x.com/coppenhagenx",
-      "event_key": "first:1804862802143649792:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "dbb91b49-336a-4478-b770-3cdadbb0abf6",
       "kind": "profile",
       "artist_id": "mw7dfti35ffs",
@@ -10245,6 +10222,32 @@
       "submission_started_at": "2026-12-07T18:28:36.827Z",
       "operation_id": "af704a25-bb38-408f-a365-19d555a3a052",
       "lease_expires_at": 1796669916827
+    },
+    {
+      "job_id": "a7cac152-c3a4-430e-97f5-3908f6893f92",
+      "kind": "profile",
+      "artist_id": "mw7cnt6f92so",
+      "registered_handle": "coppenhagenx",
+      "expected_x_user_id": "1804862802143649792",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-12T03:10:35.240Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794772790673,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T19:59:50.673Z",
+      "identity": {
+        "id": "1804862802143649792",
+        "handle": "coppenhagenx",
+        "name": "コメント返信は見ませんので不要です。",
+        "bio": ""
+      },
+      "target_url": "https://x.com/coppenhagenx",
+      "event_key": "first:1804862802143649792:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-07T18:29:37.558Z",
+      "operation_id": "aff45917-9ad5-4fc2-b250-39465fa9226a",
+      "lease_expires_at": 1796669977558
     }
   ],
   "reservations": [
@@ -10276,6 +10279,11 @@
     {
       "job_id": "9040a70b-8c8a-48dc-840a-dc09e20d2195",
       "at": 1796668116827,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "a7cac152-c3a4-430e-97f5-3908f6893f92",
+      "at": 1796668177558,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

@@ -2638,14 +2638,23 @@
       "kind": "profile",
       "artist_id": "mwpr7ymofcko",
       "registered_handle": "yokko0216",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "715179997539934208",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-21T03:10:41.520Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795230641520,
+      "next_attempt_at": 1796749597268,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-21T03:10:41.520Z"
+      "updated_at": "2026-12-08T17:06:37.268Z",
+      "identity": {
+        "id": "715179997539934208",
+        "handle": "yokko0216",
+        "name": "よっこ",
+        "bio": "正直いうと単なるゲームの更新情報得るためにツイッター垢作りました。\nただ最近左翼の横暴酷すぎるわ"
+      },
+      "target_url": "https://x.com/yokko0216",
+      "event_key": "first:715179997539934208:profile",
+      "last_error": ""
     },
     {
       "job_id": "07e11962-b9c6-44cb-807c-80e60801a089",

@@ -23901,7 +23901,35 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1820304326352678912; screen_name=eiganokansouiu"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/wTzom",
+          "target_url": "https://x.com/eiganokansouiu/with_replies",
+          "requested_target_url": "https://x.com/eiganokansouiu/with_replies",
+          "status": "done",
+          "job_id": "214d26a3-f09a-4547-a7f6-5dfcc2e1db43",
+          "event_key": "first:1820304326352678912:replies",
+          "x_user_id": "1820304326352678912",
+          "requested_at": "2026-12-08T14:53:36.906Z",
+          "captured_at": "2026-12-08T14:54:08.000Z",
+          "saved_at": "2026-12-08T14:58:35.478Z",
+          "content_verified_at": "2026-12-08T14:58:35.478Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/wTzom",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/eiganokansouiu/with_replies",
+      "archive_checked_at": "2026-12-08T14:58:35.478Z"
     },
     {
       "id": "mwm3w59pld0k",

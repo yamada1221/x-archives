@@ -2506,14 +2506,23 @@
       "kind": "profile",
       "artist_id": "mwmc8e0j2jpn",
       "registered_handle": "tommy0208death",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2020868146715131904",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-19T03:10:41.446Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795057841446,
+      "next_attempt_at": 1796745220207,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-19T03:10:41.446Z"
+      "updated_at": "2026-12-08T15:53:40.207Z",
+      "identity": {
+        "id": "2020868146715131904",
+        "handle": "Tommy0208death",
+        "name": "Tommy（頭数にならない）",
+        "bio": "@TOMMY5918のアカウントがロックされ、ログイン不能になったので、こちらで復活しました。\n\n高市極右政権打倒！\n憲法改悪反対！\nスパイ防止法、国旗損壊罪制定反対！\n国家情報局設置反対！\n日本軍＝自衛隊の軍拡反対！\n日米の対中国、対朝鮮戦争策動を許さない！\n露宇戦争・中東戦争の即時停戦を！\n天皇制廃止！"
+      },
+      "target_url": "https://x.com/Tommy0208death",
+      "event_key": "first:2020868146715131904:profile",
+      "last_error": ""
     },
     {
       "job_id": "be4a5ee1-61cc-4a97-ab2f-a523d8919031",

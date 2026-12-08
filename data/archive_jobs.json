@@ -11666,13 +11666,13 @@
       "registered_handle": "pDI1NB1vxY71664",
       "target_kind": "replies",
       "expected_x_user_id": "2038105448042123264",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-19T15:10:41.533Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796747436690,
+      "next_attempt_at": 1796747735233,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T16:30:36.690Z",
+      "updated_at": "2026-12-08T16:34:35.233Z",
       "identity": {
         "id": "2038105448042123264",
         "handle": "pDI1NB1vxY71664",
@@ -11684,7 +11684,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-08T16:32:37.027Z",
       "operation_id": "9e6ec099-976c-4fef-9afd-d4e40160bed7",
-      "lease_expires_at": 1796749357027
+      "lease_expires_at": 1796749357027,
+      "receipt": "https://archive.li/wip/cMZWm"
     }
   ],
   "reservations": [

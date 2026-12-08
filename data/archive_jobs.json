@@ -11154,13 +11154,13 @@
       "artist_id": "mwj21097x29z",
       "registered_handle": "ipatrioticmom4",
       "expected_x_user_id": "2087787644193550337",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-16T15:10:42.959Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796740716866,
+      "next_attempt_at": 1796741015380,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T14:38:36.866Z",
+      "updated_at": "2026-12-08T14:42:35.380Z",
       "identity": {
         "id": "2087787644193550337",
         "handle": "ipatrioticmom4",
@@ -11172,7 +11172,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-08T14:40:36.972Z",
       "operation_id": "39986e9a-6fc0-472b-acc2-dbc1091be519",
-      "lease_expires_at": 1796742636972
+      "lease_expires_at": 1796742636972,
+      "receipt": "https://archive.li/VgLlf"
     }
   ],
   "reservations": [

@@ -1839,29 +1839,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "579e125e-29ed-4eaf-919c-9f18c4e684b3",
-      "kind": "profile",
-      "artist_id": "mwfrxe0j7vkv",
-      "registered_handle": "meganemegane727",
-      "expected_x_user_id": "1032224722849689601",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-14T03:10:36.340Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794777350863,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:15:50.863Z",
-      "identity": {
-        "id": "1032224722849689601",
-        "handle": "meganemegane727",
-        "name": "片山修",
-        "bio": "丸の内で働いているコンサルマンです！１７３センチ２９歳です。ぽっちゃりさんと仲良くなりたいな！よろしくお願いします。"
-      },
-      "target_url": "https://x.com/meganemegane727",
-      "event_key": "first:1032224722849689601:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "6741d446-5bcc-416c-85ab-1bcbb88bed38",
       "kind": "profile",
       "artist_id": "mwfrxe0j7vkv",
@@ -10972,6 +10949,32 @@
       "lease_expires_at": 1796739516811,
       "receipt_checks": 1,
       "receipt": "https://archive.li/wip/ZFzVv"
+    },
+    {
+      "job_id": "579e125e-29ed-4eaf-919c-9f18c4e684b3",
+      "kind": "profile",
+      "artist_id": "mwfrxe0j7vkv",
+      "registered_handle": "meganemegane727",
+      "expected_x_user_id": "1032224722849689601",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-14T03:10:36.340Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794777350863,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T21:15:50.863Z",
+      "identity": {
+        "id": "1032224722849689601",
+        "handle": "meganemegane727",
+        "name": "片山修",
+        "bio": "丸の内で働いているコンサルマンです！１７３センチ２９歳です。ぽっちゃりさんと仲良くなりたいな！よろしくお願いします。"
+      },
+      "target_url": "https://x.com/meganemegane727",
+      "event_key": "first:1032224722849689601:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-08T13:53:38.197Z",
+      "operation_id": "70945b44-0476-4385-b721-08b1a65cd2f3",
+      "lease_expires_at": 1796739818197
     }
   ],
   "reservations": [
@@ -11153,6 +11156,11 @@
     {
       "job_id": "a39e9802-0ff8-4f74-be85-5e112c3b6aed",
       "at": 1796737716811,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "579e125e-29ed-4eaf-919c-9f18c4e684b3",
+      "at": 1796738018197,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

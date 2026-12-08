@@ -10879,13 +10879,13 @@
       "registered_handle": "shikoshikoo72",
       "target_kind": "replies",
       "expected_x_user_id": "2104007139731902464",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-13T15:10:40.427Z",
       "attempt_count": 1,
       "next_attempt_at": 1796735975320,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T13:18:35.320Z",
+      "updated_at": "2026-12-08T13:19:35.583Z",
       "identity": {
         "id": "2104007139731902464",
         "handle": "shikoshikoo72",
@@ -10898,7 +10898,25 @@
       "submission_started_at": "2026-12-08T13:16:38.119Z",
       "operation_id": "03b3fba6-fdb6-4ac6-a0dd-13a8a046d455",
       "lease_expires_at": 1796737598119,
-      "receipt": "https://archive.li/wip/a9cAZ"
+      "receipt": "https://archive.li/a9cAZ",
+      "receipt_history": [
+        "https://archive.li/wip/a9cAZ"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-08T13:17:46.000Z",
+        "verified_at": "2026-12-08T13:19:35.583Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/shikoshikoo72/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

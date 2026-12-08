@@ -25379,7 +25379,34 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=4696671206; screen_name=AAA_Aikawa"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/VO6B9",
+          "target_url": "https://x.com/aaa_aikawa",
+          "requested_target_url": "https://x.com/AAA_Aikawa",
+          "status": "done",
+          "job_id": "ff4ee663-4810-4ea1-8ad6-92f66f80f5dd",
+          "event_key": "first:4696671206:profile",
+          "x_user_id": "4696671206",
+          "requested_at": "2026-12-08T17:02:37.123Z",
+          "captured_at": "2026-12-08T17:03:06.000Z",
+          "saved_at": "2026-12-08T17:07:35.253Z",
+          "content_verified_at": "2026-12-08T17:07:35.253Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/VO6B9",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/aaa_aikawa",
+      "archive_checked_at": "2026-12-08T17:07:35.253Z"
     },
     {
       "id": "mwox29ziexmr",

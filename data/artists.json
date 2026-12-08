@@ -24362,7 +24362,35 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=496485426; screen_name=SatoshiMasutani"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/J8Knj",
+          "target_url": "https://x.com/satoshimasutani/with_replies",
+          "requested_target_url": "https://x.com/SatoshiMasutani/with_replies",
+          "status": "done",
+          "job_id": "78568c31-39f0-4347-a6bd-e0a5e401e34c",
+          "event_key": "first:496485426:replies",
+          "x_user_id": "496485426",
+          "requested_at": "2026-12-08T16:05:42.747Z",
+          "captured_at": "2026-12-08T16:06:17.000Z",
+          "saved_at": "2026-12-08T16:10:36.499Z",
+          "content_verified_at": "2026-12-08T16:10:36.499Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/J8Knj",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/satoshimasutani/with_replies",
+      "archive_checked_at": "2026-12-08T16:10:36.499Z"
     },
     {
       "id": "mwmc8e0j2jpn",

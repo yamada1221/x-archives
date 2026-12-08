@@ -24915,6 +24915,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/eQyuE",
+          "target_url": "https://x.com/poteto_v_potato/with_replies",
+          "requested_target_url": "https://x.com/poteto_v_potato/with_replies",
+          "status": "done",
+          "job_id": "e9c6a9d4-3b92-4aef-8a52-1f07b6b52bf4",
+          "event_key": "first:1359371081929248771:replies",
+          "x_user_id": "1359371081929248771",
+          "requested_at": "2026-12-08T16:39:37.675Z",
+          "captured_at": "2026-12-08T16:41:20.000Z",
+          "saved_at": "2026-12-08T16:44:35.423Z",
+          "content_verified_at": "2026-12-08T16:44:35.423Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

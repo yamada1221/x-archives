@@ -11727,13 +11727,13 @@
       "registered_handle": "poteto_v_potato",
       "target_kind": "replies",
       "expected_x_user_id": "1359371081929248771",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-19T15:10:41.533Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796748155228,
+      "next_attempt_at": 1796748215273,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T16:41:35.228Z",
+      "updated_at": "2026-12-08T16:44:35.423Z",
       "identity": {
         "id": "1359371081929248771",
         "handle": "poteto_v_potato",
@@ -11746,7 +11746,25 @@
       "submission_started_at": "2026-12-08T16:39:37.675Z",
       "operation_id": "72e4ff8c-46c1-499b-93ab-4881748a566a",
       "lease_expires_at": 1796749777675,
-      "receipt": "https://archive.li/wip/eQyuE"
+      "receipt": "https://archive.li/eQyuE",
+      "receipt_history": [
+        "https://archive.li/wip/eQyuE"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-08T16:41:20.000Z",
+        "verified_at": "2026-12-08T16:44:35.423Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/poteto_v_potato/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

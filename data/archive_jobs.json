@@ -11750,13 +11750,13 @@
       "registered_handle": "oreno199",
       "target_kind": "replies",
       "expected_x_user_id": "1234092976697044992",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-19T15:10:41.533Z",
       "attempt_count": 1,
       "next_attempt_at": 1796748515700,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T16:47:35.700Z",
+      "updated_at": "2026-12-08T16:48:35.940Z",
       "identity": {
         "id": "1234092976697044992",
         "handle": "oreno199",
@@ -11769,7 +11769,25 @@
       "submission_started_at": "2026-12-08T16:45:36.760Z",
       "operation_id": "c8617db2-39ce-4471-816a-b04eedb13e46",
       "lease_expires_at": 1796750136760,
-      "receipt": "https://archive.li/wip/lGdeq"
+      "receipt": "https://archive.li/lGdeq",
+      "receipt_history": [
+        "https://archive.li/wip/lGdeq"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-08T16:46:05.000Z",
+        "verified_at": "2026-12-08T16:48:35.940Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/oreno199/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

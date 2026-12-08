@@ -24696,7 +24696,34 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2114672650262110208; screen_name=popo_gmsu"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/eLBDd",
+          "target_url": "https://x.com/popo_gmsu",
+          "requested_target_url": "https://x.com/popo_gmsu",
+          "status": "done",
+          "job_id": "9cd28a4f-2918-4621-a713-200998bf907c",
+          "event_key": "first:2114672650262110208:profile",
+          "x_user_id": "2114672650262110208",
+          "requested_at": "2026-12-08T16:22:37.065Z",
+          "captured_at": "2026-12-08T16:23:42.000Z",
+          "saved_at": "2026-12-08T16:26:35.461Z",
+          "content_verified_at": "2026-12-08T16:26:35.461Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/eLBDd",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/popo_gmsu",
+      "archive_checked_at": "2026-12-08T16:26:35.461Z"
     },
     {
       "id": "mwmwgpiwavkw",

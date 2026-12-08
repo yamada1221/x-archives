@@ -24546,7 +24546,35 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=3318062678; screen_name=abadakedabura97"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/2Y9V6",
+          "target_url": "https://x.com/abadakedabura97/with_replies",
+          "requested_target_url": "https://x.com/abadakedabura97/with_replies",
+          "status": "done",
+          "job_id": "6dd8c132-e8a7-4eb4-8c32-c4db80ae8bca",
+          "event_key": "first:3318062678:replies",
+          "x_user_id": "3318062678",
+          "requested_at": "2026-12-08T16:11:37.323Z",
+          "captured_at": "2026-10-30T06:36:35.000Z",
+          "saved_at": "2026-12-08T16:14:35.940Z",
+          "content_verified_at": "2026-12-08T16:14:35.940Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/2Y9V6",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/abadakedabura97/with_replies",
+      "archive_checked_at": "2026-12-08T16:14:35.940Z"
     },
     {
       "id": "mwmogtvrdkmd",

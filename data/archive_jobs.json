@@ -2366,29 +2366,6 @@
       }
     },
     {
-      "job_id": "045c2d58-1350-4aca-a5a2-6c9f8f405fa8",
-      "kind": "profile",
-      "artist_id": "mwkp4hgt0qdv",
-      "registered_handle": "shunshum0626",
-      "expected_x_user_id": "1917953099970609153",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-17T15:10:42.629Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796741197506,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T14:46:37.506Z",
-      "identity": {
-        "id": "1917953099970609153",
-        "handle": "shunshum0626",
-        "name": "うんこワレ",
-        "bio": "うっひょ〜"
-      },
-      "target_url": "https://x.com/shunshum0626",
-      "event_key": "first:1917953099970609153:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "8cf8c652-61ff-4189-9a32-036e5f993ba6",
       "kind": "profile",
       "artist_id": "mwlyj3opms6s",
@@ -11216,6 +11193,32 @@
       "operation_id": "80e3b667-5513-4a1b-8767-d2f1da54d154",
       "lease_expires_at": 1796742937201,
       "receipt": "https://archive.li/WgTL2"
+    },
+    {
+      "job_id": "045c2d58-1350-4aca-a5a2-6c9f8f405fa8",
+      "kind": "profile",
+      "artist_id": "mwkp4hgt0qdv",
+      "registered_handle": "shunshum0626",
+      "expected_x_user_id": "1917953099970609153",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-17T15:10:42.629Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796741197506,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-08T14:46:37.506Z",
+      "identity": {
+        "id": "1917953099970609153",
+        "handle": "shunshum0626",
+        "name": "うんこワレ",
+        "bio": "うっひょ〜"
+      },
+      "target_url": "https://x.com/shunshum0626",
+      "event_key": "first:1917953099970609153:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-08T14:48:37.318Z",
+      "operation_id": "192a3d29-9b9a-44a7-a37c-9a9140e876d0",
+      "lease_expires_at": 1796743117318
     }
   ],
   "reservations": [
@@ -11442,6 +11445,11 @@
     {
       "job_id": "00cea6fa-eb50-4320-a4a1-9673776f28c3",
       "at": 1796741137201,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "045c2d58-1350-4aca-a5a2-6c9f8f405fa8",
+      "at": 1796741317318,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

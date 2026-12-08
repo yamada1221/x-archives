@@ -1839,30 +1839,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "a39e9802-0ff8-4f74-be85-5e112c3b6aed",
-      "kind": "profile",
-      "artist_id": "mwep3gh0l6me",
-      "registered_handle": "abcd48510381",
-      "target_kind": "replies",
-      "expected_x_user_id": "1419103095573807111",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-13T21:10:35.296Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794776931026,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:08:51.026Z",
-      "identity": {
-        "id": "1419103095573807111",
-        "handle": "abcd48510381",
-        "name": "🪱",
-        "bio": "毎朝の空気も無添加にこだわっています。雑草と泥を食して生命力を維持。文明の電波は一切遮断して生活しております。😊"
-      },
-      "target_url": "https://x.com/abcd48510381/with_replies",
-      "event_key": "first:1419103095573807111:replies",
-      "last_error": ""
-    },
-    {
       "job_id": "579e125e-29ed-4eaf-919c-9f18c4e684b3",
       "kind": "profile",
       "artist_id": "mwfrxe0j7vkv",
@@ -10967,6 +10943,33 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "a39e9802-0ff8-4f74-be85-5e112c3b6aed",
+      "kind": "profile",
+      "artist_id": "mwep3gh0l6me",
+      "registered_handle": "abcd48510381",
+      "target_kind": "replies",
+      "expected_x_user_id": "1419103095573807111",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-13T21:10:35.296Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794776931026,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T21:08:51.026Z",
+      "identity": {
+        "id": "1419103095573807111",
+        "handle": "abcd48510381",
+        "name": "田村芳江",
+        "bio": "Xを見て世のことを勉強中です🤣よろしく願います🌸"
+      },
+      "target_url": "https://x.com/abcd48510381/with_replies",
+      "event_key": "first:1419103095573807111:replies",
+      "last_error": "",
+      "submission_started_at": "2026-12-08T13:48:36.811Z",
+      "operation_id": "56d65aa8-8f5f-4cff-aa0c-b8a83bf4b0fa",
+      "lease_expires_at": 1796739516811
     }
   ],
   "reservations": [
@@ -11143,6 +11146,11 @@
     {
       "job_id": "9646ec72-ce54-4a83-ac6f-ae7f333ea732",
       "at": 1796737117497,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "a39e9802-0ff8-4f74-be85-5e112c3b6aed",
+      "at": 1796737716811,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

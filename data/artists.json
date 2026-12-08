@@ -24127,7 +24127,35 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1489902701223636992; screen_name=oonkj12__ku"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/mLkNV",
+          "target_url": "https://x.com/oonkj12__ku/with_replies",
+          "requested_target_url": "https://x.com/oonkj12__ku/with_replies",
+          "status": "done",
+          "job_id": "3e70de3c-b65f-4ce9-873f-715a89694c6a",
+          "event_key": "first:1489902701223636992:replies",
+          "x_user_id": "1489902701223636992",
+          "requested_at": "2026-12-08T15:24:41.908Z",
+          "captured_at": "2026-12-08T15:32:01.000Z",
+          "saved_at": "2026-12-08T15:38:38.755Z",
+          "content_verified_at": "2026-12-08T15:38:38.755Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/mLkNV",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/oonkj12__ku/with_replies",
+      "archive_checked_at": "2026-12-08T15:38:38.755Z"
     },
     {
       "id": "mwmc454tgpr8",

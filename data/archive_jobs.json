@@ -11612,13 +11612,13 @@
       "artist_id": "mwmtmccw1u1a",
       "registered_handle": "popo_gmsu",
       "expected_x_user_id": "2114672650262110208",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-19T09:10:42.330Z",
       "attempt_count": 1,
       "next_attempt_at": 1796747138781,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T16:24:38.781Z",
+      "updated_at": "2026-12-08T16:26:35.461Z",
       "identity": {
         "id": "2114672650262110208",
         "handle": "popo_gmsu",
@@ -11631,7 +11631,24 @@
       "submission_started_at": "2026-12-08T16:22:37.065Z",
       "operation_id": "80820f1b-6736-45d6-89bb-ad06f54d64f4",
       "lease_expires_at": 1796748757065,
-      "receipt": "https://archive.li/wip/eLBDd"
+      "receipt": "https://archive.li/eLBDd",
+      "receipt_history": [
+        "https://archive.li/wip/eLBDd"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-08T16:23:42.000Z",
+        "verified_at": "2026-12-08T16:26:35.461Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/popo_gmsu",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

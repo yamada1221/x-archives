@@ -11263,13 +11263,13 @@
       "registered_handle": "eiganokansouiu",
       "target_kind": "replies",
       "expected_x_user_id": "1820304326352678912",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-18T15:10:47.032Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796741795480,
+      "next_attempt_at": 1796741855708,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T14:55:35.480Z",
+      "updated_at": "2026-12-08T14:58:35.478Z",
       "identity": {
         "id": "1820304326352678912",
         "handle": "eiganokansouiu",
@@ -11282,7 +11282,32 @@
       "submission_started_at": "2026-12-08T14:53:36.906Z",
       "operation_id": "01f304be-f7b9-41cf-95f2-87e475465501",
       "lease_expires_at": 1796743416906,
-      "receipt": "https://archive.li/wip/wTzom"
+      "receipt": "https://archive.li/wTzom",
+      "receipt_history": [
+        "https://archive.li/wip/wTzom"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-08T14:54:08.000Z",
+        "verified_at": "2026-12-08T14:58:35.478Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/eiganokansouiu/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2130315561028690287",
+          "2130313936935510254",
+          "2130313471824920735",
+          "2130297075548238202",
+          "2130212071375839507",
+          "2130211976056107198"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

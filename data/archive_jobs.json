@@ -10956,13 +10956,13 @@
       "artist_id": "mwfrxe0j7vkv",
       "registered_handle": "meganemegane727",
       "expected_x_user_id": "1032224722849689601",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-14T03:10:36.340Z",
       "attempt_count": 1,
       "next_attempt_at": 1796738195166,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T13:55:35.166Z",
+      "updated_at": "2026-12-08T13:57:35.853Z",
       "identity": {
         "id": "1032224722849689601",
         "handle": "meganemegane727",
@@ -10975,7 +10975,27 @@
       "submission_started_at": "2026-12-08T13:53:38.197Z",
       "operation_id": "70945b44-0476-4385-b721-08b1a65cd2f3",
       "lease_expires_at": 1796739818197,
-      "receipt": "https://archive.li/00MOR"
+      "receipt": "https://archive.li/00MOR",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-11-14T02:18:55.000Z",
+        "verified_at": "2026-12-08T13:57:35.853Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/meganemegane727",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2121380155218399393",
+          "2121179424192385522",
+          "2120845911928775043",
+          "2120539617489571906",
+          "2120386298964054245"
+        ],
+        "archived_user_id": "1032224722849689601",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

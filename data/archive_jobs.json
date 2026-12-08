@@ -2520,9 +2520,10 @@
       "provider": "archive.today",
       "created_at": "2026-11-19T09:10:42.330Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795079442330,
+      "next_attempt_at": 1796746721040,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-19T09:10:42.330Z"
+      "updated_at": "2026-12-08T16:18:36.467Z",
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "dbdb6e97-93f6-43c5-b25b-1034bf75e187",

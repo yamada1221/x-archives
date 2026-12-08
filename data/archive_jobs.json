@@ -1848,9 +1848,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-13T21:10:35.296Z",
       "attempt_count": 0,
-      "next_attempt_at": 1794776811961,
+      "next_attempt_at": 1796736157731,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:06:51.961Z",
+      "updated_at": "2026-12-08T13:22:36.731Z",
       "identity": {
         "id": "1419103095573807111",
         "handle": "abcd48510381",
@@ -1859,7 +1859,7 @@
       },
       "target_url": "https://x.com/abcd48510381",
       "event_key": "first:1419103095573807111:profile",
-      "last_error": ""
+      "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
       "job_id": "a39e9802-0ff8-4f74-be85-5e112c3b6aed",

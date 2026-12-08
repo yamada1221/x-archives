@@ -24430,7 +24430,34 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2020868146715131904; screen_name=Tommy0208death"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/yovEq",
+          "target_url": "https://x.com/tommy0208death",
+          "requested_target_url": "https://x.com/Tommy0208death",
+          "status": "done",
+          "job_id": "5a328a0b-befe-4912-920b-8f666a9cdae9",
+          "event_key": "first:2020868146715131904:profile",
+          "x_user_id": "2020868146715131904",
+          "requested_at": "2026-12-08T15:57:45.333Z",
+          "captured_at": "2026-12-08T15:58:15.000Z",
+          "saved_at": "2026-12-08T16:03:35.453Z",
+          "content_verified_at": "2026-12-08T16:03:35.453Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/yovEq",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/tommy0208death",
+      "archive_checked_at": "2026-12-08T16:03:35.453Z"
     },
     {
       "id": "mwmniyi2s6h7",

@@ -24818,7 +24818,34 @@
           "at": "2026-11-21T12:55:01+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1359371081929248771; screen_name=poteto_v_potato"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/c9fWU",
+          "target_url": "https://x.com/poteto_v_potato",
+          "requested_target_url": "https://x.com/poteto_v_potato",
+          "status": "done",
+          "job_id": "30485fba-65dd-4355-9c94-a460a961be99",
+          "event_key": "first:1359371081929248771:profile",
+          "x_user_id": "1359371081929248771",
+          "requested_at": "2026-12-08T16:17:41.040Z",
+          "captured_at": "2026-12-08T16:18:01.000Z",
+          "saved_at": "2026-12-08T16:21:35.396Z",
+          "content_verified_at": "2026-12-08T16:21:35.396Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/c9fWU",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/poteto_v_potato",
+      "archive_checked_at": "2026-12-08T16:21:35.396Z"
     },
     {
       "id": "mwmwvqk8k571",

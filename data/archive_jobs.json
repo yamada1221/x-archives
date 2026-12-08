@@ -11462,13 +11462,13 @@
       "artist_id": "mwmc8e0j2jpn",
       "registered_handle": "tommy0208death",
       "expected_x_user_id": "2020868146715131904",
-      "state": "submission_unknown",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-19T03:10:41.446Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796745639356,
+      "next_attempt_at": 1796745815376,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T15:59:39.356Z",
+      "updated_at": "2026-12-08T16:02:35.376Z",
       "identity": {
         "id": "2020868146715131904",
         "handle": "Tommy0208death",
@@ -11481,7 +11481,8 @@
       "submission_started_at": "2026-12-08T15:57:45.333Z",
       "operation_id": "7bcab1fe-8907-4759-988d-2ab562d3640f",
       "lease_expires_at": 1796747265333,
-      "receipt_checks": 1
+      "receipt_checks": 1,
+      "receipt": "https://archive.li/yovEq"
     }
   ],
   "reservations": [

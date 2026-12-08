@@ -2659,9 +2659,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-22T03:10:41.467Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796750077096,
+      "next_attempt_at": 1796750257821,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T17:14:37.097Z",
+      "updated_at": "2026-12-08T17:16:37.821Z",
       "identity": {
         "id": "1789149378944679936",
         "handle": "ff7408600976353",
@@ -2670,7 +2670,7 @@
       },
       "target_url": "https://x.com/ff7408600976353/with_replies",
       "event_key": "first:1789149378944679936:replies",
-      "last_error": ""
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
     },
     {
       "job_id": "07fe980d-699c-46e4-8473-b0988658735e",

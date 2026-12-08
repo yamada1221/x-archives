@@ -2423,14 +2423,23 @@
       "artist_id": "mwm79bwvneaz",
       "registered_handle": "oonkj12__ku",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1489902701223636992",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-18T21:10:41.715Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795036241715,
+      "next_attempt_at": 1796743366882,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-18T21:10:41.715Z"
+      "updated_at": "2026-12-08T15:22:46.882Z",
+      "identity": {
+        "id": "1489902701223636992",
+        "handle": "oonkj12__ku",
+        "name": "、",
+        "bio": ""
+      },
+      "target_url": "https://x.com/oonkj12__ku/with_replies",
+      "event_key": "first:1489902701223636992:replies",
+      "last_error": ""
     },
     {
       "job_id": "f21c3716-4635-4780-b512-e1a563585261",

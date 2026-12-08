@@ -2576,14 +2576,23 @@
       "artist_id": "mwmwvqk8k571",
       "registered_handle": "pDI1NB1vxY71664",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2038105448042123264",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-19T15:10:41.533Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795101041533,
+      "next_attempt_at": 1796747436690,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-19T15:10:41.533Z"
+      "updated_at": "2026-12-08T16:30:36.690Z",
+      "identity": {
+        "id": "2038105448042123264",
+        "handle": "pDI1NB1vxY71664",
+        "name": "やました　だったとしたら構文アレルギー",
+        "bio": "情報収集とネタポスト用\n\n支持政党→こだわりなし\n思想→どっちかというとネオリベ寄り\nヒト、モノ、カネ、有限資源の中で、過剰な権利主張がそのバランスを崩そうとする言説の多さに辟易しています\n節度と品性を持って前に向かって進む言説を好みます\n弱者の皮をかぶった強者が混乱を巻き起こす現状に苦手意識を感じています"
+      },
+      "target_url": "https://x.com/pDI1NB1vxY71664/with_replies",
+      "event_key": "first:2038105448042123264:replies",
+      "last_error": ""
     },
     {
       "job_id": "43af5e75-183c-4e35-8dc2-6f453ad7b2d3",

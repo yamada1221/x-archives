@@ -2418,30 +2418,6 @@
       "updated_at": "2026-11-18T21:10:41.716Z"
     },
     {
-      "job_id": "bf392c40-f196-421f-9227-cff01d35e341",
-      "kind": "profile",
-      "artist_id": "mwmc454tgpr8",
-      "registered_handle": "RcYpWWnLBRubq8z",
-      "target_kind": "replies",
-      "expected_x_user_id": "1411291109657956352",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-18T21:10:41.716Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796744683445,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T15:44:43.445Z",
-      "identity": {
-        "id": "1411291109657956352",
-        "handle": "RcYpWWnLBRubq8z",
-        "name": "武相大熊猫（非国民）",
-        "bio": "読書（哲学・宗教・歴史・社会科学・文学）好き。懐メロ好き。\n氷河期世代。\n日蓮正宗法華講。共産主義者。\n＃憲法改悪反対 （「憲法改正反対」「憲法改正」は改憲応援の言葉です）。\n#くたばれウクライナ ＃くたばれイスラエル\n#平和の敵はアメリカ帝国主義\n＃日本には護憲政党は一つもありません \n無言RTご容赦下さい。"
-      },
-      "target_url": "https://x.com/RcYpWWnLBRubq8z/with_replies",
-      "event_key": "first:1411291109657956352:replies",
-      "last_error": ""
-    },
-    {
       "job_id": "09496e3a-f548-48eb-ae4e-c3180c4073a1",
       "kind": "profile",
       "artist_id": "mwm3w59pld0k",
@@ -11438,6 +11414,33 @@
         "archived_user_id": "1489902701223636992",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "bf392c40-f196-421f-9227-cff01d35e341",
+      "kind": "profile",
+      "artist_id": "mwmc454tgpr8",
+      "registered_handle": "RcYpWWnLBRubq8z",
+      "target_kind": "replies",
+      "expected_x_user_id": "1411291109657956352",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-18T21:10:41.716Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796744683445,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-08T15:44:43.445Z",
+      "identity": {
+        "id": "1411291109657956352",
+        "handle": "RcYpWWnLBRubq8z",
+        "name": "武相大熊猫（非国民）",
+        "bio": "読書（哲学・宗教・歴史・社会科学・文学）好き。懐メロ好き。\n氷河期世代。\n日蓮正宗法華講。共産主義者。\n＃憲法改悪反対 （「憲法改正反対」「憲法改正」は改憲応援の言葉です）。\n#くたばれウクライナ ＃くたばれイスラエル\n#平和の敵はアメリカ帝国主義\n＃日本には護憲政党は一つもありません \n無言RTご容赦下さい。"
+      },
+      "target_url": "https://x.com/RcYpWWnLBRubq8z/with_replies",
+      "event_key": "first:1411291109657956352:replies",
+      "last_error": "",
+      "submission_started_at": "2026-12-08T15:45:41.361Z",
+      "operation_id": "ba9c645e-d2d0-45d6-932b-919b0399e60e",
+      "lease_expires_at": 1796746541361
     }
   ],
   "reservations": [
@@ -11694,6 +11697,11 @@
     {
       "job_id": "a82ad659-5182-4645-85eb-912db3a6d592",
       "at": 1796744085396,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "bf392c40-f196-421f-9227-cff01d35e341",
+      "at": 1796744741361,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

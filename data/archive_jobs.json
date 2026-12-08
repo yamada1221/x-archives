@@ -11634,13 +11634,13 @@
       "registered_handle": "2dzng7",
       "target_kind": "replies",
       "expected_x_user_id": "2007111512494940160",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-19T09:10:42.330Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796747137190,
+      "next_attempt_at": 1796747435532,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T16:25:37.190Z",
+      "updated_at": "2026-12-08T16:29:35.532Z",
       "identity": {
         "id": "2007111512494940160",
         "handle": "2dzng7",
@@ -11652,7 +11652,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-08T16:27:37.805Z",
       "operation_id": "4d8c8831-9ae0-4a72-85e1-196eabf32323",
-      "lease_expires_at": 1796749057805
+      "lease_expires_at": 1796749057805,
+      "receipt": "https://archive.li/wip/5EB8e"
     }
   ],
   "reservations": [

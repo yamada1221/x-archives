@@ -24149,13 +24149,33 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/fzp3B",
+          "target_url": "https://x.com/oonkj12__ku",
+          "requested_target_url": "https://x.com/oonkj12__ku",
+          "status": "done",
+          "job_id": "a82ad659-5182-4645-85eb-912db3a6d592",
+          "event_key": "first:1489902701223636992:profile",
+          "x_user_id": "1489902701223636992",
+          "requested_at": "2026-12-08T15:34:45.396Z",
+          "captured_at": "2026-12-08T15:35:32.000Z",
+          "saved_at": "2026-12-08T15:42:36.133Z",
+          "content_verified_at": "2026-12-08T15:42:36.133Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/mLkNV",
+      "archive_url": "https://archive.li/fzp3B",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/oonkj12__ku/with_replies",
-      "archive_checked_at": "2026-12-08T15:38:38.755Z"
+      "archive_target_url": "https://x.com/oonkj12__ku",
+      "archive_checked_at": "2026-12-08T15:42:36.133Z"
     },
     {
       "id": "mwmc454tgpr8",

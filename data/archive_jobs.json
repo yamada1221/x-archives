@@ -2399,14 +2399,23 @@
       "kind": "profile",
       "artist_id": "mwlyohq1hfsi",
       "registered_handle": "eiganokansouiu",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1820304326352678912",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-18T15:10:47.032Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795014647032,
+      "next_attempt_at": 1796741857153,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-18T15:10:47.032Z"
+      "updated_at": "2026-12-08T14:57:37.153Z",
+      "identity": {
+        "id": "1820304326352678912",
+        "handle": "eiganokansouiu",
+        "name": "馬ころ",
+        "bio": "気になるポストにリプしたり\n頭のおかしいヤツへリプしてイライラさせるのが趣味です。"
+      },
+      "target_url": "https://x.com/eiganokansouiu",
+      "event_key": "first:1820304326352678912:profile",
+      "last_error": ""
     },
     {
       "job_id": "e5975a9f-f15e-47a5-a908-1fe48a58abaa",

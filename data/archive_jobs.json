@@ -1839,29 +1839,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "c87fe37a-4bb9-4651-a730-59d8aa5f861a",
-      "kind": "profile",
-      "artist_id": "mwfxk31h6xqp",
-      "registered_handle": "rty1096245",
-      "expected_x_user_id": "2023051044553670656",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-14T09:10:36.156Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1794777471060,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-15T21:17:51.060Z",
-      "identity": {
-        "id": "2023051044553670656",
-        "handle": "rty1096245",
-        "name": "根暗/陰キャ/幼稚/短気/自己中心的/わがまま/性格破綻/人格難あり/逆ギレ常習/自己矛盾",
-        "bio": "場違い発言常習/悪口製造機/口だけ番長/コミュ障/会話不成立/嫌われ体質/周囲の迷惑/社会不適合/ニート/借金持ち/恋愛経験皆無/童貞/恋愛弱者/友達皆無/低身長コンプ/顔面偏差値底辺/無能自認/劣等感の塊/存在価値迷子/人生ガチャ爆死/人生詰み/救済不能/社会の粗大ゴミ/遺伝子の敗北者/自然淘汰候補/存在が事故"
-      },
-      "target_url": "https://x.com/rty1096245",
-      "event_key": "first:2023051044553670656:profile",
-      "last_error": ""
-    },
-    {
       "job_id": "f4059616-81d1-40b0-87b2-b23aa03fd096",
       "kind": "profile",
       "artist_id": "mwfxk31h6xqp",
@@ -11018,6 +10995,32 @@
       "operation_id": "b20376fc-2d37-4fe1-9c06-f6d1f2ba7a64",
       "lease_expires_at": 1796740237887,
       "receipt": "https://archive.li/K0BDU"
+    },
+    {
+      "job_id": "c87fe37a-4bb9-4651-a730-59d8aa5f861a",
+      "kind": "profile",
+      "artist_id": "mwfxk31h6xqp",
+      "registered_handle": "rty1096245",
+      "expected_x_user_id": "2023051044553670656",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-14T09:10:36.156Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1794777471060,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-11-15T21:17:51.060Z",
+      "identity": {
+        "id": "2023051044553670656",
+        "handle": "rty1096245",
+        "name": "根暗/陰キャ/幼稚/短気/自己中心的/性格破綻/人格難あり/逆ギレ常習/自己矛盾/境界知能/",
+        "bio": "場違い発言常習/悪口製造機/口だけ番長/会話不成立/嫌われ体質/周囲の迷惑/社会不適合/恋愛経験皆無/人間的魅力皆無/友達皆無/低学歴/低身長/低年収/顔面偏差値底辺/無能自認/劣等感の塊/存在価値迷子/人生ガチャ爆死/人生詰み/救済不能/社会の粗大ゴミ/遺伝子の敗北者/自然淘汰候補/犯罪者予備軍/負け組代表"
+      },
+      "target_url": "https://x.com/rty1096245",
+      "event_key": "first:2023051044553670656:profile",
+      "last_error": "",
+      "submission_started_at": "2026-12-08T14:03:37.028Z",
+      "operation_id": "f08c6753-30bd-4798-9078-2820028fb72b",
+      "lease_expires_at": 1796740417028
     }
   ],
   "reservations": [
@@ -11209,6 +11212,11 @@
     {
       "job_id": "6741d446-5bcc-416c-85ab-1bcbb88bed38",
       "at": 1796738437887,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "c87fe37a-4bb9-4651-a730-59d8aa5f861a",
+      "at": 1796738617028,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

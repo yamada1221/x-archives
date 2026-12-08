@@ -11718,13 +11718,13 @@
       "registered_handle": "poteto_v_potato",
       "target_kind": "replies",
       "expected_x_user_id": "1359371081929248771",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-19T15:10:41.533Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796747856487,
+      "next_attempt_at": 1796748155228,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T16:37:36.487Z",
+      "updated_at": "2026-12-08T16:41:35.228Z",
       "identity": {
         "id": "1359371081929248771",
         "handle": "poteto_v_potato",
@@ -11736,7 +11736,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-08T16:39:37.675Z",
       "operation_id": "72e4ff8c-46c1-499b-93ab-4881748a566a",
-      "lease_expires_at": 1796749777675
+      "lease_expires_at": 1796749777675,
+      "receipt": "https://archive.li/wip/eQyuE"
     }
   ],
   "reservations": [

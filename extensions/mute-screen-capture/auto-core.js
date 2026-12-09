@@ -220,7 +220,12 @@
         targetURL(p.target_url).replace(/\/with_replies$/, '') === actualTarget.replace(/\/with_replies$/, '')));
     const scopes = new Set([...(e.verified_scope || []), ...sameCapture.flatMap(p => p.verified_scope || [])]);
     e.verified_scope = ['profile', 'replies'].filter(value => scopes.has(value));
-    a.archives = [...(a.archives || []).filter(p => p.url !== e.url), e];
+    // An unverified entry of the same service and target is superseded by this
+    // verified result, as when a result is recorded manually in the tracker.
+    // Otherwise it stays as "内容未確認" next to the saved result for good.
+    const requested = targetURL(job.target_url);
+    a.archives = [...(a.archives || []).filter(p => p?.url !== e.url &&
+      !(p?.status === 'pending' && resultProvider(p.url) === e.provider && targetURL(p.target_url) === requested)), e];
     if (e.verified_scope.includes('profile') && (!actualTarget.endsWith('/with_replies') || !hadPrimary)) {
       a.archive_status = 'done'; a.archive_url = e.url; a.archive_provider = e.provider;
       a.archive_target_url = e.target_url; a.archive_checked_at = e.content_verified_at;

@@ -43,7 +43,7 @@ def test_sync_reports_http_status_on_failure():
 
 def test_save_artist_syncs_before_triggering_profile_fetch():
     sync_pos = HTML.index("const synced = await syncToGitHub();")
-    x_trigger_pos = HTML.index("results.push(await triggerFetch(artist.id, xAccount));")
-    threads_trigger_pos = HTML.index("results.push(await triggerThreadsFetch(artist.id, threadsAccount));")
+    x_trigger_pos = HTML.index("results.push(await triggerFetch(artist.id, xAccount)")
+    threads_trigger_pos = HTML.index("results.push(await triggerThreadsFetch(artist.id, threadsAccount)")
     assert sync_pos < x_trigger_pos
     assert sync_pos < threads_trigger_pos

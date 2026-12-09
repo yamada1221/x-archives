@@ -559,7 +559,10 @@ async function loadFromGitHub() {
     const response = await fetch(apiUrl, { cache: 'no-store', headers: { Authorization: `token ${cfg.token}`, Accept: 'application/vnd.github.v3+json' } });
     if (requestId !== githubLoadRequest) return;
     if (!response.ok) {
-      showToast('ファイルが見つかりません');
+      // An expired token (401) or missing permission (403) is not a missing file.
+      showToast(response.status === 404 ? 'ファイルが見つかりません'
+        : response.status === 401 || response.status === 403 ? `GitHubのトークンを確認してください（HTTP ${response.status}）`
+        : `GitHubから読み込めませんでした（HTTP ${response.status}）`);
       return;
     }
 
@@ -864,33 +867,41 @@ async function saveArtist() {
   renderList();
 
   if (xAccount || threadsAccount || threadsShareUrl) {
-    showToast('GitHubへ保存中...');
-    const synced = await syncToGitHub();
-    if (!synced) {
-      if (xAccount) artist.fetch_status = 'error';
-      if (threadsAccount) artist.threads_fetch_status = 'error';
+    try {
+      showToast('GitHubへ保存中...');
+      const synced = await syncToGitHub();
+      // A successful save replaces `artists` with the merged copy, so mark the
+      // record that is actually in the list, not the object edited above.
+      const current = () => artists.find(item => item.id === artist.id) || artist;
+      if (!synced) {
+        if (xAccount) current().fetch_status = 'error';
+        if (threadsAccount) current().threads_fetch_status = 'error';
+        saveLocal();
+        renderList();
+        return;
+      }
+
+      // A network error while starting a fetch is a failed start, not a crash
+      // that leaves the save button disabled.
+      const results = [];
+      if (xAccount) results.push(await triggerFetch(artist.id, xAccount).catch(() => false));
+      if (threadsAccount) results.push(await triggerThreadsFetch(artist.id, threadsAccount).catch(() => false));
+
+      if (xAccount && results[0] === false) current().fetch_status = 'error';
+      const threadsResultIndex = xAccount ? 1 : 0;
+      if (threadsAccount && results[threadsResultIndex] === false) current().threads_fetch_status = 'error';
       saveLocal();
       renderList();
+
+      if (!results.length) {
+        showToast('Threads共有URLをGitHubに保存しました');
+      } else {
+        showToast(results.every(Boolean)
+          ? 'プロフィール取得を依頼しました。数分後にGitHubから読込してください。'
+          : '一部のプロフィール取得の開始に失敗しました');
+      }
+    } finally {
       button.disabled = false;
-      return;
-    }
-
-    const results = [];
-    if (xAccount) results.push(await triggerFetch(artist.id, xAccount));
-    if (threadsAccount) results.push(await triggerThreadsFetch(artist.id, threadsAccount));
-
-    if (xAccount && results[0] === false) artist.fetch_status = 'error';
-    const threadsResultIndex = xAccount ? 1 : 0;
-    if (threadsAccount && results[threadsResultIndex] === false) artist.threads_fetch_status = 'error';
-    saveLocal();
-    renderList();
-
-    if (!results.length) {
-      showToast('Threads共有URLをGitHubに保存しました');
-    } else {
-      showToast(results.every(Boolean)
-        ? 'プロフィール取得を依頼しました。数分後にGitHubから読込してください。'
-        : '一部のプロフィール取得の開始に失敗しました');
     }
   }
 
@@ -1173,7 +1184,14 @@ async function refetchProfile(id) {
   saveLocal();
   renderList();
 
-  const ok = await triggerFetch(artist.id, artist.x_account);
+  const ok = await triggerFetch(artist.id, artist.x_account).catch(() => false);
+  if (!ok) {
+    // Show the failure on the card instead of leaving it waiting forever.
+    const current = artists.find(item => item.id === id);
+    if (current) current.fetch_status = 'error';
+    saveLocal();
+    renderList();
+  }
   showToast(ok ? 'Xプロフィール再取得を依頼しました' : 'トリガーに失敗しました');
 }
 
@@ -1185,7 +1203,13 @@ async function refetchThreadsProfile(id) {
   saveLocal();
   renderList();
 
-  const ok = await triggerThreadsFetch(artist.id, artist.threads_account);
+  const ok = await triggerThreadsFetch(artist.id, artist.threads_account).catch(() => false);
+  if (!ok) {
+    const current = artists.find(item => item.id === id);
+    if (current) current.threads_fetch_status = 'error';
+    saveLocal();
+    renderList();
+  }
   showToast(ok ? 'Threads再取得を依頼しました' : 'Threadsトリガーに失敗しました');
 }
 

@@ -541,7 +541,14 @@
         this.put(state, job); await this.save(state);
         // Re-read registration after the reservation: concurrent edits cannot
         // silently redirect the capture to a different person.
-        const current = await this.currentArtist(job);
+        // If GitHub cannot be read at this moment, use the registration read at
+        // the start of this step. Throwing here used to leave a reserved job
+        // that was never sent looking "submitted": nothing could be found for
+        // it afterwards and it held every new save. The capture target itself
+        // was fixed by the numeric-ID check above, and applyResult re-checks the
+        // registration before recording anything.
+        let current;
+        try { current = await this.currentArtist(job); } catch (_) { current = a; }
         if (!C.sameAccount(current, job) || C.unreachable(current) || !await this.canSubmit(job)) {
           job.state = 'canceled'; job.last_error = '送信直前に設定または対象が変わったため中止しました'; this.put(state, job); return;
         }

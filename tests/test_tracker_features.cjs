@@ -137,3 +137,14 @@ test('tracker pages read files over 1 MB through the Git blob API', async () => 
   assert.deepEqual(seen, [[`https://api.github.com/repos/o/r/git/blobs/${sha}`, 'token t']]);
   assert.deepEqual(await u.githubFileJSON({ sha, encoding: 'base64', content }, {}, () => { throw Error('no fetch'); }), data);
 });
+test('a failed fetch start is shown on the saved record and never leaves the save button disabled', async()=>{
+  for (const failure of ['false','throw']) {
+    const h=formHarness();
+    // Like the real save, a successful sync replaces the list with a merged copy.
+    vm.runInContext(`syncToGitHub=async()=>{artists=JSON.parse(JSON.stringify(artists));return true;};
+      triggerFetch=async()=>{${failure==='throw'?"throw new TypeError('Failed to fetch')":'return false'};};`,h.ctx);
+    h.field('fX','Example'); await h.ctx.saveArtist();
+    assert.equal(h.get()[0].fetch_status,'error',failure);
+    assert.equal(h.ctx.document.getElementById('modalSaveBtn').disabled,false,failure);
+  }
+});

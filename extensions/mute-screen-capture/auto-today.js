@@ -39,7 +39,11 @@
     if (url.pathname.startsWith('/wip/')) return { kind: 'processing', receipt };
     // The long share link contains the service's capture time in UTC and the
     // original URL. Metadata alone is never treated as a verified saved body.
-    const values = [url.href, ...document.querySelectorAll('#SHARE_LONGLINK,#SHARE_ORIGINAL,#HEADER a[href],#HEADER input[value],link[rel="canonical"]')].map(v => typeof v === 'string' ? v : v.value || v.href || '');
+    // Read the page's own share link before any other header link: a combined
+    // selector returns document order, so a link to another snapshot of the
+    // same URL placed earlier in the header could supply the wrong capture time.
+    const values = [url.href, ...['#SHARE_LONGLINK', '#SHARE_ORIGINAL', 'link[rel="canonical"]', '#HEADER input[value]', '#HEADER a[href]']
+      .flatMap(selector => [...document.querySelectorAll(selector)])].map(v => typeof v === 'string' ? v : v.value || v.href || '');
     let original_url = '', captured_at = '';
     for (const value of values) {
       try {

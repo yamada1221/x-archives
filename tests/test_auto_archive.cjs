@@ -1422,3 +1422,30 @@ test('verification without a recorded identity fails cleanly instead of throwing
   const result=C.verify(outer,[{kind:'profile',handle:'Example',name:'例',following:true}],{target_url:'https://x.com/Example',identity:{}},now);
   assert.equal(result.ok,false);
 });
+
+test('a verified result replaces the unverified entry of the same service and target only',()=>{
+  const now=Date.now(),j={artist_id:'one',provider:'archive.today',kind:'profile',registered_handle:'Example',expected_x_user_id:'1234567890123456789',
+    target_url:'https://x.com/Example',identity:{handle:'Example',name:'例'},submission_started_at:new Date(now).toISOString(),receipt:'https://archive.li/Ab123',event_key:'first:1:profile'};
+  j.verification=C.verify({original_url:j.target_url,captured_at:new Date(now).toISOString()},[{kind:'profile',handle:'Example',name:'例',following:true}],j,now);
+  const stale={provider:'archive.today',status:'pending',url:'https://archive.li/wip/Old01',target_url:'https://x.com/Example'};
+  const replies={provider:'archive.today',status:'pending',url:'https://archive.li/Rep01',target_url:'https://x.com/Example/with_replies'};
+  const fish={provider:'gyotaku',status:'pending',url:'https://megalodon.jp/2026-1019-0843-54/https://x.com:443/Example',target_url:'https://x.com/Example'};
+  const a={...artist(),archives:[stale,replies,fish]};
+  assert.equal(C.applyResult({artists:[a]},j),true);
+  assert.deepEqual(a.archives.map(e=>e.url),[replies.url,fish.url,'https://archive.li/Ab123']);
+});
+
+test('a failed registration re-read right after the reservation still sends instead of stranding the job',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);
+  const get=a.git.get;
+  a.git.get=async(key,...rest)=>{
+    if(key===a.config.path&&a.docs.get(JOBS)?.reservations?.length)throw Error('GitHubの読み込みに失敗しました（HTTP 502）');
+    return get(key,...rest);
+  };
+  a.advance();await a.run();
+  const job=(await a.state()).jobs[0];
+  assert.equal(a.calls.post,1);assert.equal(job.state,'submitting');assert.equal(job.attempt_count,1);
+  a.git.get=get;a.ghost.reconcile=async()=>({kind:'archive',receipt:'https://archive.li/Ab123'});
+  for(let i=0;i<3;i++){a.advance();await a.run();}
+  assert.equal((await a.state()).jobs[0].state,'succeeded');assert.equal(a.calls.post,1);
+});

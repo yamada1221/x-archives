@@ -1159,7 +1159,10 @@ test('a crash before or after the reserved run navigation never sends another re
     for(let index=0;index<8;index++){a.advance();a.restart();await a.run();}
     job=(await a.state()).jobs[0];assert.equal(job.state,'needs_review');assert.equal(job.attempt_count,1);
     assert.equal(job.submission_started_at,submittedAt);assert.equal(a.docs.get(JOBS).reservations.length,1);
-    assert.equal(api.runs().length,phase==='after'?1:0);assert.equal(api.calls.created.length,1);
+    assert.equal(api.runs().length,phase==='after'?1:0);
+    // Recovery may open the service's read-only capture list, never the save form.
+    const lists=api.calls.moves.filter(m=>m.url&&new URL(m.url).pathname.startsWith('/https://'));
+    assert.equal(api.calls.created.length,1+lists.length);assert.ok(lists.length<=1);
   }
 });
 
@@ -1169,8 +1172,11 @@ test('multiple matching run tabs after session loss remain ambiguous and never t
   await floodState(a,[floodJob(a,rows[0],0,{state:'queued'})]);await a.run();a.advance();await a.run();
   assert.equal(api.runs().length,1);api.tabs.push({...clone(api.tabs[0]),id:500});api.clearSession();
   a.advance();a.restart();await a.run();
+  a.advance();await a.run();
   const job=(await a.state()).jobs[0];assert.equal(job.state,'needs_review');assert.match(job.last_error,/特定できません/);
-  assert.equal(api.runs().length,1);assert.equal(api.calls.created.length,1);assert.equal(a.docs.get(JOBS).reservations.length,1);
+  assert.equal(api.runs().length,1);assert.equal(a.docs.get(JOBS).reservations.length,1);
+  const lists=api.calls.moves.filter(m=>m.url&&new URL(m.url).pathname.startsWith('/https://'));
+  assert.deepEqual(lists.map(m=>m.url),['https://archive.li/'+(await a.state()).jobs[0].target_url.toLowerCase()]);assert.equal(api.calls.created.length,2);
 });
 
 test('run-tab recovery binds only one exact target with unambiguous run and url parameters',async()=>{
@@ -1183,8 +1189,9 @@ test('run-tab recovery binds only one exact target with unambiguous run and url 
     const api=runNavigationChrome([{id:7,windowId:1,status:'complete',url}]),today=new Today(api.chrome);
     const job=reservedRunJob(a,{state:'submission_unknown'}),result=await today.reconcile(job);
     const exact=new URL(url).searchParams.get('url')===job.target_url&&new URL(url).searchParams.getAll('url').length===1&&new URL(url).searchParams.getAll('run').length===1;
-    assert.equal(result.kind,exact?'form':'unresolved');assert.equal(api.calls.moves.length,0);assert.equal(api.calls.created.length,0);
-    assert.equal(api.session['autoArchiveTab:'+job.job_id],exact?7:undefined);
+    assert.equal(result.kind,exact?'form':'searching');assert.equal(api.runs().length,0);assert.equal(api.calls.created.length,exact?0:1);
+    if(!exact)assert.deepEqual(api.calls.moves.map(m=>m.url),['https://archive.li/https://x.com/example']);
+    assert.notEqual(api.session['autoArchiveTab:'+job.job_id],exact?undefined:7);
   }
 });
 
@@ -1286,4 +1293,24 @@ test('every receipt verification failure reason can be corrected by choosing ano
     const job=(await a.state()).jobs.find(j=>j.job_id===old.job_id);
     assert.equal(job.receipt,'https://archive.li/Pro01',reason);
   }
+});
+
+test('a job left for the owner because the sending tab was lost is recovered from the capture list without resending',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);
+  const s=await a.state(),job=s.jobs[0];
+  Object.assign(job,{state:'needs_review',submission_started_at:new Date(a.now()-C.HOUR).toISOString(),attempt_count:1,receipt_recovery_required:true,
+    last_error:'送信済みの保存先タブを特定できません。「保存先で確認」で保存一覧を開き、個別の保存結果を選んでください'});
+  await a.engine.store.set(a.engine.key,s);
+  assert.equal(await a.engine.recheckKnownReceipts(),1);
+  let steps=0;a.ghost.reconcile=async()=>++steps<4?{kind:'searching'}:{kind:'archive',receipt:'https://archive.li/Ab123'};
+  const writes=()=>a.calls.writes.filter(k=>k===JOBS).length;
+  a.advance();await a.run();const afterFirst=writes();
+  a.advance();await a.run();a.advance();await a.run();
+  assert.equal(writes(),afterFirst,'search steps keep the shared job unchanged');
+  const searching=(await a.state()).jobs[0];
+  assert.equal(searching.state,'submission_unknown');assert.match(searching.last_error,/一覧から探しています/);
+  a.advance();await a.run();
+  const done=(await a.state()).jobs[0];
+  assert.equal(done.receipt,'https://archive.li/Ab123');assert.ok(['processing','succeeded'].includes(done.state));
+  assert.equal(done.attempt_count,1);assert.equal(a.calls.post,0);
 });

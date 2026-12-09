@@ -164,6 +164,55 @@
     }
     return { kind: 'archive', receipt, original_url, captured_at, profile };
   }
+  // Serialized into the isolated world. Read the service's list of captures for
+  // one target: only short result links and their row text. Never read input
+  // values, follow links, submit forms or accept a page for another target.
+  function readTodaySearchDocument(target) {
+    const url = new URL(location.href);
+    const hosts = ['archive.li', 'archive.md', 'archive.ph', 'archive.is', 'archive.today', 'archive.vn', 'archive.fo'];
+    if (url.protocol !== 'https:' || !hosts.includes(url.hostname) || url.port || url.username || url.password ||
+        decodeURIComponent(url.pathname).replace(/\/$/, '').toLowerCase() !== '/' + String(target).toLowerCase()) return { kind: 'untrusted' };
+    const text = (document.body?.innerText || '').slice(0, 16000);
+    if (document.querySelector('iframe[src*="challenges.cloudflare.com"],iframe[src*="recaptcha"],iframe[src*="hcaptcha"],input[name="cf-turnstile-response"],.g-recaptcha,.h-captcha,#challenge-form') ||
+        /verify (?:that )?you are human|checking your browser|just a moment|complete the security check|unusual traffic|too many requests|\brate[- ]?limit(?:ed|ing)?\b/i.test(document.title + '\n' + text)) {
+      return { kind: 'blocked', block_type: /too many requests|\brate[- ]?limit/i.test(document.title + '\n' + text) ? 'rate_limit' : 'human' };
+    }
+    const links = [], seen = new Set();
+    for (const a of [...document.querySelectorAll('a[href]')].slice(0, 400)) {
+      try {
+        const u = new URL(a.getAttribute('href'), location.href);
+        if (u.protocol !== 'https:' || !hosts.includes(u.hostname) || u.port || u.username || u.password ||
+            !/^\/[A-Za-z0-9]{5}$/.test(u.pathname) || u.pathname === '/about') continue;
+        const link = 'https://' + u.hostname + u.pathname;
+        if (seen.has(link)) continue;
+        seen.add(link);
+        const row = a.closest('tr,li,.TEXT-BLOCK') || a.parentElement;
+        links.push({ url: link, label: String(row?.innerText || a.innerText || '').replace(/\s+/g, ' ').trim().slice(0, 200) });
+      } catch (_) { /* Ignore unrelated links. */ }
+    }
+    return { kind: 'list', links };
+  }
+  const MONTHS = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+  // Best effort: a list row may show its capture date. Day-only dates count as
+  // the end of that day so a capture from the submission day is never dropped.
+  function labelTime(label) {
+    let m = String(label).match(/\b(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]* (\d{4})(?: (\d{2}):(\d{2})(?::(\d{2}))?)?/i);
+    if (m) return m[4] ? Date.UTC(+m[3], MONTHS[m[2].toLowerCase()], +m[1], +m[4], +m[5], +(m[6] || 0)) : Date.UTC(+m[3], MONTHS[m[2].toLowerCase()], +m[1], 23, 59, 59);
+    m = String(label).match(/\b(\d{4})[-.](\d{2})[-.](\d{2})(?:[ T-](\d{2}):?(\d{2}):?(\d{2})?)?/);
+    if (m) return m[4] ? Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +(m[6] || 0)) : Date.UTC(+m[1], +m[2] - 1, +m[3], 23, 59, 59);
+    return NaN;
+  }
+  function searchCandidates(links, since, limit = 8) {
+    const dated = [], undated = [];
+    for (const link of links || []) {
+      const t = labelTime(link.label);
+      if (!Number.isFinite(t)) undated.push(link.url);
+      else if (t >= since) dated.push({ url: link.url, t });
+    }
+    dated.sort((a, b) => a.t - b.t);
+    return [...new Set([...dated.map(d => d.url), ...undated])].slice(0, limit);
+  }
+  const UNRESOLVED_TAB = '送信済みの保存先タブを特定できません。「保存先で確認」で保存一覧を開き、個別の保存結果を選んでください';
   function submitTodayDocument(target, jobId) {
     const url = new URL(location.href);
     const hosts = ['archive.li', 'archive.md', 'archive.ph', 'archive.is', 'archive.today', 'archive.vn', 'archive.fo'];
@@ -225,6 +274,7 @@
     async close(job) {
       await super.close(job);
       await this.chrome.storage.session.remove('autoArchiveRun:' + job.job_id);
+      await this.chrome.storage.session.remove('autoArchiveSearch:' + job.job_id);
     }
     async recoverBinding(job) {
       // Reloading clears session storage. Read only exact submitted GET targets
@@ -259,13 +309,66 @@
     }
     async reconcile(job) {
       let tab = await this.binding(job);
+      const key = 'autoArchiveSearch:' + job.job_id, search = (await this.chrome.storage.session.get(key))[key];
+      if (tab && search && !job.receipt) return this.continueSearch(job, tab, search);
       if (!tab && !job.receipt) {
         const recovered = await this.recoverBinding(job);
         if (recovered?.page) return recovered.page;
         tab = recovered?.tab;
-        if (!tab) return { kind: 'unresolved', reason: '送信済みの保存先タブを特定できません。「保存先で確認」で保存一覧を開き、個別の保存結果を選んでください' };
+        if (!tab) return this.startSearch(job);
       }
       return super.reconcile(job);
+    }
+    // The tab used for sending is gone. Open the service's read-only list of
+    // captures for this target and look for one taken after our submission.
+    // This never opens the save form, so it can never send another request.
+    async startSearch(job) {
+      const target = C.targetURL(job.target_url);
+      if (!target || !Number.isFinite(Date.parse(job.submission_started_at))) return { kind: 'unresolved', reason: UNRESOLVED_TAB };
+      await this.chrome.storage.session.set({ ['autoArchiveSearch:' + job.job_id]: { phase: 'list', tries: 0, steps: 0 } });
+      await this.open(job, this.searchURL(target));
+      return { kind: 'searching' };
+    }
+    async continueSearch(job, tab, search) {
+      const key = 'autoArchiveSearch:' + job.job_id, target = C.targetURL(job.target_url);
+      const save = value => this.chrome.storage.session.set({ [key]: value });
+      const giveUp = async () => { await this.chrome.storage.session.remove(key); return { kind: 'unresolved', reason: UNRESOLVED_TAB }; };
+      search = { ...search, steps: (search.steps || 0) + 1 };
+      if (search.steps > 40 || !target) return giveUp();
+      await save(search);
+      if (tab.status !== 'complete' || tab.pendingUrl) return { kind: 'searching' };
+      const since = Date.parse(job.submission_started_at) - 5 * C.MINUTE, until = Date.now() + 5 * C.MINUTE;
+      if (search.phase === 'list') {
+        const results = await this.chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readTodaySearchDocument, args: [target] });
+        const page = results.find(r => r.frameId === 0)?.result || results[0]?.result;
+        if (page?.kind === 'blocked') return { kind: 'blocked', block_type: page.block_type };
+        if (page?.kind !== 'list') return giveUp();
+        const candidates = searchCandidates(page.links, since);
+        if (!candidates.length) {
+          // A new capture can take a few minutes to appear in the list.
+          if (search.tries >= 6) return giveUp();
+          await save({ ...search, tries: search.tries + 1 });
+          await this.chrome.tabs.reload(tab.id);
+          return { kind: 'searching' };
+        }
+        await save({ ...search, phase: 'inspect', candidates, index: 0 });
+        await this.chrome.tabs.update(tab.id, { url: candidates[0] });
+        return { kind: 'searching' };
+      }
+      const page = await this.inspect(job);
+      if (page.kind === 'loading') return { kind: 'searching' };
+      // A CAPTCHA on a candidate is not evidence that this capture is ours.
+      if (page.kind === 'blocked') return { kind: 'blocked', block_type: page.block_type };
+      const stamp = Date.parse(page.captured_at);
+      if (page.kind === 'archive' && page.receipt && C.targetURL(page.original_url) === target && stamp >= since && stamp <= until) {
+        await this.chrome.storage.session.remove(key);
+        return page;
+      }
+      const next = (search.index || 0) + 1;
+      if (next >= (search.candidates || []).length) return giveUp();
+      await save({ ...search, index: next });
+      await this.chrome.tabs.update(tab.id, { url: search.candidates[next] });
+      return { kind: 'searching' };
     }
     async show(job) {
       if (!await this.binding(job) && job.submission_started_at && !job.receipt) await this.recoverBinding(job);
@@ -281,6 +384,6 @@
     }
   }
   for (const method of ['open', 'inspect', 'submit', 'reconcile', 'show', 'close']) Providers.prototype[method] = function (job, ...args) { return this.forJob(job)[method](job, ...args); };
-  const api = { Today, Providers, inspectTodayDocument, submitTodayDocument };
+  const api = { Today, Providers, inspectTodayDocument, submitTodayDocument, readTodaySearchDocument, searchCandidates, labelTime };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.AutoArchiveToday = api;
 })(globalThis);

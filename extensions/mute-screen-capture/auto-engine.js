@@ -5,7 +5,10 @@
   const BODY_READER_REVISION = 'archive-handle-verification-20261127';
   const PROFILE_COVERAGE_REVISION = 'profile-from-reply-capture-20261114';
   const PROFILE_COVERAGE_ERRORS = new Set(['保存先の対象URLが一致しません', '保存先は返信タブです。プロフィールの保存結果を選んでください']);
-  const RECEIPT_READER_REVISION = 'archive-challenge-recovery-20261029';
+  // Bumped when unknown receipts gained a search of the service's capture list:
+  // re-run recovery once for jobs that were left for the owner to resolve.
+  const RECEIPT_READER_REVISION = 'archive-list-recovery-20261209';
+  const TAB_LOST_ERRORS = new Set(['送信済みの保存先タブを特定できません。「保存先で確認」で保存一覧を開き、個別の保存結果を選んでください']);
   const IDENTITY_RECHECK_ERRORS = new Set(['本文から同じアカウントだと確認する証拠が不足しています',
     '過去の保存を採用するには、保存本文の数値IDによる照合が必要です']);
   const BODY_READER_ERRORS = new Set(['プロフィール本文・対象ハンドルを確認できません', ...IDENTITY_RECHECK_ERRORS]);
@@ -74,7 +77,7 @@
       let changed = 0;
       for (const job of state.jobs) {
         if (job.provider !== 'archive.today' || job.executor_device_id !== this.device || job.state !== 'needs_review' ||
-            !job.submission_started_at || job.receipt || !C.UNKNOWN_RECEIPT_ERRORS.has(job.last_error) ||
+            !job.submission_started_at || job.receipt || !(C.UNKNOWN_RECEIPT_ERRORS.has(job.last_error) || TAB_LOST_ERRORS.has(job.last_error)) ||
             revisions.get(job.job_id) === RECEIPT_READER_REVISION) continue;
         revisions.set(job.job_id, RECEIPT_READER_REVISION);
         job.state = 'submission_unknown'; job.receipt_checks = 0; job.receipt_recovery_required = true;
@@ -549,6 +552,13 @@
         if (receipt) {
           if (!this.acceptReceipt(job, receipt)) return this.review(state, job, '保存結果URLが変わっています。対象を確認してください');
           this.clearAccessWait(job); job.state = 'processing'; job.last_error = ''; job.next_attempt_at = this.now() + C.MINUTE; this.put(state, job);
+        }
+        else if (result.kind === 'searching') {
+          // The provider bounds this search itself; keep the job fields stable
+          // so the minute-by-minute steps create no GitHub commits.
+          delete job.access_wait;
+          job.state = 'submission_unknown'; job.last_error = '送信済みの保存結果を保存先の一覧から探しています。保存依頼は出し直しません';
+          job.next_attempt_at = this.now() + C.MINUTE; this.put(state, job);
         }
         else if (result.kind === 'loading' || result.kind === 'form') {
           job.receipt_checks = (job.receipt_checks || 0) + 1;

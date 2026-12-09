@@ -2,7 +2,7 @@
 const { test, before, after } = require('node:test');
 const assert = require('node:assert/strict');
 const { chromium } = require('playwright');
-const { inspectTodayDocument, submitTodayDocument } = require('../extensions/mute-screen-capture/auto-today.js');
+const { inspectTodayDocument, submitTodayDocument, readTodaySearchDocument } = require('../extensions/mute-screen-capture/auto-today.js');
 const { inspectFormDocument, collect } = require('../extensions/mute-screen-capture/auto-form-diagnostics.js');
 const { readSearchResultLinks } = require('../extensions/mute-screen-capture/auto-receipt-picker.js');
 let browser;
@@ -189,4 +189,22 @@ test('reply-tab confirmation requires the selected tab of the same account outsi
     await tab.evaluate(a=>a.remove());
     assert.equal(await confirmed(),false);
   },'https://archive.li/AUjOR');
+});
+
+test('the capture-list reader returns only short result links for the exact target and detects a CAPTCHA', async () => {
+  const url = 'https://archive.li/https://x.com/Example';
+  const html = '<input value="private-token"><div class="TEXT-BLOCK"><a href="https://archive.li/Ab123?q=private">x.com</a> 8 Dec 2026 17:20 UTC</div>' +
+    '<div class="TEXT-BLOCK"><a href="/Cd456">x.com</a> 9 Dec 2026 01:00 UTC</div><a href="https://archive.li/Ab123">dup</a>' +
+    '<a href="https://archive.li/about">About</a><a href="https://archive.li/wip/Zz999">wip</a><a href="https://evil.example/Ef789">Foreign</a>';
+  await fixture(html, async page => {
+    const result = await page.evaluate(readTodaySearchDocument, 'https://x.com/example');
+    assert.equal(result.kind, 'list');
+    assert.deepEqual(result.links.map(l => l.url), ['https://archive.li/Ab123', 'https://archive.li/Cd456']);
+    assert.match(result.links[0].label, /8 Dec 2026 17:20/);
+    assert.doesNotMatch(JSON.stringify(result), /private/);
+    assert.equal((await page.evaluate(readTodaySearchDocument, 'https://x.com/other')).kind, 'untrusted');
+  }, url);
+  await fixture('<h1>One more step</h1><p>Please complete the security check to access archive.li</p>', async page => {
+    assert.deepEqual(await page.evaluate(readTodaySearchDocument, 'https://x.com/example'), { kind: 'blocked', block_type: 'human' });
+  }, url);
 });

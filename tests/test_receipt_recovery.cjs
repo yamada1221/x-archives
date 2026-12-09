@@ -34,19 +34,20 @@ test('reload recovery rejects old, different-account, invalid-time, foreign and 
     {...fresh(),captured_at:'invalid'},{...fresh(),captured_at:'2099-01-01T00:00:00Z'},{kind:'blocked',receipt:'https://archive.li/Ab123'}]){
     const a=fixture([{id:3,url:'https://archive.li/Ab123',status:'complete'}],{3:page});
     assert.equal((await a.today.reconcile(a.job)).kind,'searching');assert.notEqual(a.session['autoArchiveTab:one'],3);
-    assert.deepEqual(a.calls.moves.map(m=>m.props.url),['https://archive.li/https://x.com/example']);
+    assert.deepEqual(a.calls.moves.map(m=>m.props.url),['https://archive.li/https://x.com/Example']);
   }
   const a=fixture([{id:1,url:'https://evil.example/Ab123',status:'complete'},{id:2,url:'https://archive.li/Ab123',status:'complete'},
     {id:3,url:'https://archive.md/Cd456',status:'complete'}],{2:fresh(),3:{...fresh(),receipt:'https://archive.md/Cd456'}});
   assert.equal((await a.today.reconcile(a.job)).kind,'searching');
-  assert.deepEqual(a.calls.read,[2,3]);assert.deepEqual(a.calls.moves.map(m=>m.props.url),['https://archive.li/https://x.com/example']);
+  assert.deepEqual(a.calls.read,[2,3]);assert.deepEqual(a.calls.moves.map(m=>m.props.url),['https://archive.li/https://x.com/Example']);
 });
 test('a recorded receipt can be reopened after reload even while the job waits for human confirmation',async()=>{
   const a=fixture();a.job.receipt='https://archive.li/Ab123';let opened;
   a.today.open=async(job,url)=>{opened=url;return{id:9,url,status:'loading'};};
   assert.equal((await a.today.reconcile(a.job)).kind,'loading');assert.equal(opened,a.job.receipt);
 });
-const LIST='https://archive.li/https://x.com/example';
+// The capture list is looked up with the URL exactly as it was submitted.
+const LIST='https://archive.li/https://x.com/Example';
 const listPage=links=>({kind:'list',links});
 test('an unbound unknown submission searches the read-only capture list and adopts the capture taken after sending',async()=>{
   const a=fixture([{id:3,url:'https://archive.li/',status:'complete'}],{

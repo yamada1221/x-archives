@@ -208,3 +208,11 @@ test('the capture-list reader returns only short result links for the exact targ
     assert.deepEqual(await page.evaluate(readTodaySearchDocument, 'https://x.com/example'), { kind: 'blocked', block_type: 'human' });
   }, url);
 });
+test('the page share link decides the capture time even after other snapshot links in the header',async()=>{
+  const html='<div id="HEADER"><a href="https://archive.li/2026.10.01-000000/https://x.com/Example">prior snapshot</a>'+
+    '<input id="SHARE_LONGLINK" value="https://archive.li/2026.10.26-024205/https://x.com/Example"></div><div id="CONTENT"></div>';
+  await fixture(html,async page=>{
+    const result=await page.evaluate(inspectTodayDocument);
+    assert.equal(result.original_url,'https://x.com/Example');assert.equal(result.captured_at,'2026-10-26T02:42:05.000Z');
+  },'https://archive.li/Ab123');
+});

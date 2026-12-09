@@ -84,6 +84,17 @@ class HealthCheckTests(unittest.TestCase):
         self.assertIn("手動確認待ちの依頼 1件", titles(found, "info"))
         self.assertTrue(any("人間確認" in t for t in titles(found, "warn")))
 
+    def test_repeated_failures_warn_but_a_protected_account_waiting_is_informational(self):
+        done = job(job_id="d", state="succeeded", updated_at=ago(1))
+        failing = job(job_id="f", state="retry_wait", preflight_failures=4, last_error="プロフィール取得は判定不能です")
+        protected = job(job_id="p", artist_id="a2", registered_handle="Locked", state="retry_wait", preflight_failures=3,
+                        last_error="非公開アカウントのため保存を待機しています")
+        found = self.check([artist(), artist("a2", "Locked")], [failing, protected, done])
+        self.assertIn("同じ失敗を繰り返している依頼があります", titles(found, "warn"))
+        self.assertIn("非公開のため公開を待っているアカウント 1件", titles(found, "info"))
+        only_protected = self.check([artist(), artist("a2", "Locked")], [protected, done])
+        self.assertEqual(titles(only_protected, "warn") + titles(only_protected, "error"), [])
+
     def test_noop_detection_ignores_formatting_and_volatile_timestamps(self):
         before = {"jobs": [{"id": 1, "updated_at": "a", "next_attempt_at": 1}], "x": {"verification_checked_at": "a"}}
         after = {"jobs": [{"id": 1, "updated_at": "b", "next_attempt_at": 2}], "x": {"verification_checked_at": "b"}}

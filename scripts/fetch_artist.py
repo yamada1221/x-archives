@@ -207,8 +207,13 @@ async def fetch_x_profile_syndication(username: str) -> dict | None:
         with request(url, timeout=10) as response:
             raw = response.read()
         data = json.loads(raw)
-        if data:
+        if isinstance(data, list) and data and isinstance(data[0], dict):
             user = data[0]
+            # Never copy another account's name and icon onto this registration
+            # (the monitor treats the same mismatch as "different account").
+            if str(user.get("screen_name", "")).lower() != username.lower():
+                print(f"[syndication] returned @{user.get('screen_name')!s} instead of @{username}; ignored", file=sys.stderr)
+                return None
             return {
                 "display_name": user.get("name", username),
                 "avatar_url": normalize_avatar(user.get("profile_image_url_https", "")),

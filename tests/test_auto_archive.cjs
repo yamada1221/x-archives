@@ -1176,7 +1176,7 @@ test('multiple matching run tabs after session loss remain ambiguous and never t
   const job=(await a.state()).jobs[0];assert.equal(job.state,'needs_review');assert.match(job.last_error,/特定できません/);
   assert.equal(api.runs().length,1);assert.equal(a.docs.get(JOBS).reservations.length,1);
   const lists=api.calls.moves.filter(m=>m.url&&new URL(m.url).pathname.startsWith('/https://'));
-  assert.deepEqual(lists.map(m=>m.url),['https://archive.li/'+(await a.state()).jobs[0].target_url.toLowerCase()]);assert.equal(api.calls.created.length,2);
+  assert.deepEqual(lists.map(m=>m.url),['https://archive.li/'+(await a.state()).jobs[0].target_url]);assert.equal(api.calls.created.length,2);
 });
 
 test('run-tab recovery binds only one exact target with unambiguous run and url parameters',async()=>{
@@ -1190,7 +1190,7 @@ test('run-tab recovery binds only one exact target with unambiguous run and url 
     const job=reservedRunJob(a,{state:'submission_unknown'}),result=await today.reconcile(job);
     const exact=new URL(url).searchParams.get('url')===job.target_url&&new URL(url).searchParams.getAll('url').length===1&&new URL(url).searchParams.getAll('run').length===1;
     assert.equal(result.kind,exact?'form':'searching');assert.equal(api.runs().length,0);assert.equal(api.calls.created.length,exact?0:1);
-    if(!exact)assert.deepEqual(api.calls.moves.map(m=>m.url),['https://archive.li/https://x.com/example']);
+    if(!exact)assert.deepEqual(api.calls.moves.map(m=>m.url),['https://archive.li/https://x.com/Example']);
     assert.notEqual(api.session['autoArchiveTab:'+job.job_id],exact?undefined:7);
   }
 });
@@ -1313,4 +1313,139 @@ test('a job left for the owner because the sending tab was lost is recovered fro
   const done=(await a.state()).jobs[0];
   assert.equal(done.receipt,'https://archive.li/Ab123');assert.ok(['processing','succeeded'].includes(done.state));
   assert.equal(done.attempt_count,1);assert.equal(a.calls.post,0);
+});
+
+// --- Regression tests for the 2026-12-09 review --------------------------------
+
+test('a reservation that GitHub refuses neither counts as a send nor looks submitted',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);
+  assert.equal((await a.state()).jobs[0].state,'opening');
+  // The CAS transform runs, then the PUT fails (for example HTTP 502 or a timeout).
+  const update=a.git.update;let failing=true;
+  a.git.update=async(key,change)=>{
+    if(key===JOBS&&failing){const next=change(clone(a.docs.get(JOBS)));if(next?.jobs?.some(job=>job.state==='submitting'))throw Error('GitHubへの同期に失敗しました（HTTP 502）');}
+    return update(key,change);
+  };
+  a.advance();await a.run();
+  let job=(await a.state()).jobs[0];
+  assert.equal(job.state,'opening');assert.equal(job.submission_started_at,undefined);assert.equal(job.operation_id,undefined);
+  assert.equal(job.attempt_count,0);assert.equal(a.calls.post,0);assert.equal(a.docs.get(JOBS).reservations.length,0);
+  assert.equal(C.submissionHold((await a.state()).jobs,'archive.today'),false);
+  failing=false;a.advance();await a.run();
+  job=(await a.state()).jobs[0];
+  assert.equal(a.calls.post,1);assert.equal(job.attempt_count,1);assert.equal(job.state,'submitting');
+});
+
+test('a reservation retried after a version conflict counts one attempt and keeps one operation',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);
+  // Simulate GitHub.update rerunning the transform after HTTP 409.
+  const update=a.git.update;
+  a.git.update=async(key,change)=>{if(key===JOBS)change(clone(a.docs.get(JOBS)));return update(key,change);};
+  a.advance();await a.run();
+  const local=(await a.state()).jobs[0],remote=a.docs.get(JOBS).jobs.find(job=>job.job_id===local.job_id);
+  assert.equal(a.calls.post,1);assert.equal(local.attempt_count,1);assert.equal(remote.attempt_count,1);
+  assert.equal(local.operation_id,remote.operation_id);assert.equal(a.docs.get(JOBS).reservations.length,1);
+});
+
+test('a successful reservation clears the earlier waiting reason',async()=>{
+  const rows=floodRows(1),a=setup(rows,'archive.today');
+  // A prepared request waits for the interval, then is sent on a later run.
+  await floodState(a,[floodJob(a,rows[0],0,{state:'opening'})],{reservations:[{job_id:'recent',at:a.now()}]});
+  await a.run();assert.match((await a.state()).jobs[0].last_error,/間隔/);
+  for(let i=0;i<5&&a.calls.post===0;i++){a.advance();await a.run();}
+  // Checked right after the send: the job is still waiting for its receipt.
+  const job=(await a.state()).jobs[0];
+  assert.equal(a.calls.post,1);assert.equal(job.state,'submitting');assert.doesNotMatch(job.last_error||'',/間隔/);
+  assert.doesNotMatch(a.docs.get(JOBS).jobs.find(j=>j.job_id===job.job_id).last_error||'',/間隔/);
+});
+
+test('repeated preparation failures keep retrying daily instead of parking the request in review',async()=>{
+  const a=setup();let fail=true;
+  a.deps.profile=async(h,id)=>{if(fail)throw Error('プロフィール取得は判定不能です');return{id:id||'1234567890123456789',handle:h,name:'例',bio:'自己紹介'};};a.restart();
+  await a.run(true);
+  for(let i=0;i<5;i++){a.elapse(C.DAY+C.MINUTE);await a.run();}
+  let job=(await a.state()).jobs[0];
+  assert.equal(job.state,'retry_wait');assert.equal(job.resume_state,'queued');assert.ok(job.preflight_failures>=3);
+  assert.equal(C.attention(job),false);assert.equal(a.calls.post,0);
+  assert.ok(job.next_attempt_at-a.now()<=C.DAY);
+  fail=false;a.elapse(C.DAY+C.MINUTE);await a.run();a.advance();await a.run();
+  job=(await a.state()).jobs[0];assert.equal(a.calls.post,1);assert.notEqual(job.state,'retry_wait');
+});
+
+test('a repeatedly failing opening request releases the preparation slot to the next request',async()=>{
+  const rows=floodRows(2),a=setup(rows,'archive.today');
+  await floodState(a,[floodJob(a,rows[0],0,{state:'opening',preflight_failures:2}),floodJob(a,rows[1],1,{state:'queued'})]);
+  a.deps.profile=async h=>{if(h===rows[0].x_account)throw Error('プロフィール取得は判定不能です');return{id:rows[1].x_user_id,handle:h,name:'例',bio:'自己紹介'};};a.restart();
+  await a.run();
+  const failed=(await a.state()).jobs.find(job=>job.artist_id===rows[0].id);
+  assert.equal(failed.state,'retry_wait');assert.equal(failed.resume_state,'queued');
+  for(let i=0;i<3;i++){a.advance();await a.run();}
+  assert.equal(a.calls.post,1);
+  assert.equal(a.docs.get(JOBS).reservations.at(-1).job_id,(await a.state()).jobs.find(job=>job.artist_id===rows[1].id).job_id);
+});
+
+test('an unsent request left in review can be put back in line, a sent one still cannot',async()=>{
+  const a=setup();await a.run(true);
+  const s=await a.state();Object.assign(s.jobs[0],{state:'needs_review',preflight_failures:3,last_error:'プロフィール取得は判定不能です'});
+  await a.engine.store.set(a.engine.key,s);
+  assert.equal(C.requeueable(s.jobs[0]),true);
+  await a.engine.recheck(s.jobs[0].job_id);
+  let job=(await a.state()).jobs[0];
+  assert.equal(job.state,'queued');assert.equal(job.preflight_failures,0);assert.equal(job.last_error,'');
+  await a.run();a.advance();await a.run();assert.equal(a.calls.post,1);
+  for(const sent of [{submission_started_at:new Date(a.now()).toISOString()},{receipt:'https://ghostarchive.org/archive/Ab123'},{access_wait:'human'},{receipt_recovery_required:true}])
+    assert.equal(C.requeueable({state:'needs_review',...sent}),false);
+  assert.equal(C.requeueable({state:'needs_review',kind:'connection_test'}),false);
+  assert.equal(C.requeueable({state:'queued'}),false);
+});
+
+test('a capture of the previous person does not mark a changed registration as saved',()=>{
+  const old={archive_status:'done',archive_url:'https://archive.li/Old01',archive_target_url:'https://x.com/Previous',
+    archives:[{status:'done',url:'https://archive.li/Old01',target_url:'https://x.com/Previous',x_user_id:'111',verified_scope:['profile']}]};
+  assert.equal(C.completed({...old,x_account:'Previous',x_user_id:'111'}),true);
+  assert.equal(C.completed({...old,x_account:'Someone'}),false,'account changed to another person');
+  assert.equal(C.completed({...old,x_account:'Renamed',x_user_id:'111'}),true,'same numeric account after a rename');
+  assert.equal(C.completed({x_account:'Legacy',archive_status:'done',archive_url:'https://archive.md/Abc12'}),true,'legacy result without a target');
+  assert.equal(C.completed({x_account:'Someone',archives:[{status:'done',url:'https://archive.li/Man01',target_url:'https://x.com/Previous'}]}),false);
+  assert.equal(C.completed({x_account:'previous',archives:[{status:'done',url:'https://archive.li/Man01',target_url:'https://x.com/Previous'}]}),true);
+});
+
+test('the submitted target keeps the handle letter case for capture-list lookups',()=>{
+  assert.equal(C.submittedTarget('https://x.com/Example'),'https://x.com/Example');
+  assert.equal(C.submittedTarget('https://twitter.com/Example/with_replies/'),'https://x.com/Example/with_replies');
+  for(const bad of ['https://x.com/home','https://x.com.evil/Example','http://x.com/Example','',undefined])assert.equal(C.submittedTarget(bad),'');
+  assert.equal(C.targetCovers(C.submittedTarget('https://x.com/Example'),'https://x.com/example'),true);
+});
+
+test('verification without a recorded identity fails cleanly instead of throwing',()=>{
+  const now=Date.now(),outer={original_url:'https://x.com/Example',captured_at:new Date(now).toISOString()};
+  const result=C.verify(outer,[{kind:'profile',handle:'Example',name:'例',following:true}],{target_url:'https://x.com/Example',identity:{}},now);
+  assert.equal(result.ok,false);
+});
+
+test('a verified result replaces the unverified entry of the same service and target only',()=>{
+  const now=Date.now(),j={artist_id:'one',provider:'archive.today',kind:'profile',registered_handle:'Example',expected_x_user_id:'1234567890123456789',
+    target_url:'https://x.com/Example',identity:{handle:'Example',name:'例'},submission_started_at:new Date(now).toISOString(),receipt:'https://archive.li/Ab123',event_key:'first:1:profile'};
+  j.verification=C.verify({original_url:j.target_url,captured_at:new Date(now).toISOString()},[{kind:'profile',handle:'Example',name:'例',following:true}],j,now);
+  const stale={provider:'archive.today',status:'pending',url:'https://archive.li/wip/Old01',target_url:'https://x.com/Example'};
+  const replies={provider:'archive.today',status:'pending',url:'https://archive.li/Rep01',target_url:'https://x.com/Example/with_replies'};
+  const fish={provider:'gyotaku',status:'pending',url:'https://megalodon.jp/2026-1019-0843-54/https://x.com:443/Example',target_url:'https://x.com/Example'};
+  const a={...artist(),archives:[stale,replies,fish]};
+  assert.equal(C.applyResult({artists:[a]},j),true);
+  assert.deepEqual(a.archives.map(e=>e.url),[replies.url,fish.url,'https://archive.li/Ab123']);
+});
+
+test('a failed registration re-read right after the reservation still sends instead of stranding the job',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);
+  const get=a.git.get;
+  a.git.get=async(key,...rest)=>{
+    if(key===a.config.path&&a.docs.get(JOBS)?.reservations?.length)throw Error('GitHubの読み込みに失敗しました（HTTP 502）');
+    return get(key,...rest);
+  };
+  a.advance();await a.run();
+  const job=(await a.state()).jobs[0];
+  assert.equal(a.calls.post,1);assert.equal(job.state,'submitting');assert.equal(job.attempt_count,1);
+  a.git.get=get;a.ghost.reconcile=async()=>({kind:'archive',receipt:'https://archive.li/Ab123'});
+  for(let i=0;i<3;i++){a.advance();await a.run();}
+  assert.equal((await a.state()).jobs[0].state,'succeeded');assert.equal(a.calls.post,1);
 });

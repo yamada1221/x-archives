@@ -190,6 +190,21 @@ def _timestamp_to_iso(value) -> str:
     return raw
 
 
+def _count(*values) -> int:
+    """First positive count among the values (like ``a or b or 0``).
+
+    A field that arrives as an object or text must not abort the whole fetch.
+    """
+    for value in values:
+        if isinstance(value, bool):
+            continue
+        if isinstance(value, (int, float)) and value == value and value > 0:
+            return int(value)
+        if isinstance(value, str) and value.strip().isdigit() and int(value.strip()) > 0:
+            return int(value.strip())
+    return 0
+
+
 def _post_from_threads_object(post: dict, expected_username: str, force_reply: bool = False) -> dict | None:
     if not any(post.get(key) for key in ("code", "shortcode", "permalink", "url")):
         return None
@@ -220,10 +235,10 @@ def _post_from_threads_object(post: dict, expected_username: str, force_reply: b
         "timestamp": _timestamp_to_iso(post.get("timestamp") or post.get("taken_at")),
         "permalink": permalink,
         "is_reply": is_reply,
-        "like_count": int(post.get("like_count") or 0),
-        "reply_count": int(app_info.get("direct_reply_count") or post.get("reply_count") or 0),
-        "repost_count": int(app_info.get("repost_count") or post.get("repost_count") or 0),
-        "quote_count": int(app_info.get("quote_count") or post.get("quote_count") or 0),
+        "like_count": _count(post.get("like_count")),
+        "reply_count": _count(app_info.get("direct_reply_count"), post.get("reply_count")),
+        "repost_count": _count(app_info.get("repost_count"), post.get("repost_count")),
+        "quote_count": _count(app_info.get("quote_count"), post.get("quote_count")),
     }
 
 

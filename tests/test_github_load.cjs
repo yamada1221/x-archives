@@ -232,3 +232,11 @@ test('a read started before a save cannot later replace the edits or saved revis
   const next = h.ctx.syncToGitHub(); h.reply(4, 200, { sha: 'saved' }); await turn();
   h.reply(5, 200, { content: { sha: 'saved-again' } }); assert.equal(await next, true);
 });
+test('an expired token is reported as a token problem, not as a missing file', async () => {
+  for (const [status, pattern] of [[404, /ファイルが見つかりません/], [401, /トークン/], [403, /トークン/], [502, /HTTP 502/]]) {
+    const h = harness(), read = h.ctx.loadFromGitHub();
+    h.reply(0, status, { message: 'error' }); await read;
+    assert.match(h.messages.at(-1), pattern, String(status));
+    assert.deepEqual(h.get(), seed);
+  }
+});

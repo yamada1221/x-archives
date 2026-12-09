@@ -39,7 +39,11 @@
     if (url.pathname.startsWith('/wip/')) return { kind: 'processing', receipt };
     // The long share link contains the service's capture time in UTC and the
     // original URL. Metadata alone is never treated as a verified saved body.
-    const values = [url.href, ...document.querySelectorAll('#SHARE_LONGLINK,#SHARE_ORIGINAL,#HEADER a[href],#HEADER input[value],link[rel="canonical"]')].map(v => typeof v === 'string' ? v : v.value || v.href || '');
+    // Read the page's own share link before any other header link: a combined
+    // selector returns document order, so a link to another snapshot of the
+    // same URL placed earlier in the header could supply the wrong capture time.
+    const values = [url.href, ...['#SHARE_LONGLINK', '#SHARE_ORIGINAL', 'link[rel="canonical"]', '#HEADER input[value]', '#HEADER a[href]']
+      .flatMap(selector => [...document.querySelectorAll(selector)])].map(v => typeof v === 'string' ? v : v.value || v.href || '');
     let original_url = '', captured_at = '';
     for (const value of values) {
       try {
@@ -323,7 +327,9 @@
     // captures for this target and look for one taken after our submission.
     // This never opens the save form, so it can never send another request.
     async startSearch(job) {
-      const target = C.targetURL(job.target_url);
+      // archive.today lists captures under the URL exactly as it was submitted,
+      // including the handle's letter case, so look it up with that URL.
+      const target = C.submittedTarget(job.target_url);
       if (!target || !Number.isFinite(Date.parse(job.submission_started_at))) return { kind: 'unresolved', reason: UNRESOLVED_TAB };
       await this.chrome.storage.session.set({ ['autoArchiveSearch:' + job.job_id]: { phase: 'list', tries: 0, steps: 0 } });
       await this.open(job, this.searchURL(target));
@@ -339,7 +345,7 @@
       if (tab.status !== 'complete' || tab.pendingUrl) return { kind: 'searching' };
       const since = Date.parse(job.submission_started_at) - 5 * C.MINUTE, until = Date.now() + 5 * C.MINUTE;
       if (search.phase === 'list') {
-        const results = await this.chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readTodaySearchDocument, args: [target] });
+        const results = await this.chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readTodaySearchDocument, args: [C.submittedTarget(job.target_url)] });
         const page = results.find(r => r.frameId === 0)?.result || results[0]?.result;
         if (page?.kind === 'blocked') return { kind: 'blocked', block_type: page.block_type };
         if (page?.kind !== 'list') return giveUp();

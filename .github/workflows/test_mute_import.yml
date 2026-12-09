@@ -9,6 +9,7 @@ on:
       - 'tests/*mute_extension*'
       - 'extensions/mute-screen-capture/**'
       - 'scripts/package_mute_extension.py'
+      - 'tests/test_package_extension.py'
       - 'downloads/x-tracker-mute-capture-*.zip'
       - '.github/workflows/test_mute_import.yml'
   workflow_dispatch:
@@ -25,9 +26,10 @@ jobs:
           node-version: '24'
       - run: node --test tests/test_mute_import.cjs tests/test_mute_extension.cjs
       - name: Check extension ZIP matches source
+        # Compare the stored files: compressed bytes depend on the zlib build.
         run: |
-          python scripts/package_mute_extension.py
-          git diff --exit-code -- downloads/
+          python scripts/package_mute_extension.py --check
+          python -m unittest -v tests/test_package_extension.py
       - run: npm install --no-save --package-lock=false playwright@1.51.1
       - run: npx playwright install chromium
       - name: Check image review and single-frame capture

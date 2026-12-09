@@ -33,6 +33,16 @@ def _empty(value: object) -> bool:
     return value is None or value == "" or value == [] or value == {}
 
 
+def _threads_account(artist: dict) -> str:
+    return str(artist.get("threads_account") or "").strip().lstrip("@").lower()
+
+
+def _conflicting(kept: dict, other: dict, value) -> bool:
+    """Both entries hold a value for this identity, and the values differ."""
+    a, b = value(kept), value(other)
+    return bool(a and b and a != b)
+
+
 def merge_duplicate_artist(target: dict, duplicate: dict) -> None:
     """Fold a duplicate registration into ``target`` without losing its records.
 
@@ -81,10 +91,22 @@ def merge_duplicate_artist(target: dict, duplicate: dict) -> None:
         if duplicate.get("name"):
             target["name"] = duplicate["name"]
 
+    # Threads data belongs to its Threads account: when only the duplicate has
+    # one, take its Threads identity and data together, never field by field
+    # (deduplicate_artists keeps both entries when the two accounts differ).
+    if not _threads_account(target) and _threads_account(duplicate):
+        for field in [f for f in target if f.startswith("threads_")]:
+            del target[field]
+        target.update({f: v for f, v in duplicate.items() if f.startswith("threads_")})
+
     # Fill every other field the kept entry lacks (numeric ID, monitoring,
-    # status history, bio, Threads data, auto-archive settings, …).
+    # status history, bio, auto-archive settings, …). Threads fields are filled
+    # only when both entries refer to the same Threads account (or neither has one).
+    same_threads = _threads_account(target) == _threads_account(duplicate)
     for field, value in duplicate.items():
-        if field != "id" and _empty(target.get(field)) and not _empty(value):
+        if field == "id" or (field.startswith("threads_") and not same_threads):
+            continue
+        if _empty(target.get(field)) and not _empty(value):
             target[field] = value
 
 
@@ -105,11 +127,17 @@ def deduplicate_artists(artists: list[dict]) -> tuple[list[dict], int]:
             result.append(artist)
             continue
 
-        kept_id, other_id = str(existing.get("x_user_id") or ""), str(artist.get("x_user_id") or "")
-        if kept_id and other_id and kept_id != other_id:
+        if _conflicting(existing, artist, lambda a: str(a.get("x_user_id") or "")):
             # Same handle, different people (the handle was released and reused).
             # Merging would mix two accounts' records; keep both for the owner.
-            print(f"dedupe: kept @{username} twice: numeric IDs {kept_id} and {other_id} differ")
+            print(f"dedupe: kept @{username} twice: numeric IDs {existing.get('x_user_id')} and {artist.get('x_user_id')} differ")
+            result.append(artist)
+            continue
+        if _conflicting(existing, artist, _threads_account) or \
+                _conflicting(existing, artist, lambda a: str(a.get("threads_share_url") or "")):
+            # Different Threads accounts: one entry cannot hold both, and copying
+            # one account's posts under the other would mix their histories.
+            print(f"dedupe: kept @{username} twice: Threads accounts differ")
             result.append(artist)
             continue
 

@@ -99,3 +99,50 @@ def test_same_handle_with_different_numeric_ids_is_not_merged():
     assert removed == 0
     assert [item["id"] for item in result] == ["old", "new"]
     assert "archives" not in result[1]
+
+
+def test_different_threads_accounts_are_not_merged_or_mixed():
+    artists = [
+        {"id": "alice", "x_account": "shared", "threads_account": "alice", "threads_posts": []},
+        {"id": "bob", "x_account": "Shared", "threads_account": "@Bob", "threads_posts": [{"id": "b1", "text": "Bob's post"}],
+         "threads_bio": "Bob's bio"},
+    ]
+    result, removed = module.deduplicate_artists(artists)
+    assert removed == 0
+    assert [item["id"] for item in result] == ["alice", "bob"]
+    assert result[0]["threads_posts"] == [] and "threads_bio" not in result[0]
+
+
+def test_threads_identity_and_data_move_together_when_only_the_duplicate_has_one():
+    artists = [
+        {"id": "kept", "x_account": "shared", "threads_account": "", "threads_fetch_status": "none", "threads_posts": []},
+        {"id": "gone", "x_account": "shared", "threads_account": "bob", "threads_fetch_status": "done",
+         "threads_posts": [{"id": "b1", "text": "Bob's post"}], "threads_bio": "Bob's bio"},
+    ]
+    result, removed = module.deduplicate_artists(artists)
+    assert removed == 1
+    kept = result[0]
+    assert kept["id"] == "kept"
+    assert (kept["threads_account"], kept["threads_fetch_status"], kept["threads_bio"]) == ("bob", "done", "Bob's bio")
+    assert kept["threads_posts"] == [{"id": "b1", "text": "Bob's post"}]
+
+
+def test_same_threads_account_still_fills_missing_threads_fields():
+    artists = [
+        {"id": "kept", "x_account": "shared", "threads_account": "Alice"},
+        {"id": "gone", "x_account": "shared", "threads_account": "@alice", "threads_bio": "bio"},
+    ]
+    result, removed = module.deduplicate_artists(artists)
+    assert removed == 1
+    assert result[0]["threads_account"] == "Alice"
+    assert result[0]["threads_bio"] == "bio"
+
+
+def test_a_duplicate_without_threads_does_not_overwrite_the_kept_threads_state():
+    artists = [
+        {"id": "kept", "x_account": "shared", "threads_account": "alice"},
+        {"id": "gone", "x_account": "shared", "threads_account": "", "threads_fetch_status": "none"},
+    ]
+    result, removed = module.deduplicate_artists(artists)
+    assert removed == 1
+    assert "threads_fetch_status" not in result[0]

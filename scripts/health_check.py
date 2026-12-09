@@ -28,6 +28,12 @@ IN_FLIGHT = {"processing", "verifying", "submission_unknown", "submitting"}
 # Fields that legitimately change on their own; a commit that changes nothing
 # else is noise (it rebuilds Pages and can race with real writers).
 VOLATILE = {"next_attempt_at", "updated_at", "verification_checked_at"}
+UNKNOWN_RECEIPT_ERRORS = {
+    "受付結果が不明です。保存先の画面または検索結果で確認してください",
+    "受付URLを確認できません。保存先の画面で確認してください",
+    "受付URLを確認できません。保存先の検索結果から結果URLを指定してください",
+}
+PAGES_WORKFLOWS = {"pages-build-deployment", "pages build and deployment"}
 IMPORTANT_WORKFLOWS = {"Monitor X accounts", "Fetch Artist Profile", "Fetch Threads Profile", "Refresh Threads profiles"}
 SIZE_WARN = 4 * 1024 * 1024  # the extension refuses GitHub responses over 8 MB (about 5.8 MB of JSON)
 NOOP_COMMIT_LIMIT = 5
@@ -122,7 +128,18 @@ def check_data(artists_doc: dict, jobs_doc: dict, now: dt.datetime) -> list[dict
             out.append(finding("error", "保存待ちがあるのに3日以上1件も保存が完了していません",
                                [f"保存待ち {len(runnable)}件、最後の完了: {latest.isoformat() if latest else 'なし'}"]))
 
-    waits = [j for j in active if j.get("access_wait") and hours(now, j.get("updated_at")) > 24]
+    # Same rule as the extension's submissionHold: while one of these exists for a
+    # provider, no new save is sent there, so the whole queue waits on the owner.
+    holds = [j for j in active if j.get("access_wait") or j.get("receipt_recovery_required") or (
+        j.get("state") == "needs_review" and j.get("submission_started_at") and not j.get("receipt")
+        and j.get("last_error") in UNKNOWN_RECEIPT_ERRORS)]
+    waiting = [j for j in runnable if j not in holds and j.get("state") in ("queued", "opening")]
+    if holds and waiting:
+        out.append(finding("warn", f"確認待ちの依頼があるため、新しい保存 {len(waiting)}件が止まっています（拡張機能の「保存先で確認」から対応してください）",
+                           [f"@{j.get('registered_handle')}（{j.get('target_kind') or 'profile'}・{j.get('provider')}）: {j.get('last_error') or ''}" for j in holds[:10]]))
+
+    waits = [j for j in active if j.get("access_wait") and hours(now, j.get("updated_at")) > 24
+             and not (waiting and j in holds)]
     if waits:
         out.append(finding("warn", "保存先での人間確認が1日以上待たれています（拡張機能の「保存先で確認」から対応してください）",
                            [f"@{j.get('registered_handle')}（{j.get('target_kind', 'profile')}）" for j in waits[:10]]))
@@ -197,12 +214,25 @@ def check_commits(since: str = "24 hours ago") -> list[dict]:
 # ------------------------------------------------------------- workflow runs
 def check_runs(runs: list[dict], now: dt.datetime) -> list[dict]:
     out = []
-    recent = [r for r in runs if hours(now, r.get("created_at")) <= 24 and r.get("name") != "pages-build-deployment"]
+    recent = [r for r in runs if hours(now, r.get("created_at")) <= 24]
     failed = [r for r in recent if r.get("conclusion") in ("failure", "timed_out", "startup_failure")]
-    if failed:
-        out.append(finding("error", f"失敗した自動処理が{len(failed)}件あります",
-                           [f"[{r.get('name')}]({r.get('html_url')}) {r.get('created_at')}" for r in failed[:10]]))
-    cancelled = [r for r in recent if r.get("conclusion") == "cancelled" and r.get("name") in IMPORTANT_WORKFLOWS]
+    # A workflow whose newest finished run succeeded has recovered (for example
+    # after a GitHub-side outage); only a workflow still failing is a problem.
+    latest: dict[str, dict] = {}
+    for r in sorted(runs, key=lambda r: r.get("created_at") or ""):
+        if r.get("status", "completed") == "completed" and r.get("conclusion") not in ("cancelled", "skipped", None):
+            latest[r.get("name")] = r
+    still = [r for r in failed if latest.get(r.get("name"), r).get("conclusion") != "success"]
+    recovered = [r for r in failed if r not in still]
+    if still:
+        out.append(finding("error", f"失敗が続いている自動処理があります（{len({r.get('name') for r in still})}種類）",
+                           [f"[{r.get('name')}]({r.get('html_url')}) {r.get('created_at')}" for r in still[:10]]))
+    if recovered:
+        names = Counter(r.get("name") for r in recovered)
+        out.append(finding("info", f"一時的に失敗したがその後回復した自動処理 {len(recovered)}件（GitHub側の障害など）",
+                           [f"{n}: {c}回" for n, c in names.most_common()]))
+    cancelled = [r for r in recent if r.get("conclusion") == "cancelled" and r.get("name") in IMPORTANT_WORKFLOWS
+                 and r.get("name") not in PAGES_WORKFLOWS]
     if cancelled:
         out.append(finding("error", "中止された重要な自動処理があります",
                            [f"[{r.get('name')}]({r.get('html_url')}) {r.get('created_at')}" for r in cancelled[:10]]))

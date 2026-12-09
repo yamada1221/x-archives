@@ -68,6 +68,15 @@ class HealthCheckTests(unittest.TestCase):
         fresh = job(state="submitting", updated_at=ago(24 * 26), submission_started_at=ago(1))
         self.assertEqual(titles(self.check([artist()], [fresh, done]), "error"), [])
 
+    def test_a_hold_that_stops_the_queue_is_reported(self):
+        done = job(job_id="d", state="succeeded", updated_at=ago(1))
+        hold = job(job_id="h", state="needs_review", provider="archive.today", submission_started_at=ago(5),
+                   receipt_recovery_required=True, last_error="送信済みの保存先タブを特定できません")
+        waiting = job(job_id="w", state="opening", provider="archive.today")
+        got = self.check([artist()], [hold, waiting, done])
+        self.assertTrue(any("新しい保存 1件が止まっています" in t for t in titles(got, "warn")))
+        self.assertFalse(any("止まっています" in t for t in titles(self.check([artist()], [hold, done]))))
+
     def test_owner_actions_are_reported_without_counting_review_as_a_bug(self):
         done = job(job_id="d", state="succeeded", updated_at=ago(1))
         jobs = [job(access_wait="human", updated_at=ago(30)), job(job_id="r", state="needs_review", last_error="x"), done]
@@ -90,8 +99,18 @@ class HealthCheckTests(unittest.TestCase):
                 {"name": "Fetch Artist Profile", "conclusion": "failure", "created_at": ago(30), "html_url": "u"},
                 {"name": "pages-build-deployment", "conclusion": "failure", "created_at": ago(1), "html_url": "u"}]
         got = hc.check_runs(runs, NOW)
-        self.assertEqual([f["title"] for f in got], ["失敗した自動処理が1件あります", "中止された重要な自動処理があります"])
+        self.assertEqual([f["title"] for f in got][:2], ["失敗が続いている自動処理があります（2種類）", "中止された重要な自動処理があります"])
         self.assertEqual(len(got[1]["lines"]), 1)
+
+    def test_failures_that_recovered_are_informational(self):
+        runs = [{"name": "pages build and deployment", "conclusion": "startup_failure", "created_at": ago(5), "html_url": "u"},
+                {"name": "pages build and deployment", "conclusion": "success", "created_at": ago(4), "html_url": "u"},
+                {"name": "Fetch All X Profiles", "conclusion": "startup_failure", "created_at": ago(5), "html_url": "u"},
+                {"name": "Fetch All X Profiles", "conclusion": "cancelled", "created_at": ago(3), "html_url": "u"},
+                {"name": "Fetch All X Profiles", "conclusion": "success", "created_at": ago(4), "html_url": "u"}]
+        got = hc.check_runs(runs, NOW)
+        self.assertEqual([f["severity"] for f in got], ["info"])
+        self.assertIn("回復", got[0]["title"])
 
     def test_issue_is_created_updated_and_closed(self):
         calls = []

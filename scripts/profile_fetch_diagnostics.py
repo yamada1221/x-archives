@@ -144,6 +144,7 @@ def main() -> None:
 
     with DATA_PATH.open("w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+        f.write("\n")  # same format as every other writer; avoids newline-only diffs
     print(json.dumps(artist["profile_fetch_diagnostic"], ensure_ascii=False, indent=2))
 
 

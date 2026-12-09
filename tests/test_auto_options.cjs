@@ -51,7 +51,7 @@ test('status changes preserve the focused editor and its draft after rendering r
     assert.equal(await input.evaluate(e => document.activeElement === e), true);
     await input.blur(); await page.evaluate(() => fixtureStatusPoll());
     assert.equal(await input.inputValue(), 'https://archive.li/Ab123');
-    assert.equal(await page.locator('.job p').first().textContent(), '保存対象: https://x.com/x\nupdated error');
+    assert.equal(await page.locator('.job p').first().textContent(), '保存対象: https://x.com/X\nupdated error');
   });
 });
 test('a candidate from an open archive page fills the result field without starting another test', async () => {
@@ -149,10 +149,11 @@ test('the same account has distinct profile and replies editors with the exact s
     });
     const profile = page.locator('.job').filter({ has: page.getByText('@X（プロフィール）', { exact: false }) });
     const replies = page.locator('.job').filter({ has: page.getByText('@X（返信タブ）', { exact: false }) });
-    assert.match(await profile.locator('p').innerText(), /^保存対象: https:\/\/x\.com\/x$/);
-    assert.match(await replies.locator('p').innerText(), /^保存対象: https:\/\/x\.com\/x\/with_replies$/);
-    assert.equal(await profile.getByRole('link', { name: 'プロフィールの保存一覧を開く', exact: true }).getAttribute('href'), 'https://archive.li/https://x.com/x');
-    assert.equal(await replies.getByRole('link', { name: '返信タブの保存一覧を開く', exact: true }).getAttribute('href'), 'https://archive.li/https://x.com/x/with_replies');
+    // The handle keeps its letter case: archive.today lists captures by the exact submitted URL.
+    assert.match(await profile.locator('p').innerText(), /^保存対象: https:\/\/x\.com\/X$/);
+    assert.match(await replies.locator('p').innerText(), /^保存対象: https:\/\/x\.com\/X\/with_replies$/);
+    assert.equal(await profile.getByRole('link', { name: 'プロフィールの保存一覧を開く', exact: true }).getAttribute('href'), 'https://archive.li/https://x.com/X');
+    assert.equal(await replies.getByRole('link', { name: '返信タブの保存一覧を開く', exact: true }).getAttribute('href'), 'https://archive.li/https://x.com/X/with_replies');
     await profile.locator('input').fill('https://archive.li/Pro01');
     await replies.locator('input').fill('https://archive.li/Rep01');
     await page.evaluate(() => fixtureStatusPoll());
@@ -177,5 +178,17 @@ test('a verified replies capture shows both confirmed areas for a profile reques
     assert.equal(await page.getByRole('link', { name: '保存結果を開く', exact: true }).getAttribute('href'), 'https://archive.li/Rep01');
     assert.equal(await page.getByRole('button', { name: 'この結果の本文を再確認', exact: true }).count(), 0);
     assert.equal(await page.evaluate(() => fixtureMessages.some(message => message.type === 'AUTO_TEST' || message.type === 'AUTO_START')), false);
+  });
+});
+test('an unsent request parked in review offers to go back in line instead of a receipt recheck', async () => {
+  await screen(async page => {
+    await page.evaluate(() => {
+      Object.assign(fixtureStatus.jobs[0], { test: false, attention: true, can_recheck: true, requeue: true, error: 'プロフィール取得は判定不能です' });
+      return fixtureStatusPoll();
+    });
+    assert.equal(await page.getByRole('button', { name: '確認後に再確認', exact: true }).count(), 0);
+    await page.getByRole('button', { name: '保存待ちに戻す', exact: true }).click();
+    const requests = await page.evaluate(() => fixtureMessages);
+    assert.equal(requests.find(m => m.type === 'AUTO_RECHECK').job_id, 'one');
   });
 });

@@ -59,7 +59,8 @@ test('settings retain all older attention states and replies metadata beyond a 1
   assert.equal(full.jobs.filter(j => j.job_id === 'recent-review').length, 1);
   const human = full.jobs.find(j => j.job_id === 'old-human');
   assert.equal(human.target_kind, 'replies');
-  assert.equal(human.target_url, 'https://x.com/oldhuman/with_replies');
+  // The handle keeps its letter case so the capture list link matches the submitted URL.
+  assert.equal(human.target_url, 'https://x.com/OldHuman/with_replies');
   assert.equal(human.label, '人間確認待ち');
   assert.equal(human.attention, true);
   assert.equal(human.access_wait, 'human');

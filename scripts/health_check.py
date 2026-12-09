@@ -33,6 +33,7 @@ UNKNOWN_RECEIPT_ERRORS = {
     "受付URLを確認できません。保存先の画面で確認してください",
     "受付URLを確認できません。保存先の検索結果から結果URLを指定してください",
 }
+PROTECTED_WAIT = "非公開アカウントのため保存を待機しています"
 PAGES_WORKFLOWS = {"pages-build-deployment", "pages build and deployment"}
 IMPORTANT_WORKFLOWS = {"Monitor X accounts", "Fetch Artist Profile", "Fetch Threads Profile", "Refresh Threads profiles"}
 SIZE_WARN = 4 * 1024 * 1024  # the extension refuses GitHub responses over 8 MB (about 5.8 MB of JSON)
@@ -116,9 +117,16 @@ def check_data(artists_doc: dict, jobs_doc: dict, now: dt.datetime) -> list[dict
                            [f"@{j.get('registered_handle')}（{j.get('state')}）{j.get('last_error') or ''}" for j in stuck[:10]]))
 
     repeating = [j for j in active if j.get("state") == "retry_wait" and int(j.get("preflight_failures") or 0) >= 3]
-    if repeating:
+    # A protected account cannot be saved until its owner makes it public; the
+    # extension keeps retrying once a day. That is expected, not a malfunction.
+    protected = [j for j in repeating if j.get("last_error") == PROTECTED_WAIT]
+    failing = [j for j in repeating if j not in protected]
+    if failing:
         out.append(finding("warn", "同じ失敗を繰り返している依頼があります",
-                           [f"@{j.get('registered_handle')}: {j.get('last_error') or ''}" for j in repeating[:10]]))
+                           [f"@{j.get('registered_handle')}: {j.get('last_error') or ''}" for j in failing[:10]]))
+    if protected:
+        out.append(finding("info", f"非公開のため公開を待っているアカウント {len({j.get('artist_id') for j in protected})}件",
+                           [f"@{j.get('registered_handle')}（{j.get('target_kind') or 'profile'}）" for j in protected[:10]]))
 
     runnable = [j for j in active if j.get("state") != "needs_review"]
     if runnable:

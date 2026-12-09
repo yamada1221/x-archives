@@ -200,7 +200,7 @@
     <p><a href="https://x.com/settings/muted/all" target="_blank" rel="noopener noreferrer">Xのミュート一覧を開く</a></p>
     <div class="row" style="margin:12px 0"><button id="muteCapture">表示中の1画面を取得</button><label>保存済み画像を選択 <input id="muteFile" type="file" accept="image/png,image/jpeg,image/webp" style="max-width:100%"></label></div>
     <p class="field-hint" id="muteCaptureHint">共有対象にはXのミュート一覧のタブを選択してください。iPhoneなどでは画像ファイルの選択をご利用ください。</p>
-    <p class="field-hint"><a href="downloads/x-tracker-mute-capture-v1.3.24.zip" download>Chrome・Edge拡張機能 v1.3.24 をダウンロード（ZIP）</a> · <a href="extensions/mute-screen-capture/README.md" target="_blank" rel="noopener">インストール手順</a></p>
+    <p class="field-hint"><a href="downloads/x-tracker-mute-capture-v1.3.25.zip" download>Chrome・Edge拡張機能 v1.3.25 をダウンロード（ZIP）</a> · <a href="extensions/mute-screen-capture/README.md" target="_blank" rel="noopener">インストール手順</a></p>
     <p id="muteStatus" role="status" aria-live="polite" class="field-hint" style="white-space:pre-wrap;margin:12px 0"></p>
     <img id="mutePreview" alt="取り込んだ画像。候補のユーザー名を照合してください" hidden style="max-width:100%;max-height:280px;object-fit:contain">
     <div class="modal-field"><label for="muteSourceAccount">ミュートした自分のXユーザー名（必須）</label><input id="muteSourceAccount" placeholder="@自分のアカウント" autocapitalize="none" spellcheck="false"></div>
@@ -310,6 +310,17 @@ function today() {
 
 function esc(value) {
   return String(value || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+// Links come from typed URLs and fetched Threads data: only absolute http(s)
+// addresses become links, so a javascript: or data: URL can never run here.
+function safeUrl(value) {
+  try {
+    const url = new URL(String(value || ''));
+    return ['http:', 'https:'].includes(url.protocol) ? url.href : '';
+  } catch (_) {
+    return '';
+  }
 }
 
 function detectUrlType(url) {
@@ -944,7 +955,9 @@ function initials(name) {
 
 function avatarHTML(artist) {
   const avatar = artist.avatar_url || artist.threads_avatar_url;
-  if (avatar) return `<img src="${esc(avatar)}" alt="" onerror="this.parentNode.innerHTML='${esc(initials(artist.name))}'">`;
+  // The fallback text travels in a data attribute: a name containing ' or \
+  // must not break the handler (it used to leave a broken image instead).
+  if (avatar) return `<img src="${esc(avatar)}" alt="" data-fallback="${esc(initials(artist.name))}" onerror="this.replaceWith(document.createTextNode(this.dataset.fallback))">`;
   if (artist.fetch_status === 'pending' || artist.threads_fetch_status === 'pending') return '…';
   return initials(artist.name);
 }
@@ -1094,7 +1107,7 @@ function renderList() {
           <div class="record-box">
             <p><strong>Threads共有リンク</strong><br>${esc(artist.threads_share_url)}</p>
             <div class="row">
-              <a href="${esc(artist.threads_share_url)}" target="_blank" rel="noopener"><button class="small">Threads共有リンクを開く</button></a>
+              ${safeUrl(artist.threads_share_url) ? `<a href="${esc(safeUrl(artist.threads_share_url))}" target="_blank" rel="noopener"><button class="small">Threads共有リンクを開く</button></a>` : ''}
             </div>
           </div>` : ''}
 
@@ -1114,7 +1127,7 @@ function renderList() {
                 ${(artist.threads_posts || []).slice(0, 10).map(post => `
                   <div class="work-item">
                     <span class="work-type-badge">${post.is_reply ? '返信' : '投稿'}</span>
-                    <a class="work-url" href="${esc(post.permalink || ('https://www.threads.com/@' + artist.threads_account))}" target="_blank" rel="noopener">${esc(post.text || '本文なし')}</a>
+                    <a class="work-url" href="${esc(safeUrl(post.permalink) || ('https://www.threads.com/@' + encodeURIComponent(artist.threads_account)))}" target="_blank" rel="noopener">${esc(post.text || '本文なし')}</a>
                     <span class="work-date">${esc((post.timestamp || '').replace('T', ' ').slice(0, 16))}</span>
                   </div>`).join('')}
               </div>` : '<p>取得済みの投稿・返信はまだありません。</p>'}
@@ -1133,7 +1146,7 @@ function renderList() {
           ${works.map((work, index) => `
             <div class="work-item">
               <span class="work-type-badge">${typeLabel(work.type)}</span>
-              <a class="work-url" href="${esc(work.url)}" target="_blank" rel="noopener">${esc(work.url)}</a>
+              ${safeUrl(work.url) ? `<a class="work-url" href="${esc(safeUrl(work.url))}" target="_blank" rel="noopener">${esc(work.url)}</a>` : `<span class="work-url">${esc(work.url)}</span>`}
               ${work.memo ? `<span class="work-memo">${esc(work.memo)}</span>` : ''}
               <span class="work-date">${esc(work.saved_at || '')}</span>
               <button class="small danger" onclick="removeWork('${esc(artist.id)}', ${index})">×</button>

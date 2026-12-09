@@ -93,6 +93,9 @@ class StaleDispatchTests(unittest.TestCase):
                     self.assertEqual(saved["metadata"], {"keep": True})
                     for field in ("id", "note", "works", "monitoring"):
                         self.assertEqual(artist[field], self.artist[field])
+                    # Every writer ends the file with one newline; otherwise each
+                    # run flips the last line and creates a needless commit.
+                    self.assertTrue(after.endswith("}\n") and not after.endswith("\n\n"), module.__name__)
                     for fetch in mocks:
                         self.assertEqual(fetch.call_count, 1)
                         self.assertEqual(fetch.call_args.args[0], "CURRENT_USER")

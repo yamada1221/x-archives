@@ -23,6 +23,10 @@
   const UNKNOWN_RECEIPT_ERRORS = new Set(['受付結果が不明です。保存先の画面または検索結果で確認してください',
     '受付URLを確認できません。保存先の画面で確認してください', '受付URLを確認できません。保存先の検索結果から結果URLを指定してください']);
   const attention = job => ['needs_review', 'submission_unknown'].includes(job.state) || Boolean(job.access_wait);
+  // A review request that never reached the provider has nothing to reconcile;
+  // the owner may put it back in line instead of leaving it parked for good.
+  const requeueable = job => job.state === 'needs_review' && job.kind !== 'connection_test' && !job.submission_started_at &&
+    !job.receipt && !job.access_wait && !job.receipt_recovery_required;
   const jobLabel = job => job.access_wait === 'human' ? '人間確認待ち' : job.access_wait ? 'アクセス制限の解除待ち' : LABELS[job.state];
   const submissionHold = (jobs, selected) => jobs.some(j => (j.provider || 'ghostarchive') === selected &&
     !['succeeded', 'canceled', 'skipped'].includes(j.state) && (j.access_wait || j.receipt_recovery_required ||
@@ -55,6 +59,14 @@
       const match = u.pathname.match(/^\/([A-Za-z0-9_]{1,15})(\/with_replies)?\/?$/i);
       return match && handle(match[1]) ? 'https://x.com/' + match[1].toLowerCase() + (match[2] ? '/with_replies' : '') : '';
     } catch (_) { return ''; }
+  }
+  // Same validation as targetURL, but keeps the handle's letter case. Services
+  // such as archive.today list captures under the exact URL that was submitted.
+  function submittedTarget(value) {
+    const normalized = targetURL(value);
+    if (!normalized) return '';
+    const path = new URL(value).pathname.replace(/\/$/, '');
+    return path.toLowerCase() === new URL(normalized).pathname ? 'https://x.com' + path : normalized;
   }
   function targetCovers(requested, captured) {
     const target = targetURL(requested), actual = targetURL(captured);
@@ -97,11 +109,22 @@
     if (target === 'replies') return (a.archives || []).some(e => e?.status === 'done' &&
       targetURL(e.target_url) === targetURL('https://x.com/' + a.x_account + '/with_replies') &&
       (!Array.isArray(e.verified_scope) || e.verified_scope.includes('replies')));
+    // A result counts only while it belongs to this registration: it captured
+    // this handle, or the same numeric account before a rename. After the X
+    // account of a registration is changed to someone else, the earlier
+    // person's capture must not mark the new account as already saved.
+    const profile = 'https://x.com/' + a.x_account;
+    const own = (url, entry) => {
+      const captured = targetURL(url).replace(/\/with_replies$/, '');
+      return !captured || captured === targetURL(profile) || Boolean(a.x_user_id && entry?.x_user_id === a.x_user_id);
+    };
+    const primary = (a.archives || []).find(e => e?.url === a.archive_url);
     // Preserve legacy registrations without claiming that they passed new verification.
-    return Boolean(a.archive_status === 'done' && a.archive_url && !targetURL(a.archive_target_url).endsWith('/with_replies')) ||
+    return Boolean(a.archive_status === 'done' && a.archive_url && !targetURL(a.archive_target_url).endsWith('/with_replies') &&
+        own(a.archive_target_url, primary)) ||
       (a.archives || []).some(e => e?.status === 'done' && (Array.isArray(e.verified_scope) ?
-        e.verified_scope.includes('profile') && targetCovers('https://x.com/' + a.x_account, e.target_url) :
-        !targetURL(e.target_url).endsWith('/with_replies')));
+        e.verified_scope.includes('profile') && (targetCovers(profile, e.target_url) || Boolean(a.x_user_id && e.x_user_id === a.x_user_id)) :
+        !targetURL(e.target_url).endsWith('/with_replies') && own(e.target_url, e)));
   }
   // A confirmed-suspended or confirmed-deleted account can no longer be captured.
   // Keep accounts that already have any finished save so their records stay visible.
@@ -164,7 +187,8 @@
     if (requested.endsWith('/with_replies') !== (job.target_kind === 'replies')) return { ok: false, reason: '保存対象の種類が一致しません' };
     const stamp = Date.parse(outer.captured_at);
     if (!Number.isFinite(stamp) || stamp > now + 5 * MINUTE) return { ok: false, reason: '保存先の取得時刻を確認できません' };
-    const p = frames.find(f => f.kind === 'profile' && f.handle?.toLowerCase() === job.identity?.handle.toLowerCase());
+    const expectedHandle = typeof job.identity?.handle === 'string' ? job.identity.handle.toLowerCase() : '';
+    const p = expectedHandle && frames.find(f => f.kind === 'profile' && f.handle?.toLowerCase() === expectedHandle);
     if (!p || !p.following || !p.name) return { ok: false, reason: 'プロフィール本文・対象ハンドルを確認できません' };
     if (job.target_kind === 'replies' && !p.replies_tab_confirmed) return { ok: false, reason: '返信タブの本文を確認できません' };
     if (p.user_id && p.user_id !== job.expected_x_user_id) return { ok: false, reason: '保存本文の数値IDが別のアカウントです' };
@@ -206,7 +230,7 @@
     return true;
   }
   const api = { MINUTE, HOUR, DAY, DEFAULT_PROVIDER, ARCHIVE_HOSTS, ADAPTERS, ADAPTER_VERSION, provider, adapterVersion, providerLabel, homeURL, origins,
-    LABELS, TERMINAL, UNKNOWN_RECEIPT_ERRORS, attention, jobLabel, submissionHold, norm, handle, config, scope, profileURL, targetURL, targetCovers, repliesTagged, searchTarget, resultURL, resultProvider, processingURL, receiptTransition,
+    LABELS, TERMINAL, UNKNOWN_RECEIPT_ERRORS, attention, requeueable, jobLabel, submissionHold, norm, handle, config, scope, profileURL, targetURL, submittedTarget, targetCovers, repliesTagged, searchTarget, resultURL, resultProvider, processingURL, receiptTransition,
     dailyLimit, eligible, completed, sameAccount, suspendedUnsaved, unreachable, classifyProfile, validateArtists, ledger, verify, applyResult };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.AutoArchiveCore = api;
 })(globalThis);

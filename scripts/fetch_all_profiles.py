@@ -29,9 +29,38 @@ def normalize_x_account(value: object) -> str:
     return str(value or "").strip().lstrip("@").lower()
 
 
+def _empty(value: object) -> bool:
+    return value is None or value == "" or value == [] or value == {}
+
+
 def merge_duplicate_artist(target: dict, duplicate: dict) -> None:
+    """Fold a duplicate registration into ``target`` without losing its records.
+
+    The duplicate entry is deleted afterwards, so anything only it holds
+    (archive results, numeric ID, monitoring, Threads, mute observations…)
+    must be carried over; ``target`` keeps its own values where it has them.
+    """
     if target.get("tracking_mode") != "record" and duplicate.get("tracking_mode") == "record":
         target["tracking_mode"] = "record"
+
+    archives = target.get("archives") if isinstance(target.get("archives"), list) else []
+    known_urls = {entry.get("url") for entry in archives if isinstance(entry, dict)}
+    for entry in duplicate.get("archives") or []:
+        if isinstance(entry, dict) and entry.get("url") not in known_urls:
+            archives.append(entry)
+            known_urls.add(entry.get("url"))
+    if archives:
+        target["archives"] = archives
+    if target.get("archive_status") != "done" and duplicate.get("archive_status") == "done" and duplicate.get("archive_url"):
+        for field in ("archive_status", "archive_url", "archive_provider", "archive_target_url", "archive_checked_at"):
+            if field in duplicate:
+                target[field] = duplicate[field]
+
+    observations = duplicate.get("x_mute_observations")
+    if isinstance(observations, dict) and observations:
+        target["x_mute_observations"] = {**observations, **(target.get("x_mute_observations") or {})}
+    if duplicate.get("x_muted"):
+        target["x_muted"] = True
 
     existing_works = target.setdefault("works", [])
     seen = {(item.get("url"), item.get("saved_at"), item.get("memo")) for item in existing_works if isinstance(item, dict)}
@@ -52,6 +81,12 @@ def merge_duplicate_artist(target: dict, duplicate: dict) -> None:
         if duplicate.get("name"):
             target["name"] = duplicate["name"]
 
+    # Fill every other field the kept entry lacks (numeric ID, monitoring,
+    # status history, bio, Threads data, auto-archive settings, …).
+    for field, value in duplicate.items():
+        if field != "id" and _empty(target.get(field)) and not _empty(value):
+            target[field] = value
+
 
 def deduplicate_artists(artists: list[dict]) -> tuple[list[dict], int]:
     result: list[dict] = []
@@ -67,6 +102,14 @@ def deduplicate_artists(artists: list[dict]) -> tuple[list[dict], int]:
         existing = by_x.get(username)
         if existing is None:
             by_x[username] = artist
+            result.append(artist)
+            continue
+
+        kept_id, other_id = str(existing.get("x_user_id") or ""), str(artist.get("x_user_id") or "")
+        if kept_id and other_id and kept_id != other_id:
+            # Same handle, different people (the handle was released and reused).
+            # Merging would mix two accounts' records; keep both for the owner.
+            print(f"dedupe: kept @{username} twice: numeric IDs {kept_id} and {other_id} differ")
             result.append(artist)
             continue
 

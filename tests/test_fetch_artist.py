@@ -137,6 +137,23 @@ class ProfileFetchFlowTests(unittest.TestCase):
             profile = asyncio.run(fetch_artist.fetch_x_profile_unavatar("missing"))
         self.assertIsNone(profile)
 
+    def _syndication_response(self, payload):
+        response = MagicMock()
+        response.read.return_value = fetch_artist.json.dumps(payload).encode()
+        response.__enter__.return_value = response
+        response.__exit__.return_value = False
+        return response
+
+    def test_syndication_accepts_only_the_requested_account(self):
+        other = [{"screen_name": "someone_else", "name": "Other", "profile_image_url_https": "https://pbs.twimg.com/profile_images/1/a_normal.jpg"}]
+        with patch.object(fetch_artist.urllib.request, "urlopen", return_value=self._syndication_response(other)):
+            self.assertIsNone(asyncio.run(fetch_artist.fetch_x_profile_syndication("example_user")))
+        same = [{**other[0], "screen_name": "Example_User", "name": "Example"}]
+        with patch.object(fetch_artist.urllib.request, "urlopen", return_value=self._syndication_response(same)):
+            profile = asyncio.run(fetch_artist.fetch_x_profile_syndication("example_user"))
+        self.assertEqual(profile["display_name"], "Example")
+        self.assertEqual(profile["avatar_url"], "https://pbs.twimg.com/profile_images/1/a_400x400.jpg")
+
     def test_save_and_load_artists_round_trip(self):
         data = {"artists": [{"id": "artist-1", "x_account": "example_user", "name": "Example", "fetch_status": "done"}]}
         with tempfile.TemporaryDirectory() as tmp:

@@ -323,7 +323,9 @@
     // captures for this target and look for one taken after our submission.
     // This never opens the save form, so it can never send another request.
     async startSearch(job) {
-      const target = C.targetURL(job.target_url);
+      // archive.today lists captures under the URL exactly as it was submitted,
+      // including the handle's letter case, so look it up with that URL.
+      const target = C.submittedTarget(job.target_url);
       if (!target || !Number.isFinite(Date.parse(job.submission_started_at))) return { kind: 'unresolved', reason: UNRESOLVED_TAB };
       await this.chrome.storage.session.set({ ['autoArchiveSearch:' + job.job_id]: { phase: 'list', tries: 0, steps: 0 } });
       await this.open(job, this.searchURL(target));
@@ -339,7 +341,7 @@
       if (tab.status !== 'complete' || tab.pendingUrl) return { kind: 'searching' };
       const since = Date.parse(job.submission_started_at) - 5 * C.MINUTE, until = Date.now() + 5 * C.MINUTE;
       if (search.phase === 'list') {
-        const results = await this.chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readTodaySearchDocument, args: [target] });
+        const results = await this.chrome.scripting.executeScript({ target: { tabId: tab.id }, func: readTodaySearchDocument, args: [C.submittedTarget(job.target_url)] });
         const page = results.find(r => r.frameId === 0)?.result || results[0]?.result;
         if (page?.kind === 'blocked') return { kind: 'blocked', block_type: page.block_type };
         if (page?.kind !== 'list') return giveUp();

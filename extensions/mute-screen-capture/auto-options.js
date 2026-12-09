@@ -35,7 +35,8 @@ function render(data) {
   for (const j of shown) {
     const box = document.createElement('div'); box.className = 'job';
     const targetLabel = j.target_kind === 'replies' ? '返信タブ' : 'プロフィール';
-    const target = C.targetURL(j.target_url) || C.targetURL('https://x.com/' + j.handle + (j.target_kind === 'replies' ? '/with_replies' : ''));
+    // Keep the handle's letter case: archive.today lists captures by the exact URL.
+    const target = C.submittedTarget(j.target_url) || C.submittedTarget('https://x.com/' + j.handle + (j.target_kind === 'replies' ? '/with_replies' : ''));
     const name = document.createElement('strong'); name.textContent = `@${j.handle}（${targetLabel}） — ${j.label} / ${C.providerLabel(j.provider)}${j.test ? '（接続テスト）' : ''}`; box.append(name);
     const detail = document.createElement('p'); detail.textContent = [target ? '保存対象: ' + target : '', j.sync_pending ? 'GitHub同期待ち' : '', j.error,
       j.captured_at ? '取得日時: ' + new Date(j.captured_at).toLocaleString() : '',
@@ -52,7 +53,7 @@ function render(data) {
       show.onclick = () => action('AUTO_SHOW', { job_id: j.job_id }); box.append(show);
       if (j.can_recheck) {
         const recheck = document.createElement('button'); recheck.type = 'button'; recheck.className = 'secondary';
-        recheck.textContent = '確認後に再確認'; recheck.onclick = () => action('AUTO_RECHECK', { job_id: j.job_id }); box.append(recheck);
+        recheck.textContent = j.requeue ? '保存待ちに戻す' : '確認後に再確認'; recheck.onclick = () => action('AUTO_RECHECK', { job_id: j.job_id }); box.append(recheck);
       }
       const input = document.createElement('input'); input.type = 'url'; input.placeholder = j.provider === 'ghostarchive' ? 'https://ghostarchive.org/archive/…' : 'https://archive.li/…'; input.setAttribute('aria-label', '@' + j.handle + ' の結果URL');
       input.title = targetLabel + 'の保存結果URLを選んでください。';

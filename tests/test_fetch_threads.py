@@ -111,6 +111,17 @@ class ThreadsHtmlTests(unittest.TestCase):
         self.assertEqual(posts[0]["reply_count"], 3)
         self.assertFalse(posts[0]["is_reply"])
 
+    def test_unexpected_count_types_do_not_abort_extraction(self):
+        payload = {"thread_items": [{"post": {
+            "pk": "222", "code": "ABC222", "caption": {"text": "counts changed shape"},
+            "user": {"username": "f00744"}, "like_count": {"count": 5}, "reply_count": "7",
+            "text_post_app_info": {"direct_reply_count": None, "repost_count": "n/a", "quote_count": 2.0},
+        }}]}
+        raw = ('<html><script type="application/json">' + json.dumps(payload) + "</script></html>").encode()
+        posts = extract_posts_from_html(raw, "f00744")
+        self.assertEqual([p["id"] for p in posts], ["222"])
+        self.assertEqual((posts[0]["like_count"], posts[0]["reply_count"], posts[0]["repost_count"], posts[0]["quote_count"]), (0, 7, 0, 2))
+
     def test_replies_surface_can_force_reply_flag(self):
         payload = {
             "thread_items": [

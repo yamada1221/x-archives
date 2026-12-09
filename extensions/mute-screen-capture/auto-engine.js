@@ -402,7 +402,14 @@
     }
     async reserve(job, shared, { clearStructuralPause = true } = {}) {
       const now = this.now();
-      return this.git.update(JOBS, old => {
+      // GitHub.update reruns this transform after a version conflict, and the
+      // whole update can still fail afterwards. Prepare the reservation once and
+      // change the local job only after GitHub accepted it: a refused or failed
+      // reservation must neither count as a send attempt nor look submitted.
+      const reserved = { ...this.publicJob(job), state: 'submitting', submission_started_at: new Date(now).toISOString(),
+        operation_id: this.uuid(), lease_expires_at: now + 30 * C.MINUTE, attempt_count: (job.attempt_count || 0) + 1,
+        executor_device_id: this.device, last_error: '' };
+      const saved = await this.git.update(JOBS, old => {
         const d = C.ledger(old), existing = d.jobs.find(j => j.job_id === job.job_id);
         if (existing?.submission_started_at || existing?.receipt || (existing && existing.state !== 'opening')) throw Error('このジョブは既に送信が開始されています');
         if (d.jobs.some(j => j.job_id !== job.job_id && j.event_key === job.event_key && !['canceled', 'skipped'].includes(j.state))) throw Error('同じ対象の保存依頼が既にあります');
@@ -420,12 +427,12 @@
         }
         if (d.reservations.some(r => now - r.at < C.MINUTE)) throw Error('保存依頼の間隔を空けて待機しています');
         if (d.jobs.filter(j => ['submitting', 'processing', 'verifying', 'submission_unknown'].includes(j.state)).length >= 5) throw Error('保存処理中の案件が5件あるため待機しています');
-        job.state = 'submitting'; job.submission_started_at = new Date(now).toISOString(); job.operation_id = this.uuid();
-        job.lease_expires_at = now + 30 * C.MINUTE; job.attempt_count++; job.executor_device_id = this.device;
         d.reservations.push({ job_id: job.job_id, at: now, executor_device_id: this.device });
-        d.jobs = [...d.jobs.filter(j => j.job_id !== job.job_id), this.publicJob(job)];
+        d.jobs = [...d.jobs.filter(j => j.job_id !== job.job_id), { ...reserved }];
         return d;
       });
+      Object.assign(job, reserved);
+      return saved;
     }
     async review(state, job, reason, pause = false) {
       if (job.access_wait) job.receipt_recovery_required = true;
@@ -464,9 +471,15 @@
               job.preflight_failures = (job.preflight_failures || 0) + 1;
               job.last_error = error.message;
               // Transport/identity failures never become account disappearance.
-              if (job.preflight_failures >= 3) job.state = 'needs_review';
-              else { job.resume_state = job.state === 'opening' ? 'opening' : 'queued'; job.state = 'retry_wait'; }
-              job.next_attempt_at = this.now() + (job.preflight_failures === 1 ? C.HOUR : 6 * C.HOUR);
+              // Nothing was sent, so there is nothing for the owner to reconcile:
+              // a FxTwitter outage or a protected account used to park the request
+              // in manual review for good, with no control that could resume it.
+              // After repeated failures, keep retrying once a day as an ordinary
+              // queued request, so it neither holds the preparation slot nor stops.
+              const repeated = job.preflight_failures >= 3;
+              job.resume_state = !repeated && job.state === 'opening' ? 'opening' : 'queued'; job.state = 'retry_wait';
+              job.next_attempt_at = this.now() + (job.preflight_failures === 1 ? C.HOUR : repeated ? C.DAY : 6 * C.HOUR);
+              if (repeated) await this.ghost.close(job).catch(() => {});
             }
             this.put(state, job); await this.save(state);
           }
@@ -638,6 +651,12 @@
       try {
         const state = await this.state(), job = state.jobs.find(j => j.job_id === jobId);
         if (!job || job.executor_device_id !== this.device || !C.attention(job)) throw Error('このブラウザの確認対象が見つかりません');
+        if (C.requeueable(job)) {
+          // Never sent and nothing to reconcile: put it back in line. It goes
+          // through the normal preparation checks before any new request.
+          job.state = 'queued'; job.last_error = ''; job.preflight_failures = 0; job.next_attempt_at = this.now();
+          delete job.resume_state; this.put(state, job); await this.save(state); return;
+        }
         if (!job.submission_started_at && !job.receipt && !job.access_wait) throw Error('保存結果を確認する対象がありません');
         job.state = job.receipt ? 'processing' : job.submission_started_at ? 'submission_unknown' : 'opening';
         job.receipt_checks = 0; job.verification_checks = 0; job.next_attempt_at = this.now();

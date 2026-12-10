@@ -12024,13 +12024,13 @@
       "registered_handle": "shname6",
       "target_kind": "replies",
       "expected_x_user_id": "1420781785227558924",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-27T03:10:44.205Z",
       "attempt_count": 1,
       "next_attempt_at": 1796914175490,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T14:48:35.490Z",
+      "updated_at": "2026-12-10T14:50:35.365Z",
       "identity": {
         "id": "1420781785227558924",
         "handle": "shname6",
@@ -12044,7 +12044,22 @@
       "operation_id": "76e8183e-69c5-41b3-92ba-4ad6e9544c91",
       "lease_expires_at": 1796915677997,
       "receipt_checks": 1,
-      "receipt": "https://archive.li/mOVBC"
+      "receipt": "https://archive.li/mOVBC",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-10T14:44:54.000Z",
+        "verified_at": "2026-12-10T14:50:35.365Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/shname6/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "32c3d4db-bd60-4db5-85bc-9b26786aa29a",

@@ -27144,13 +27144,33 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/jzSG9",
+          "target_url": "https://x.com/potekyuse",
+          "requested_target_url": "https://x.com/potekyuse",
+          "status": "done",
+          "job_id": "ed68dca5-448b-483b-9dd1-6d0f2b164b21",
+          "event_key": "first:1978076908572340224:profile",
+          "x_user_id": "1978076908572340224",
+          "requested_at": "2026-12-10T15:04:40.980Z",
+          "captured_at": "2026-12-10T15:04:52.000Z",
+          "saved_at": "2026-12-10T15:09:37.453Z",
+          "content_verified_at": "2026-12-10T15:09:37.453Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/hENWu",
+      "archive_url": "https://archive.li/jzSG9",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/potekyuse/with_replies",
-      "archive_checked_at": "2026-12-10T15:08:35.987Z"
+      "archive_target_url": "https://x.com/potekyuse",
+      "archive_checked_at": "2026-12-10T15:09:37.453Z"
     },
     {
       "id": "xpost2125899998852489614",

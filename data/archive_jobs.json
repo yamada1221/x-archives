@@ -12175,13 +12175,13 @@
       "artist_id": "xpost2125897625610420506",
       "registered_handle": "potekyuse",
       "expected_x_user_id": "1978076908572340224",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-27T09:10:45.530Z",
       "attempt_count": 1,
       "next_attempt_at": 1796915315692,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T15:07:35.692Z",
+      "updated_at": "2026-12-10T15:09:37.453Z",
       "identity": {
         "id": "1978076908572340224",
         "handle": "potekyuse",
@@ -12194,7 +12194,29 @@
       "submission_started_at": "2026-12-10T15:04:40.980Z",
       "operation_id": "25d6643e-215d-4679-b63a-296016325fca",
       "lease_expires_at": 1796916880980,
-      "receipt": "https://archive.li/jzSG9"
+      "receipt": "https://archive.li/jzSG9",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-10T15:04:52.000Z",
+        "verified_at": "2026-12-10T15:09:37.453Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/potekyuse",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2130437974324359247",
+          "2129894822089728384",
+          "2129861402886295992",
+          "2129858453074280862",
+          "2129452058931798404",
+          "2129337931697652157",
+          "2128980840063611034"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

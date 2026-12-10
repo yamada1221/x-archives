@@ -12483,13 +12483,13 @@
       "registered_handle": "animalaide65705",
       "target_kind": "replies",
       "expected_x_user_id": "1887473789400981505",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-28T09:10:45.374Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796917961595,
+      "next_attempt_at": 1796918255249,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T15:52:41.595Z",
+      "updated_at": "2026-12-10T15:56:35.249Z",
       "identity": {
         "id": "1887473789400981505",
         "handle": "animalaide65705",
@@ -12501,7 +12501,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-10T15:54:43.593Z",
       "operation_id": "e92dda20-3235-4853-bc24-292b9dabbcfb",
-      "lease_expires_at": 1796919883593
+      "lease_expires_at": 1796919883593,
+      "receipt": "https://archive.li/wip/SUXEu"
     }
   ],
   "reservations": [

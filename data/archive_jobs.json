@@ -3246,14 +3246,23 @@
       "artist_id": "xpost2125880503484223840",
       "registered_handle": "omegacc_bst",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1158658275006488581",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-27T21:10:45.830Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795813845830,
+      "next_attempt_at": 1796917057387,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-27T21:10:45.830Z"
+      "updated_at": "2026-12-10T15:37:37.387Z",
+      "identity": {
+        "id": "1158658275006488581",
+        "handle": "omegaCC_bst",
+        "name": "おいちゃん",
+        "bio": "新日本プロレスメイン、NOAH(嗜み程度)のプロレスファン、基本箱推し。\n物申したいことにはズバズバ言うし、共感できることには共感する。\n鍵垢でぺちゃくちゃ文句言うダサいヤツは嫌い。"
+      },
+      "target_url": "https://x.com/omegaCC_bst/with_replies",
+      "event_key": "first:1158658275006488581:replies",
+      "last_error": ""
     },
     {
       "job_id": "9e73b0c6-2643-4d07-9d5b-e2afe0698f87",

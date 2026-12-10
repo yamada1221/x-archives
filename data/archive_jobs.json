@@ -3213,14 +3213,23 @@
       "artist_id": "xpost2125897625610420506",
       "registered_handle": "potekyuse",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1978076908572340224",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-27T09:10:45.530Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795770645530,
+      "next_attempt_at": 1796914837241,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-27T09:10:45.530Z"
+      "updated_at": "2026-12-10T15:00:37.241Z",
+      "identity": {
+        "id": "1978076908572340224",
+        "handle": "potekyuse",
+        "name": "高校野球大好きだそうです",
+        "bio": "別垢\n@RIcoeVkqDx29457\n@f68UK4rFfo98581\n@YQ0h3MkaFX22241\n@GezGIDcTbm48048"
+      },
+      "target_url": "https://x.com/potekyuse/with_replies",
+      "event_key": "first:1978076908572340224:replies",
+      "last_error": ""
     },
     {
       "job_id": "d1444e2c-6e99-4ee9-949d-3a23bee3405e",

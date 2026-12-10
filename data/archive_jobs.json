@@ -3208,30 +3208,6 @@
       "updated_at": "2026-11-27T09:10:45.530Z"
     },
     {
-      "job_id": "a277fabc-79b2-44a4-832e-e2369129d227",
-      "kind": "profile",
-      "artist_id": "xpost2125897625610420506",
-      "registered_handle": "potekyuse",
-      "target_kind": "replies",
-      "expected_x_user_id": "1978076908572340224",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-27T09:10:45.530Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796914837241,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T15:00:37.241Z",
-      "identity": {
-        "id": "1978076908572340224",
-        "handle": "potekyuse",
-        "name": "高校野球大好きだそうです",
-        "bio": "別垢\n@RIcoeVkqDx29457\n@f68UK4rFfo98581\n@YQ0h3MkaFX22241\n@GezGIDcTbm48048"
-      },
-      "target_url": "https://x.com/potekyuse/with_replies",
-      "event_key": "first:1978076908572340224:replies",
-      "last_error": ""
-    },
-    {
       "job_id": "d1444e2c-6e99-4ee9-949d-3a23bee3405e",
       "kind": "profile",
       "artist_id": "xpost2125899998852489614",
@@ -12157,6 +12133,33 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "a277fabc-79b2-44a4-832e-e2369129d227",
+      "kind": "profile",
+      "artist_id": "xpost2125897625610420506",
+      "registered_handle": "potekyuse",
+      "target_kind": "replies",
+      "expected_x_user_id": "1978076908572340224",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-27T09:10:45.530Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796914837241,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-10T15:00:37.241Z",
+      "identity": {
+        "id": "1978076908572340224",
+        "handle": "potekyuse",
+        "name": "高校野球大好きだそうです",
+        "bio": "別垢\n@RIcoeVkqDx29457\n@f68UK4rFfo98581\n@YQ0h3MkaFX22241\n@GezGIDcTbm48048"
+      },
+      "target_url": "https://x.com/potekyuse/with_replies",
+      "event_key": "first:1978076908572340224:replies",
+      "last_error": "",
+      "submission_started_at": "2026-12-10T15:01:37.962Z",
+      "operation_id": "7befa3ea-a018-4de6-95da-bad40961996e",
+      "lease_expires_at": 1796916697962
     }
   ],
   "reservations": [
@@ -12183,6 +12186,11 @@
     {
       "job_id": "91edf352-95c9-4f8f-befa-a54ba40067d1",
       "at": 1796914597651,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "a277fabc-79b2-44a4-832e-e2369129d227",
+      "at": 1796914897962,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

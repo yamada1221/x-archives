@@ -5118,6 +5118,17 @@
           "quote_count": 0
         },
         {
+          "id": "4048924901809178188",
+          "text": "高速や新御堂乗らなければ大丈夫です。",
+          "timestamp": "2026-12-10T07:58:02+00:00",
+          "permalink": "https://www.threads.com/@f00744/post/Dgwq77-kcZM",
+          "is_reply": true,
+          "like_count": 0,
+          "reply_count": 0,
+          "repost_count": 0,
+          "quote_count": 0
+        },
+        {
           "id": "4048371488092413367",
           "text": "リアの荷台周りに有るはずです。\n取説にも書かれてると思いますが。\nわからなければそれが良いです。",
           "timestamp": "2026-12-09T13:38:30+00:00",
@@ -5168,7 +5179,7 @@
           "permalink": "https://www.threads.com/@f00744/post/Dguoz2ska0n",
           "is_reply": true,
           "like_count": 0,
-          "reply_count": 0,
+          "reply_count": 1,
           "repost_count": 0,
           "quote_count": 0
         },
@@ -7140,30 +7151,19 @@
           "reply_count": 1,
           "repost_count": 0,
           "quote_count": 0
-        },
-        {
-          "id": "4038733433052789944",
-          "text": "どっちも有るよ。\n近鉄は地下の店？階段の横の店？どっちの事？\nまあ、どっちも有るけど。😅",
-          "timestamp": "2026-11-26T06:29:24+00:00",
-          "permalink": "https://www.threads.com/@f00744/post/DgMdqjDmvy4",
-          "is_reply": true,
-          "like_count": 1,
-          "reply_count": 1,
-          "repost_count": 0,
-          "quote_count": 0
         }
       ],
       "added_at": "2026-09-28",
       "fetch_status": "none",
       "threads_fetch_status": "done",
       "threads_profile_url": "https://www.threads.com/@f00744",
-      "threads_profile_fetched_at": "2026-12-09T18:31:55.100960+00:00",
+      "threads_profile_fetched_at": "2026-12-10T20:21:09.794747+00:00",
       "threads_profile_source": "threads_html",
-      "threads_posts_fetched_at": "2026-12-09T18:31:55.100960+00:00",
+      "threads_posts_fetched_at": "2026-12-10T20:21:09.794747+00:00",
       "threads_posts_last_fetch_count": 30,
       "threads_name": "Kazu-O",
       "threads_bio": "フォロワー252人・スレッド29 件・特定したがる人が多いので、プロフ写真を含め、投稿や画像、FBリンクは他所からテキトーに持ってきた画像や内容を適当に貼り付けてます。\nよって記載内容については一切責任を負いません。\nもし「オレの画像使うな！」と仰る方は、オリジナルデータをご提示の上で、直コメントください。\n至急差し替えます。@f00744の最新の会話をチェック。",
-      "threads_avatar_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=Bmt452xUye4Q7kNvwE3yh_h&_nc_oc=Adq0pRHoJgjGwgdY3uW74jiTFTBqFd3KrYbUQwK6jh0hijKqc3MFeGWB3r4c8Op2WLk&_nc_zt=24&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ss=7b30f&oh=00_AQWWKj9FAvvaExaZp5ERrGw_dyPqVvlqp7FZg4kWN9MOLg&oe=6B1F70B5",
+      "threads_avatar_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=Bmt452xUye4Q7kNvwFlQEDN&_nc_oc=Adp1o93TSNgHGP-h-OZjw6ytqniyqONCDz9y8gaf1-Nkskzxd3ZgN88xtrOZqALGuqQ&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7b30f&oh=00_AQXtV3mulW_neqRpkTaBKcJs4Tx3racHA3B4tiKVbONr6g&oe=6B20C235",
       "avatar_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=h-R4_sm-vGUQ7kNvwHQIMXh&_nc_oc=AdrbyRTsb3LRxLn94z86gBAWfJowPswjCiziR64yARWn2JySdXC-1VlFEOoz_QnYVD8&_nc_zt=24&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ss=78100&oh=00_AQMpDD_5kTlH8QSFYpbkDJStZZ45iEZnrMaL0Id91EzDwA&oe=6ABFDBF5"
     },
     {
@@ -29443,7 +29443,7 @@
     "unknown": 17
   },
   "threads_refresh_summary": {
-    "checked_at": "2026-12-09T18:31:55.136218+00:00",
+    "checked_at": "2026-12-10T20:21:09.825648+00:00",
     "checked": 1,
     "success": 1,
     "failed": 0

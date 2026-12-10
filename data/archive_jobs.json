@@ -3414,9 +3414,10 @@
       "provider": "archive.today",
       "created_at": "2026-11-29T21:10:46.261Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795986646261,
+      "next_attempt_at": 1796918740316,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-29T21:10:46.261Z"
+      "updated_at": "2026-12-10T16:04:40.316Z",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
     },
     {
       "job_id": "1965ac97-7a3b-4b64-80e2-25d5e59e7dc5",

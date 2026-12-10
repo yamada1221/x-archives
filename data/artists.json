@@ -26826,7 +26826,35 @@
           "at": "2026-11-30T15:47:47+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1420781785227558924; screen_name=shname6"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/mOVBC",
+          "target_url": "https://x.com/shname6/with_replies",
+          "requested_target_url": "https://x.com/shname6/with_replies",
+          "status": "done",
+          "job_id": "95bb7735-7832-4f65-9ed6-fc7d5ae9c912",
+          "event_key": "first:1420781785227558924:replies",
+          "x_user_id": "1420781785227558924",
+          "requested_at": "2026-12-10T14:44:37.997Z",
+          "captured_at": "2026-12-10T14:44:54.000Z",
+          "saved_at": "2026-12-10T14:50:35.365Z",
+          "content_verified_at": "2026-12-10T14:50:35.365Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/mOVBC",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/shname6/with_replies",
+      "archive_checked_at": "2026-12-10T14:50:35.365Z"
     },
     {
       "id": "xpost2125889652670575093",

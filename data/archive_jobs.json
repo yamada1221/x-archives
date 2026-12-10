@@ -3306,14 +3306,23 @@
       "kind": "profile",
       "artist_id": "mx1beungt9je",
       "registered_handle": "user260413_JP",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2043592152978997248",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-29T09:10:46.183Z",
       "attempt_count": 0,
-      "next_attempt_at": 1795943446183,
+      "next_attempt_at": 1796918319827,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-11-29T09:10:46.183Z"
+      "updated_at": "2026-12-10T15:58:39.827Z",
+      "identity": {
+        "id": "2043592152978997248",
+        "handle": "user260413_JP",
+        "name": "正しくありたい人",
+        "bio": "日本人/中年/男性\n趣味は､ゲーム実況配信の視聴｡\n---------------------\n感情や先入観(ヒューリスティックやバイアス)に流されて､\n論理的に物事を考えられなくなっていませんか？\n\n世の中､正しい･正しくないで動いていないのは理解しています｡\nそれでも､正しさを追い求めていきたい自分がいます｡"
+      },
+      "target_url": "https://x.com/user260413_JP",
+      "event_key": "first:2043592152978997248:profile",
+      "last_error": ""
     },
     {
       "job_id": "30e237a3-54bd-4a5f-8626-b37f5279a1e7",

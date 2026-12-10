@@ -2648,30 +2648,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "484e88ec-1c2f-4ec3-9c10-02f55473c3cc",
-      "kind": "profile",
-      "artist_id": "mwr6xa1bke7c",
-      "registered_handle": "ff7408600976353",
-      "target_kind": "replies",
-      "expected_x_user_id": "1789149378944679936",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-22T03:10:41.467Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796750257821,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-08T17:16:37.821Z",
-      "identity": {
-        "id": "1789149378944679936",
-        "handle": "ff7408600976353",
-        "name": "ffのソト",
-        "bio": "あい"
-      },
-      "target_url": "https://x.com/ff7408600976353/with_replies",
-      "event_key": "first:1789149378944679936:replies",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
-    },
-    {
       "job_id": "07fe980d-699c-46e4-8473-b0988658735e",
       "kind": "profile",
       "artist_id": "mwr6jfvuif93",
@@ -11952,337 +11928,39 @@
       "receipt": "https://archive.li/yMF7h",
       "verification_checks": 0,
       "receipt_recovery_started_at": "2026-12-10T13:56:04.634Z"
+    },
+    {
+      "job_id": "484e88ec-1c2f-4ec3-9c10-02f55473c3cc",
+      "kind": "profile",
+      "artist_id": "mwr6xa1bke7c",
+      "registered_handle": "ff7408600976353",
+      "target_kind": "replies",
+      "expected_x_user_id": "1789149378944679936",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-22T03:10:41.467Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796910936948,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-08T17:16:37.821Z",
+      "identity": {
+        "id": "1789149378944679936",
+        "handle": "ff7408600976353",
+        "name": "ffのソト",
+        "bio": "あい"
+      },
+      "target_url": "https://x.com/ff7408600976353/with_replies",
+      "event_key": "first:1789149378944679936:replies",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "submission_started_at": "2026-12-10T13:56:37.341Z",
+      "operation_id": "87fd5fd6-26d0-486d-aeee-7a574377c354",
+      "lease_expires_at": 1796912797341
     }
   ],
   "reservations": [
     {
-      "job_id": "8d00701e-18e9-42d4-92a4-392a40064a49",
-      "at": 1796666917813,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "bbd868d7-3eb8-4a4c-b2fe-29c36cb78b3f",
-      "at": 1796667156835,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "e8426f10-032e-486f-9dcc-80378eb5e1a6",
-      "at": 1796667396801,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "1b6677ae-580f-41c0-af01-6e686e223566",
-      "at": 1796667637234,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "2b222fe0-b2a4-4d55-b498-7b11d5c41182",
-      "at": 1796667876706,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9040a70b-8c8a-48dc-840a-dc09e20d2195",
-      "at": 1796668116827,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a7cac152-c3a4-430e-97f5-3908f6893f92",
-      "at": 1796668177558,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ced57796-9641-46ef-9ea0-02211941452b",
-      "at": 1796668537041,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "3bc26dd8-678e-4403-9267-4a0ee5c8b60f",
-      "at": 1796668717072,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4ec27af0-17c9-4a69-8f49-2c9e3c3c8e43",
-      "at": 1796668957202,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "7ef3ab37-e37e-4a3b-93e1-ab795283f332",
-      "at": 1796669136639,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9c0ef815-733b-4326-beed-8060c41404ec",
-      "at": 1796669376867,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "dbb91b49-336a-4478-b770-3cdadbb0abf6",
-      "at": 1796669618867,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "baab4af1-de4b-4fbc-8e38-e3788c7889b4",
-      "at": 1796669797230,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "bbf435c2-6d3f-445e-a159-e8dcbbdd6991",
-      "at": 1796670096771,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "cd77eaae-ae76-499c-a6bc-db8008770083",
-      "at": 1796670157327,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "fc6bd908-dad0-4a2b-9def-82f745dde388",
-      "at": 1796670457863,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4155d3ee-b223-49c3-af4a-d5b8c7c0c4b4",
-      "at": 1796670637775,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4a46ce46-3ed0-4bc9-b409-80493db98ec4",
-      "at": 1796670817277,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6c8b1838-2933-4e9f-98fc-03e3c1ed854f",
-      "at": 1796671057299,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "7c52275c-97a8-497b-b7b8-1116b5dc6410",
-      "at": 1796671357373,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ea83c1c9-1176-4f0c-8e20-4ab98cc43d81",
-      "at": 1796671597002,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "83eeb3af-d14f-4a3b-8206-8fa977d73078",
-      "at": 1796671898720,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "b4161aab-fddf-4a90-93d0-68dc35f54dab",
-      "at": 1796672196844,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "4410f8e9-0329-4b21-b400-9dbef9efdbc3",
-      "at": 1796672436722,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9d3e203c-08f1-4803-88cb-0ef9eed12e17",
-      "at": 1796672617268,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ada9eac2-cbb0-46c2-aad3-563cbbac49bf",
-      "at": 1796672796651,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "bdbe7adf-0705-4c2e-9698-fb1f5dfac023",
-      "at": 1796673036980,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "2c06fd06-b836-42a8-a0f9-5f7c38b94ece",
-      "at": 1796673337257,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "8cefe6ac-bebf-485f-a996-09f4b4d73ebe",
-      "at": 1796673577344,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9468d48b-84c7-4ed4-892f-3736b7a3d9aa",
-      "at": 1796673756878,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a69aca4b-40bd-40d5-a956-eddd4758e9b5",
-      "at": 1796735798119,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6b077406-12e8-493a-906c-31e6a3646a98",
-      "at": 1796736097514,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "7ef80384-7678-4435-b434-32013d8d399c",
-      "at": 1796736276965,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9646ec72-ce54-4a83-ac6f-ae7f333ea732",
-      "at": 1796737117497,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a39e9802-0ff8-4f74-be85-5e112c3b6aed",
-      "at": 1796737716811,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "579e125e-29ed-4eaf-919c-9f18c4e684b3",
-      "at": 1796738018197,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6741d446-5bcc-416c-85ab-1bcbb88bed38",
-      "at": 1796738437887,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "c87fe37a-4bb9-4651-a730-59d8aa5f861a",
-      "at": 1796738617028,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f4059616-81d1-40b0-87b2-b23aa03fd096",
-      "at": 1796738857200,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "7902e03e-1b84-4806-8cf8-1e77aad76a00",
-      "at": 1796739217175,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "c059b4ea-08ce-45aa-a575-e56bd2378f0e",
-      "at": 1796739997637,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "eff30ae1-4c55-41f4-9be7-5df4de355461",
-      "at": 1796740537028,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "2861a904-d23f-44e4-af1d-f16b79f0d49e",
-      "at": 1796740836972,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "00cea6fa-eb50-4320-a4a1-9673776f28c3",
-      "at": 1796741137201,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "045c2d58-1350-4aca-a5a2-6c9f8f405fa8",
-      "at": 1796741317318,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "214d26a3-f09a-4547-a7f6-5dfcc2e1db43",
-      "at": 1796741616906,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "8cf8c652-61ff-4189-9a32-036e5f993ba6",
-      "at": 1796742097177,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d1c33537-70af-4b1b-a61f-4c0dcfe8d190",
-      "at": 1796742704150,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "3e70de3c-b65f-4ce9-873f-715a89694c6a",
-      "at": 1796743481908,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "a82ad659-5182-4645-85eb-912db3a6d592",
-      "at": 1796744085396,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "bf392c40-f196-421f-9227-cff01d35e341",
-      "at": 1796744741361,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "5a328a0b-befe-4912-920b-8f666a9cdae9",
-      "at": 1796745465333,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "78568c31-39f0-4347-a6bd-e0a5e401e34c",
-      "at": 1796745942747,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6dd8c132-e8a7-4eb4-8c32-c4db80ae8bca",
-      "at": 1796746297323,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "30485fba-65dd-4355-9c94-a460a961be99",
-      "at": 1796746661040,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "9cd28a4f-2918-4621-a713-200998bf907c",
-      "at": 1796746957065,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "dbdb6e97-93f6-43c5-b25b-1034bf75e187",
-      "at": 1796747257805,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "6aea4044-c44f-47b9-8a92-3691d3f9a5ca",
-      "at": 1796747557027,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "e9c6a9d4-3b92-4aef-8a52-1f07b6b52bf4",
-      "at": 1796747977675,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f8bc14b3-88f2-49a4-9101-2fe3d897b18b",
-      "at": 1796748336760,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d1121e9b-82b9-4280-b9af-d4fee5414883",
-      "at": 1796748637151,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "f4b57bed-4dab-468a-b518-1d57a516512c",
-      "at": 1796748937440,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "ff4ee663-4810-4ea1-8ad6-92f66f80f5dd",
-      "at": 1796749357123,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "d24e03bc-72a9-412c-87c1-fe33ce751867",
-      "at": 1796749718097,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "31da8a00-78b7-42c9-99f4-629701922fea",
-      "at": 1796750016829,
+      "job_id": "484e88ec-1c2f-4ec3-9c10-02f55473c3cc",
+      "at": 1796910997341,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

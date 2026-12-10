@@ -26922,7 +26922,34 @@
           "at": "2026-12-04T05:22:13+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1956126833709375488; screen_name=KIdegami3490"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/jpYYh",
+          "target_url": "https://x.com/kidegami3490",
+          "requested_target_url": "https://x.com/KIdegami3490",
+          "status": "done",
+          "job_id": "7cd3f8a1-2f0f-4035-9bea-8231fa3efa9f",
+          "event_key": "first:1956126833709375488:profile",
+          "x_user_id": "1956126833709375488",
+          "requested_at": "2026-12-10T14:39:37.273Z",
+          "captured_at": "2026-12-10T14:39:52.000Z",
+          "saved_at": "2026-12-10T14:43:35.902Z",
+          "content_verified_at": "2026-12-10T14:43:35.902Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/jpYYh",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/kidegami3490",
+      "archive_checked_at": "2026-12-10T14:43:35.902Z"
     },
     {
       "id": "xpost2125875234633134412",

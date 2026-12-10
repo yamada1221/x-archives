@@ -12515,13 +12515,13 @@
       "artist_id": "mx1beungt9je",
       "registered_handle": "user260413_JP",
       "expected_x_user_id": "2043592152978997248",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-29T09:10:46.183Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796918319827,
+      "next_attempt_at": 1796918796049,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T15:58:39.827Z",
+      "updated_at": "2026-12-10T16:01:36.049Z",
       "identity": {
         "id": "2043592152978997248",
         "handle": "user260413_JP",
@@ -12530,10 +12530,11 @@
       },
       "target_url": "https://x.com/user260413_JP",
       "event_key": "first:2043592152978997248:profile",
-      "last_error": "",
+      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
       "submission_started_at": "2026-12-10T15:59:37.266Z",
       "operation_id": "8d8a53f6-5d25-4db8-ac1e-a9edfe37764b",
-      "lease_expires_at": 1796920177266
+      "lease_expires_at": 1796920177266,
+      "access_wait": "human"
     }
   ],
   "reservations": [

@@ -3179,30 +3179,6 @@
       "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
-      "job_id": "91edf352-95c9-4f8f-befa-a54ba40067d1",
-      "kind": "profile",
-      "artist_id": "xpost2125886305561346457",
-      "registered_handle": "kidegami3490",
-      "target_kind": "replies",
-      "expected_x_user_id": "1956126833709375488",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-27T09:10:45.530Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796914357667,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T14:52:37.667Z",
-      "identity": {
-        "id": "1956126833709375488",
-        "handle": "KIdegami3490",
-        "name": "松吉",
-        "bio": "27歳|外資営業|ADHD（不注意優勢）"
-      },
-      "target_url": "https://x.com/KIdegami3490/with_replies",
-      "event_key": "first:1956126833709375488:replies",
-      "last_error": ""
-    },
-    {
       "job_id": "97a051c1-24e0-4796-9a14-e0f62a20ee7d",
       "kind": "profile",
       "artist_id": "xpost2125875234633134412",
@@ -12119,6 +12095,33 @@
         "archived_user_id": "3747414500",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "91edf352-95c9-4f8f-befa-a54ba40067d1",
+      "kind": "profile",
+      "artist_id": "xpost2125886305561346457",
+      "registered_handle": "kidegami3490",
+      "target_kind": "replies",
+      "expected_x_user_id": "1956126833709375488",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-27T09:10:45.530Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796914357667,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-10T14:52:37.667Z",
+      "identity": {
+        "id": "1956126833709375488",
+        "handle": "KIdegami3490",
+        "name": "松吉",
+        "bio": "27歳|外資営業|ADHD（不注意優勢）"
+      },
+      "target_url": "https://x.com/KIdegami3490/with_replies",
+      "event_key": "first:1956126833709375488:replies",
+      "last_error": "",
+      "submission_started_at": "2026-12-10T14:56:37.651Z",
+      "operation_id": "51ceb6fc-682b-4bc1-b921-dc063355f225",
+      "lease_expires_at": 1796916397651
     }
   ],
   "reservations": [
@@ -12140,6 +12143,11 @@
     {
       "job_id": "32c3d4db-bd60-4db5-85bc-9b26786aa29a",
       "at": 1796914177445,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "91edf352-95c9-4f8f-befa-a54ba40067d1",
+      "at": 1796914597651,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

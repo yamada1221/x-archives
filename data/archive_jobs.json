@@ -12393,13 +12393,13 @@
       "registered_handle": "omegacc_bst",
       "target_kind": "replies",
       "expected_x_user_id": "1158658275006488581",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-27T21:10:45.830Z",
       "attempt_count": 1,
       "next_attempt_at": 1796917359194,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T15:41:39.194Z",
+      "updated_at": "2026-12-10T15:43:35.942Z",
       "identity": {
         "id": "1158658275006488581",
         "handle": "omegaCC_bst",
@@ -12412,7 +12412,29 @@
       "submission_started_at": "2026-12-10T15:39:41.339Z",
       "operation_id": "eb8baee6-c767-468d-94b9-1ea0bf13eb81",
       "lease_expires_at": 1796918981339,
-      "receipt": "https://archive.li/wip/xeQCQ"
+      "receipt": "https://archive.li/xeQCQ",
+      "receipt_history": [
+        "https://archive.li/wip/xeQCQ"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-10T15:39:52.000Z",
+        "verified_at": "2026-12-10T15:43:35.942Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/omegacc_bst/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2131042404082098563",
+          "2131039403871216054",
+          "2131038061840773589"
+        ],
+        "archived_user_id": "1158658275006488581",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

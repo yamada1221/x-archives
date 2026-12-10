@@ -12250,13 +12250,13 @@
       "registered_handle": "ucf_e",
       "target_kind": "replies",
       "expected_x_user_id": "2557076649",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-27T15:10:45.610Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796915619520,
+      "next_attempt_at": 1796915915872,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T15:13:39.520Z",
+      "updated_at": "2026-12-10T15:17:35.872Z",
       "identity": {
         "id": "2557076649",
         "handle": "ucf_e",
@@ -12268,7 +12268,8 @@
       "last_error": "",
       "submission_started_at": "2026-12-10T15:15:40.508Z",
       "operation_id": "f1a299a9-2c72-4ee7-8ec7-616a0af3a879",
-      "lease_expires_at": 1796917540508
+      "lease_expires_at": 1796917540508,
+      "receipt_checks": 1
     }
   ],
   "reservations": [

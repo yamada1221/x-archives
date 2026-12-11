@@ -3044,15 +3044,23 @@
       "artist_id": "xpost2125875481837007107",
       "registered_handle": "0bx34",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1996544874850779136",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-26T21:10:41.996Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796912977071,
+      "next_attempt_at": 1796993796798,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T14:28:37.072Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T12:56:36.798Z",
+      "last_error": "",
+      "identity": {
+        "id": "1996544874850779136",
+        "handle": "0Bx34",
+        "name": "ツナマヨ",
+        "bio": ""
+      },
+      "target_url": "https://x.com/0Bx34/with_replies",
+      "event_key": "first:1996544874850779136:replies"
     },
     {
       "job_id": "b9f78081-12d6-4d6b-bfe5-f9dc5b8544e2",

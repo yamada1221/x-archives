@@ -13417,13 +13417,13 @@
       "registered_handle": "satenruiko01",
       "target_kind": "replies",
       "expected_x_user_id": "1258766086796791808",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-22T09:10:42.307Z",
       "attempt_count": 1,
       "next_attempt_at": 1797007655926,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T16:46:35.926Z",
+      "updated_at": "2026-12-11T16:48:35.597Z",
       "last_error": "",
       "identity": {
         "id": "1258766086796791808",
@@ -13436,7 +13436,22 @@
       "submission_started_at": "2026-12-11T16:44:37.092Z",
       "operation_id": "e87db48a-908d-4254-9f61-5eb84fc026a4",
       "lease_expires_at": 1797009277092,
-      "receipt": "https://archive.li/geqAc"
+      "receipt": "https://archive.li/geqAc",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-11T16:44:49.000Z",
+        "verified_at": "2026-12-11T16:48:35.597Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/satenruiko01/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

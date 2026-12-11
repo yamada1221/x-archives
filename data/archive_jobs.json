@@ -3128,15 +3128,23 @@
       "artist_id": "xpost2125900078825210167",
       "registered_handle": "nyannnyann0215",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2074325962851045376",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-27T15:10:45.611Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796925396914,
+      "next_attempt_at": 1796994996872,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T17:55:36.914Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T13:16:36.872Z",
+      "last_error": "",
+      "identity": {
+        "id": "2074325962851045376",
+        "handle": "nyannnyann0215",
+        "name": "ニャン太郎@自己破産申請中",
+        "bio": "950万自己破産申請中ネコ🐈手続きの流れをリアルタイムで配信中"
+      },
+      "target_url": "https://x.com/nyannnyann0215/with_replies",
+      "event_key": "first:2074325962851045376:replies"
     },
     {
       "job_id": "0da2a832-89d4-4e3c-94fa-17b447e54830",

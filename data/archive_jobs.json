@@ -13287,13 +13287,13 @@
       "registered_handle": "popo_gmsu",
       "target_kind": "replies",
       "expected_x_user_id": "2114672650262110208",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-19T09:10:42.330Z",
       "attempt_count": 1,
       "next_attempt_at": 1797002855591,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T15:26:35.591Z",
+      "updated_at": "2026-12-11T15:27:35.821Z",
       "last_error": "",
       "identity": {
         "id": "2114672650262110208",
@@ -13306,7 +13306,22 @@
       "submission_started_at": "2026-12-11T15:24:42.088Z",
       "operation_id": "4972de91-7e5a-4d1d-a101-7b26c175863f",
       "lease_expires_at": 1797004482088,
-      "receipt": "https://archive.li/EMBGe"
+      "receipt": "https://archive.li/EMBGe",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-11T15:24:53.000Z",
+        "verified_at": "2026-12-11T15:27:35.821Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/popo_gmsu/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

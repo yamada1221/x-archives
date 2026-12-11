@@ -13097,13 +13097,13 @@
       "registered_handle": "sp7c0p",
       "target_kind": "replies",
       "expected_x_user_id": "2121240288836665344",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-05T15:10:50.555Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796998957004,
+      "next_attempt_at": 1796999195590,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T14:22:37.004Z",
+      "updated_at": "2026-12-11T14:25:35.590Z",
       "last_error": "",
       "identity": {
         "id": "2121240288836665344",
@@ -13115,7 +13115,8 @@
       "event_key": "first:2121240288836665344:replies",
       "submission_started_at": "2026-12-11T14:23:37.675Z",
       "operation_id": "f1a32595-73bb-48dd-a959-c8cd6008515e",
-      "lease_expires_at": 1797000817675
+      "lease_expires_at": 1797000817675,
+      "receipt": "https://archive.li/FevDV"
     }
   ],
   "reservations": [

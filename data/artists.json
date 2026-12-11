@@ -29562,7 +29562,35 @@
           "at": "2026-12-06T08:41:35+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1533372266607628289; screen_name=waru_chan7"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/auAvD",
+          "target_url": "https://x.com/waru_chan7/with_replies",
+          "requested_target_url": "https://x.com/waru_chan7/with_replies",
+          "status": "done",
+          "job_id": "972f00cc-4a47-45a6-8390-306f9768eee1",
+          "event_key": "first:1533372266607628289:replies",
+          "x_user_id": "1533372266607628289",
+          "requested_at": "2026-12-11T14:31:36.823Z",
+          "captured_at": "2026-12-11T14:34:02.000Z",
+          "saved_at": "2026-12-11T14:37:35.233Z",
+          "content_verified_at": "2026-12-11T14:37:35.233Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/auAvD",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/waru_chan7/with_replies",
+      "archive_checked_at": "2026-12-11T14:37:35.233Z"
     },
     {
       "id": "mxbs7g5b22a5",

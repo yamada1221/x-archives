@@ -13051,13 +13051,13 @@
       "registered_handle": "a1aW7CGp17Tguoc",
       "target_kind": "replies",
       "expected_x_user_id": "1265553340647211013",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-05T15:10:50.555Z",
       "attempt_count": 1,
       "next_attempt_at": 1796998775226,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T14:18:35.226Z",
+      "updated_at": "2026-12-11T14:19:35.751Z",
       "last_error": "",
       "identity": {
         "id": "1265553340647211013",
@@ -13070,7 +13070,31 @@
       "submission_started_at": "2026-12-11T14:16:37.833Z",
       "operation_id": "02c943f8-b980-4d35-948e-ccea54aaa86e",
       "lease_expires_at": 1797000397833,
-      "receipt": "https://archive.li/wip/CJKdE"
+      "receipt": "https://archive.li/CJKdE",
+      "receipt_history": [
+        "https://archive.li/wip/CJKdE"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-11T14:16:49.000Z",
+        "verified_at": "2026-12-11T14:19:35.751Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/a1aw7cgp17tguoc/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2131234636013723861",
+          "2131029033614024704",
+          "2130882345666580672",
+          "2130549286954012753",
+          "2130132875500789916"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

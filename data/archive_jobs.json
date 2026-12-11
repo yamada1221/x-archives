@@ -3293,15 +3293,23 @@
       "artist_id": "mx7234ope5ab",
       "registered_handle": "toshiKOtoSpace",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1673739419579453442",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-03T09:10:46.301Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796919460154,
+      "next_attempt_at": 1796997697163,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:16:40.154Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T14:01:37.163Z",
+      "last_error": "",
+      "identity": {
+        "id": "1673739419579453442",
+        "handle": "toshiKOtoSpace",
+        "name": "King Anchorage Yoshiko",
+        "bio": "@bandakobはみんなのオモチャです。\nみんなで面白おかしく遊んであげてくださいね。"
+      },
+      "target_url": "https://x.com/toshiKOtoSpace/with_replies",
+      "event_key": "first:1673739419579453442:replies"
     },
     {
       "job_id": "1a6dfc4d-3a8f-404d-a513-f6e29a64106f",

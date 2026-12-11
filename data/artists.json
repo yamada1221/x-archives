@@ -26661,7 +26661,35 @@
           "at": "2026-11-30T15:47:47+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2060503911673565184; screen_name=tanakamxui"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/R9vTs",
+          "target_url": "https://x.com/tanakamxui/with_replies",
+          "requested_target_url": "https://x.com/tanakamxui/with_replies",
+          "status": "done",
+          "job_id": "8b52a698-5f9f-4a8a-b99a-66234e7e9b68",
+          "event_key": "first:2060503911673565184:replies",
+          "x_user_id": "2060503911673565184",
+          "requested_at": "2026-12-11T12:44:37.353Z",
+          "captured_at": "2026-12-11T12:44:47.000Z",
+          "saved_at": "2026-12-11T12:49:35.324Z",
+          "content_verified_at": "2026-12-11T12:49:35.324Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/R9vTs",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/tanakamxui/with_replies",
+      "archive_checked_at": "2026-12-11T12:49:35.324Z"
     },
     {
       "id": "xpost2125897038982418500",

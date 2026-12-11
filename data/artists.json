@@ -29214,7 +29214,35 @@
           "at": "2026-12-04T05:22:13+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2093843170341924864; screen_name=ntvmiyamoto"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/P29ev",
+          "target_url": "https://x.com/ntvmiyamoto/with_replies",
+          "requested_target_url": "https://x.com/ntvmiyamoto/with_replies",
+          "status": "done",
+          "job_id": "6fd18669-d2a9-430e-ae2c-433726ad200b",
+          "event_key": "first:2093843170341924864:replies",
+          "x_user_id": "2093843170341924864",
+          "requested_at": "2026-12-11T14:07:37.856Z",
+          "captured_at": "2026-12-11T14:07:56.000Z",
+          "saved_at": "2026-12-11T14:11:35.584Z",
+          "content_verified_at": "2026-12-11T14:11:35.584Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/P29ev",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/ntvmiyamoto/with_replies",
+      "archive_checked_at": "2026-12-11T14:11:35.584Z"
     },
     {
       "id": "mxa8e274drm2",

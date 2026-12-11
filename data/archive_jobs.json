@@ -3786,14 +3786,14 @@
       "artist_id": "mx8aorq09kxt",
       "registered_handle": "ntvmiyamoto",
       "expected_x_user_id": "",
-      "state": "queued",
+      "state": "canceled",
       "provider": "archive.today",
       "created_at": "2026-12-04T03:10:47.359Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796919696292,
+      "next_attempt_at": 1796988936277,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:20:36.292Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T14:12:36.777Z",
+      "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
       "job_id": "1baeb882-7df5-4e15-8d53-5ec55991a43a",

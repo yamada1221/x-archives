@@ -13017,13 +13017,13 @@
       "registered_handle": "ntvmiyamoto",
       "target_kind": "replies",
       "expected_x_user_id": "2093843170341924864",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-04T03:10:47.359Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796997936697,
+      "next_attempt_at": 1796998295550,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T14:05:36.697Z",
+      "updated_at": "2026-12-11T14:10:35.550Z",
       "last_error": "",
       "identity": {
         "id": "2093843170341924864",
@@ -13035,7 +13035,8 @@
       "event_key": "first:2093843170341924864:replies",
       "submission_started_at": "2026-12-11T14:07:37.856Z",
       "operation_id": "8a7df154-2b39-4e5f-b20b-2e6092d2f15d",
-      "lease_expires_at": 1796999857856
+      "lease_expires_at": 1796999857856,
+      "receipt": "https://archive.li/wip/P29ev"
     }
   ],
   "reservations": [

@@ -28876,6 +28876,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": true
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/S3Uxw",
+          "target_url": "https://x.com/toshikotospace/with_replies",
+          "requested_target_url": "https://x.com/toshiKOtoSpace/with_replies",
+          "status": "done",
+          "job_id": "8e9d71d0-152c-4110-b3f9-79d358b4c865",
+          "event_key": "first:1673739419579453442:replies",
+          "x_user_id": "1673739419579453442",
+          "requested_at": "2026-12-11T14:02:39.687Z",
+          "captured_at": "2026-12-03T20:45:39.000Z",
+          "saved_at": "2026-12-11T14:06:36.163Z",
+          "content_verified_at": "2026-12-11T14:06:36.163Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": true
         }
       ],
       "archive_status": "done",

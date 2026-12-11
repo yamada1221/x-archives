@@ -3054,30 +3054,6 @@
       "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
     },
     {
-      "job_id": "8e8e38ec-4fad-478a-8779-6b4ce50dad7e",
-      "kind": "profile",
-      "artist_id": "xpost2125877615449997434",
-      "registered_handle": "11tk_2",
-      "target_kind": "replies",
-      "expected_x_user_id": "1117059823273512960",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-26T21:10:41.996Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796994217527,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T13:03:37.527Z",
-      "last_error": "",
-      "identity": {
-        "id": "1117059823273512960",
-        "handle": "11TK_2",
-        "name": "T-X",
-        "bio": "君もTOYOってる？ 反高市早苗派の人達のおかげでメシウマだよ🤣　#戦争反対"
-      },
-      "target_url": "https://x.com/11TK_2/with_replies",
-      "event_key": "first:1117059823273512960:replies"
-    },
-    {
       "job_id": "2f4f8de1-60d2-41f3-9b71-eef5da1838c2",
       "kind": "profile",
       "artist_id": "xpost2125881918030069857",
@@ -12706,6 +12682,33 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "8e8e38ec-4fad-478a-8779-6b4ce50dad7e",
+      "kind": "profile",
+      "artist_id": "xpost2125877615449997434",
+      "registered_handle": "11tk_2",
+      "target_kind": "replies",
+      "expected_x_user_id": "1117059823273512960",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-26T21:10:41.996Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796994217527,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-11T13:03:37.527Z",
+      "last_error": "",
+      "identity": {
+        "id": "1117059823273512960",
+        "handle": "11TK_2",
+        "name": "T-X",
+        "bio": "君もTOYOってる？ 反高市早苗派の人達のおかげでメシウマだよ🤣　#戦争反対"
+      },
+      "target_url": "https://x.com/11TK_2/with_replies",
+      "event_key": "first:1117059823273512960:replies",
+      "submission_started_at": "2026-12-11T13:04:37.541Z",
+      "operation_id": "c21ea550-78dd-4bf7-be83-d866d5d7f09c",
+      "lease_expires_at": 1796996077541
     }
   ],
   "reservations": [
@@ -12812,6 +12815,11 @@
     {
       "job_id": "18399bc3-a0e4-4d95-b31b-81259aedc686",
       "at": 1796993917014,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "8e8e38ec-4fad-478a-8779-6b4ce50dad7e",
+      "at": 1796994277541,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

@@ -12553,13 +12553,13 @@
       "artist_id": "mx1beungt9je",
       "registered_handle": "user260413_JP",
       "expected_x_user_id": "2043592152978997248",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-29T09:10:46.183Z",
       "attempt_count": 1,
       "next_attempt_at": 1796992595389,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T12:35:35.389Z",
+      "updated_at": "2026-12-11T12:37:35.254Z",
       "identity": {
         "id": "2043592152978997248",
         "handle": "user260413_JP",
@@ -12572,7 +12572,24 @@
       "submission_started_at": "2026-12-10T15:59:37.266Z",
       "operation_id": "8d8a53f6-5d25-4db8-ac1e-a9edfe37764b",
       "lease_expires_at": 1796920177266,
-      "receipt": "https://archive.li/wip/gcf5B"
+      "receipt": "https://archive.li/gcf5B",
+      "receipt_history": [
+        "https://archive.li/wip/gcf5B"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-11T12:34:56.000Z",
+        "verified_at": "2026-12-11T12:37:35.254Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/user260413_jp",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

@@ -9836,29 +9836,6 @@
       "resume_state": "queued"
     },
     {
-      "job_id": "db34af72-e1cc-460a-b608-1f2f5f0fbb0b",
-      "kind": "profile",
-      "artist_id": "mxdksblbe2zv",
-      "registered_handle": "yisvin",
-      "expected_x_user_id": "203610753",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-12-07T21:10:57.001Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1797002261786,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T15:17:41.786Z",
-      "last_error": "",
-      "identity": {
-        "id": "203610753",
-        "handle": "yisvin",
-        "name": "蚊子",
-        "bio": "🤖 AI｜商业｜金钱与人性  \n🛠️ 折腾产品，折腾生意  \n👀 聊点真实的社会观察"
-      },
-      "target_url": "https://x.com/yisvin",
-      "event_key": "first:203610753:profile"
-    },
-    {
       "job_id": "a69aca4b-40bd-40d5-a956-eddd4758e9b5",
       "kind": "profile",
       "artist_id": "mwdjoz6icptn",
@@ -13268,14 +13245,35 @@
         "archived_user_id": "1917407365990948864",
         "reused_existing": true
       }
+    },
+    {
+      "job_id": "db34af72-e1cc-460a-b608-1f2f5f0fbb0b",
+      "kind": "profile",
+      "artist_id": "mxdksblbe2zv",
+      "registered_handle": "yisvin",
+      "expected_x_user_id": "203610753",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-12-07T21:10:57.001Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1797002261786,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-11T15:17:41.786Z",
+      "last_error": "",
+      "identity": {
+        "id": "203610753",
+        "handle": "yisvin",
+        "name": "蚊子",
+        "bio": "🤖 AI｜商业｜金钱与人性  \n🛠️ 折腾产品，折腾生意  \n👀 聊点真实的社会观察"
+      },
+      "target_url": "https://x.com/yisvin",
+      "event_key": "first:203610753:profile",
+      "submission_started_at": "2026-12-11T15:18:44.465Z",
+      "operation_id": "148b3476-1745-4ee5-b1f1-d75d03748ff6",
+      "lease_expires_at": 1797004124465
     }
   ],
   "reservations": [
-    {
-      "job_id": "d3806dca-04fa-4cd5-acf5-93f28b3a6cf9",
-      "at": 1796915740508,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
     {
       "job_id": "1e08fee3-4e3b-431d-83d1-b2b1d029b86d",
       "at": 1796916160755,
@@ -13424,6 +13422,11 @@
     {
       "job_id": "a88a7f59-b6c0-41df-a693-324e6bef67d6",
       "at": 1797001863575,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "db34af72-e1cc-460a-b608-1f2f5f0fbb0b",
+      "at": 1797002324465,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

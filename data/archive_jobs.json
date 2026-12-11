@@ -2575,15 +2575,25 @@
       "kind": "profile",
       "artist_id": "mwox29ziexmr",
       "registered_handle": "Kurlus_osman_7",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1858006710813589504",
+      "state": "retry_wait",
       "provider": "archive.today",
       "created_at": "2026-11-20T15:10:41.687Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796921857592,
+      "next_attempt_at": 1797006965916,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:56:37.592Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T15:36:05.916Z",
+      "last_error": "GitHubへの同期に失敗しました（HTTP 400）",
+      "identity": {
+        "id": "1858006710813589504",
+        "handle": "Kurlus_osman_7",
+        "name": "Japan Shock",
+        "bio": "Serving daily doses of chaos, memes & sarcasm. Trendy humor from the desi side of the internet. Laugh. Retweet. Repeat."
+      },
+      "target_url": "https://x.com/Kurlus_osman_7",
+      "event_key": "first:1858006710813589504:profile",
+      "preflight_failures": 1,
+      "resume_state": "opening"
     },
     {
       "job_id": "07e11962-b9c6-44cb-807c-80e60801a089",

@@ -12998,13 +12998,13 @@
       "registered_handle": "toshiKOtoSpace",
       "target_kind": "replies",
       "expected_x_user_id": "1673739419579453442",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-03T09:10:46.301Z",
       "attempt_count": 1,
       "next_attempt_at": 1796997935561,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T14:04:35.561Z",
+      "updated_at": "2026-12-11T14:06:36.163Z",
       "last_error": "",
       "identity": {
         "id": "1673739419579453442",
@@ -13017,7 +13017,22 @@
       "submission_started_at": "2026-12-11T14:02:39.687Z",
       "operation_id": "be59bc33-6332-4e10-aaf1-02f2dde74304",
       "lease_expires_at": 1796999559687,
-      "receipt": "https://archive.li/S3Uxw"
+      "receipt": "https://archive.li/S3Uxw",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-03T20:45:39.000Z",
+        "verified_at": "2026-12-11T14:06:36.163Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/toshikotospace/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

@@ -3116,14 +3116,14 @@
       "artist_id": "mx21xzo7os0m",
       "registered_handle": "LhXQvv8fSHL76cx",
       "expected_x_user_id": "",
-      "state": "queued",
+      "state": "canceled",
       "provider": "archive.today",
       "created_at": "2026-11-29T21:10:46.261Z",
       "attempt_count": 0,
       "next_attempt_at": 1796996498538,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T13:41:37.538Z",
-      "last_error": "保存依頼の間隔を空けて待機しています"
+      "updated_at": "2026-12-11T17:35:36.675Z",
+      "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
       "job_id": "10c794dc-4818-4f8a-b03a-13e4f4722e26",

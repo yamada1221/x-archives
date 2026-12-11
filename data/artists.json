@@ -30251,6 +30251,28 @@
       "archive_provider": "archive.today",
       "archive_target_url": "https://x.com/yisvin",
       "archive_checked_at": "2026-12-11T15:21:37.812Z"
+    },
+    {
+      "id": "mxj8vg9j7d0e",
+      "name": "cara_zeus",
+      "x_account": "cara_zeus",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "インプ稼ぎ / 青バッチ",
+      "tracking_mode": "monitor_only",
+      "works": [
+        {
+          "url": "https://x.com/cara_zeus/status/2131182148568944660",
+          "type": "x_post",
+          "memo": "",
+          "saved_at": "2026-12-11"
+        }
+      ],
+      "threads_posts": [],
+      "added_at": "2026-12-11",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

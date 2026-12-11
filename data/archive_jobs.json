@@ -12582,13 +12582,13 @@
       "artist_id": "mwx214bjzo3b",
       "registered_handle": "yoshi_zep",
       "expected_x_user_id": "3310183410",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-26T09:10:41.463Z",
       "attempt_count": 1,
       "next_attempt_at": 1796992895474,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T12:40:35.474Z",
+      "updated_at": "2026-12-11T12:43:35.437Z",
       "last_error": "",
       "identity": {
         "id": "3310183410",
@@ -12601,7 +12601,29 @@
       "submission_started_at": "2026-12-11T12:38:36.927Z",
       "operation_id": "466273dc-6706-4048-bf06-30ec132d24f3",
       "lease_expires_at": 1796994516927,
-      "receipt": "https://archive.li/wip/z9i6p"
+      "receipt": "https://archive.li/z9i6p",
+      "receipt_history": [
+        "https://archive.li/wip/z9i6p"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-11T12:38:53.000Z",
+        "verified_at": "2026-12-11T12:43:35.436Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/yoshi_zep",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "1832243699151204449",
+          "2131318590980960486",
+          "2130722162508239091",
+          "2129805879553974552"
+        ],
+        "archived_user_id": "3310183410",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

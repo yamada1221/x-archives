@@ -13544,14 +13544,14 @@
       "artist_id": "mwuab3rwm1yn",
       "registered_handle": "96_ameyalaly",
       "expected_x_user_id": "1706275338366701568",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797008797487,
+      "next_attempt_at": 1797009276302,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T17:06:37.487Z",
-      "last_error": "",
+      "updated_at": "2026-12-11T17:09:36.302Z",
+      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
       "identity": {
         "id": "1706275338366701568",
         "handle": "96_ameyalaly",
@@ -13562,7 +13562,8 @@
       "event_key": "first:1706275338366701568:profile",
       "submission_started_at": "2026-12-11T17:07:37.685Z",
       "operation_id": "bc5b8af8-a321-4062-ba44-c78f000b78ce",
-      "lease_expires_at": 1797010657685
+      "lease_expires_at": 1797010657685,
+      "access_wait": "human"
     }
   ],
   "reservations": [

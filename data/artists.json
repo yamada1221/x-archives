@@ -30031,7 +30031,34 @@
           "at": "2026-12-08T15:41:58+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=203610753; screen_name=yisvin"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/jlGMK",
+          "target_url": "https://x.com/yisvin",
+          "requested_target_url": "https://x.com/yisvin",
+          "status": "done",
+          "job_id": "db34af72-e1cc-460a-b608-1f2f5f0fbb0b",
+          "event_key": "first:203610753:profile",
+          "x_user_id": "203610753",
+          "requested_at": "2026-12-11T15:18:44.465Z",
+          "captured_at": "2026-12-11T15:18:59.000Z",
+          "saved_at": "2026-12-11T15:21:37.812Z",
+          "content_verified_at": "2026-12-11T15:21:37.812Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/jlGMK",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/yisvin",
+      "archive_checked_at": "2026-12-11T15:21:37.812Z"
     }
   ],
   "monitoring_summary": {

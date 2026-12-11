@@ -13252,13 +13252,13 @@
       "artist_id": "mxdksblbe2zv",
       "registered_handle": "yisvin",
       "expected_x_user_id": "203610753",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-07T21:10:57.001Z",
       "attempt_count": 1,
       "next_attempt_at": 1797002495400,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T15:20:35.400Z",
+      "updated_at": "2026-12-11T15:21:37.812Z",
       "last_error": "",
       "identity": {
         "id": "203610753",
@@ -13271,7 +13271,30 @@
       "submission_started_at": "2026-12-11T15:18:44.465Z",
       "operation_id": "148b3476-1745-4ee5-b1f1-d75d03748ff6",
       "lease_expires_at": 1797004124465,
-      "receipt": "https://archive.li/wip/jlGMK"
+      "receipt": "https://archive.li/jlGMK",
+      "receipt_history": [
+        "https://archive.li/wip/jlGMK"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-11T15:18:59.000Z",
+        "verified_at": "2026-12-11T15:21:37.812Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/yisvin",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2131392399460986958",
+          "2131377117460041846",
+          "2131365962171777374",
+          "2131354694455066630",
+          "2131342787727732846"
+        ],
+        "archived_user_id": "203610753",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

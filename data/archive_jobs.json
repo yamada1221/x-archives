@@ -3230,15 +3230,23 @@
       "kind": "profile",
       "artist_id": "mx21tyej2qpa",
       "registered_handle": "Jay19920609",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "725578123",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-29T21:10:46.261Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796918860159,
+      "next_attempt_at": 1796996677181,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:06:40.160Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T13:44:37.181Z",
+      "last_error": "",
+      "identity": {
+        "id": "725578123",
+        "handle": "Jay19920609",
+        "name": "Jay",
+        "bio": "元社会人"
+      },
+      "target_url": "https://x.com/Jay19920609",
+      "event_key": "first:725578123:profile"
     },
     {
       "job_id": "161c5f1b-b044-4a55-be11-1c1c214d05af",

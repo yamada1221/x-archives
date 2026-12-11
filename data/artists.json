@@ -25518,13 +25518,33 @@
           "status": "pending",
           "target_url": "https://x.com/Kurlus_osman_7/with_replies",
           "saved_at": "2026-11-20T11:58:04.319Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/pOoqg",
+          "target_url": "https://x.com/kurlus_osman_7",
+          "requested_target_url": "https://x.com/Kurlus_osman_7",
+          "status": "done",
+          "job_id": "4750225f-db25-46f6-afe0-3e773b4b63dc",
+          "event_key": "first:1858006710813589504:profile",
+          "x_user_id": "1858006710813589504",
+          "requested_at": "2026-12-11T16:36:40.951Z",
+          "captured_at": "2026-12-11T16:36:51.000Z",
+          "saved_at": "2026-12-11T16:41:35.635Z",
+          "content_verified_at": "2026-12-11T16:41:35.635Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
-      "archive_status": "pending",
-      "archive_url": "https://archive.li/2026.11.20-115008/https://x.com/Kurlus_osman_7/with_replies",
+      "archive_status": "done",
+      "archive_url": "https://archive.li/pOoqg",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/Kurlus_osman_7/with_replies",
-      "archive_checked_at": "2026-11-20T11:58:04.319Z",
+      "archive_target_url": "https://x.com/kurlus_osman_7",
+      "archive_checked_at": "2026-12-11T16:41:35.635Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2026-12-10T19:54:08+00:00",

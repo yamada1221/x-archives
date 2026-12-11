@@ -3288,30 +3288,6 @@
       "last_error": "保存依頼の間隔を空けて待機しています"
     },
     {
-      "job_id": "8e9d71d0-152c-4110-b3f9-79d358b4c865",
-      "kind": "profile",
-      "artist_id": "mx7234ope5ab",
-      "registered_handle": "toshiKOtoSpace",
-      "target_kind": "replies",
-      "expected_x_user_id": "1673739419579453442",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-12-03T09:10:46.301Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796997697163,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T14:01:37.163Z",
-      "last_error": "",
-      "identity": {
-        "id": "1673739419579453442",
-        "handle": "toshiKOtoSpace",
-        "name": "King Anchorage Yoshiko",
-        "bio": "@bandakobはみんなのオモチャです。\nみんなで面白おかしく遊んであげてくださいね。"
-      },
-      "target_url": "https://x.com/toshiKOtoSpace/with_replies",
-      "event_key": "first:1673739419579453442:replies"
-    },
-    {
       "job_id": "1a6dfc4d-3a8f-404d-a513-f6e29a64106f",
       "kind": "profile",
       "artist_id": "mx74vqxsiesf",
@@ -13006,14 +12982,36 @@
         "archived_user_id": "",
         "reused_existing": true
       }
+    },
+    {
+      "job_id": "8e9d71d0-152c-4110-b3f9-79d358b4c865",
+      "kind": "profile",
+      "artist_id": "mx7234ope5ab",
+      "registered_handle": "toshiKOtoSpace",
+      "target_kind": "replies",
+      "expected_x_user_id": "1673739419579453442",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-12-03T09:10:46.301Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796997697163,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-11T14:01:37.163Z",
+      "last_error": "",
+      "identity": {
+        "id": "1673739419579453442",
+        "handle": "toshiKOtoSpace",
+        "name": "King Anchorage Yoshiko",
+        "bio": "@bandakobはみんなのオモチャです。\nみんなで面白おかしく遊んであげてくださいね。"
+      },
+      "target_url": "https://x.com/toshiKOtoSpace/with_replies",
+      "event_key": "first:1673739419579453442:replies",
+      "submission_started_at": "2026-12-11T14:02:39.687Z",
+      "operation_id": "be59bc33-6332-4e10-aaf1-02f2dde74304",
+      "lease_expires_at": 1796999559687
     }
   ],
   "reservations": [
-    {
-      "job_id": "484e88ec-1c2f-4ec3-9c10-02f55473c3cc",
-      "at": 1796910997341,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
     {
       "job_id": "7cd3f8a1-2f0f-4035-9bea-8231fa3efa9f",
       "at": 1796913577273,
@@ -13162,6 +13160,11 @@
     {
       "job_id": "0275abb6-f4e5-4ca6-ac78-9c86f125d05a",
       "at": 1796997337052,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "8e9d71d0-152c-4110-b3f9-79d358b4c865",
+      "at": 1796997759687,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

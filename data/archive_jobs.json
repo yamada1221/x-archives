@@ -12954,13 +12954,13 @@
       "artist_id": "mx7234ope5ab",
       "registered_handle": "toshiKOtoSpace",
       "expected_x_user_id": "1673739419579453442",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-03T09:10:46.300Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796997097763,
+      "next_attempt_at": 1796997515752,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T13:51:37.763Z",
+      "updated_at": "2026-12-11T13:57:35.752Z",
       "last_error": "",
       "identity": {
         "id": "1673739419579453442",
@@ -12972,7 +12972,8 @@
       "event_key": "first:1673739419579453442:profile",
       "submission_started_at": "2026-12-11T13:55:37.052Z",
       "operation_id": "668b60fe-e277-4f0c-aadd-b19fcb1201f0",
-      "lease_expires_at": 1796999137052
+      "lease_expires_at": 1796999137052,
+      "receipt": "https://archive.li/HhUlx"
     }
   ],
   "reservations": [

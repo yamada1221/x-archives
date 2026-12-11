@@ -6235,15 +6235,23 @@
       "artist_id": "mxacp1h5g8c1",
       "registered_handle": "sp7c0p",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2121240288836665344",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-05T15:10:50.555Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796919936438,
+      "next_attempt_at": 1796998957004,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:24:36.439Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T14:22:37.004Z",
+      "last_error": "",
+      "identity": {
+        "id": "2121240288836665344",
+        "handle": "sp7c0p",
+        "name": "なむさん",
+        "bio": ""
+      },
+      "target_url": "https://x.com/sp7c0p/with_replies",
+      "event_key": "first:2121240288836665344:replies"
     },
     {
       "job_id": "0697c465-964f-4120-b05a-1b18728b76fb",

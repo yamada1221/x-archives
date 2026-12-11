@@ -7155,12 +7155,12 @@
       ],
       "added_at": "2026-09-28",
       "fetch_status": "none",
-      "threads_fetch_status": "done",
+      "threads_fetch_status": "error",
       "threads_profile_url": "https://www.threads.com/@f00744",
-      "threads_profile_fetched_at": "2026-12-10T20:21:09.794747+00:00",
+      "threads_profile_fetched_at": "2026-12-11T21:31:07.444294+00:00",
       "threads_profile_source": "threads_html",
-      "threads_posts_fetched_at": "2026-12-10T20:21:09.794747+00:00",
-      "threads_posts_last_fetch_count": 30,
+      "threads_posts_fetched_at": "2026-12-11T21:31:07.444294+00:00",
+      "threads_posts_last_fetch_count": 0,
       "threads_name": "Kazu-O",
       "threads_bio": "フォロワー252人・スレッド29 件・特定したがる人が多いので、プロフ写真を含め、投稿や画像、FBリンクは他所からテキトーに持ってきた画像や内容を適当に貼り付けてます。\nよって記載内容については一切責任を負いません。\nもし「オレの画像使うな！」と仰る方は、オリジナルデータをご提示の上で、直コメントください。\n至急差し替えます。@f00744の最新の会話をチェック。",
       "threads_avatar_url": "https://scontent-sjc3-1.cdninstagram.com/v/t51.2885-19/475873240_601588116160535_7189372063427919980_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=b3fa00&_nc_ohc=Bmt452xUye4Q7kNvwFlQEDN&_nc_oc=Adp1o93TSNgHGP-h-OZjw6ytqniyqONCDz9y8gaf1-Nkskzxd3ZgN88xtrOZqALGuqQ&_nc_zt=24&_nc_ht=scontent-sjc3-1.cdninstagram.com&_nc_ss=7b30f&oh=00_AQXtV3mulW_neqRpkTaBKcJs4Tx3racHA3B4tiKVbONr6g&oe=6B20C235",
@@ -30324,9 +30324,9 @@
     "unknown": 337
   },
   "threads_refresh_summary": {
-    "checked_at": "2026-12-10T20:21:09.825648+00:00",
+    "checked_at": "2026-12-11T21:31:07.472274+00:00",
     "checked": 1,
-    "success": 1,
-    "failed": 0
+    "success": 0,
+    "failed": 1
   }
 }

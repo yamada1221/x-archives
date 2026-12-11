@@ -12849,13 +12849,13 @@
       "artist_id": "mx22005d7cl8",
       "registered_handle": "0xTomcat0x",
       "expected_x_user_id": "1748543082948403200",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-29T21:10:46.261Z",
       "attempt_count": 1,
-      "next_attempt_at": 1796996018207,
+      "next_attempt_at": 1796996315401,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T13:33:38.207Z",
+      "updated_at": "2026-12-11T13:37:35.401Z",
       "last_error": "",
       "identity": {
         "id": "1748543082948403200",
@@ -12867,7 +12867,8 @@
       "event_key": "first:1748543082948403200:profile",
       "submission_started_at": "2026-12-11T13:35:37.489Z",
       "operation_id": "7472a1d9-64aa-49f3-ab9d-5bdb41460c31",
-      "lease_expires_at": 1796997937489
+      "lease_expires_at": 1796997937489,
+      "receipt": "https://archive.li/Not5m"
     }
   ],
   "reservations": [

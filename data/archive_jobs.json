@@ -13452,13 +13452,13 @@
       "artist_id": "mwrbj13ad93q",
       "registered_handle": "hpe0hbuh7z17382",
       "expected_x_user_id": "1897703068265046016",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-22T09:10:42.307Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797007897202,
+      "next_attempt_at": 1797008195336,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T16:51:37.202Z",
+      "updated_at": "2026-12-11T16:55:35.336Z",
       "last_error": "",
       "identity": {
         "id": "1897703068265046016",
@@ -13470,7 +13470,8 @@
       "event_key": "first:1897703068265046016:profile",
       "submission_started_at": "2026-12-11T16:52:37.101Z",
       "operation_id": "f4850d00-0ac3-427d-b7ed-181f1e180c0b",
-      "lease_expires_at": 1797009757101
+      "lease_expires_at": 1797009757101,
+      "receipt": "https://archive.li/svWfs"
     }
   ],
   "reservations": [

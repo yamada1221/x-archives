@@ -3801,15 +3801,23 @@
       "artist_id": "mx8aorq09kxt",
       "registered_handle": "ntvmiyamoto",
       "target_kind": "replies",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2093843170341924864",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-04T03:10:47.359Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796919576391,
+      "next_attempt_at": 1796997936697,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:18:36.391Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T14:05:36.697Z",
+      "last_error": "",
+      "identity": {
+        "id": "2093843170341924864",
+        "handle": "ntvmiyamoto",
+        "name": "牧俊介",
+        "bio": "滝沢敏文監督とは友達だった。\nずいぶん年上だけど。\n何度かご自宅にも遊びに行った。\nアニメ監督は楽しそうだった。\n私が日テレのプロデューサーなら、シティーハンタースペシャルは、滝沢敏文をチーフディレクターで、私自身がプロデュースしたかった。"
+      },
+      "target_url": "https://x.com/ntvmiyamoto/with_replies",
+      "event_key": "first:2093843170341924864:replies"
     },
     {
       "job_id": "1baeb882-7df5-4e15-8d53-5ec55991a43a",

@@ -13252,13 +13252,13 @@
       "artist_id": "mxdksblbe2zv",
       "registered_handle": "yisvin",
       "expected_x_user_id": "203610753",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-07T21:10:57.001Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797002261786,
+      "next_attempt_at": 1797002495400,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T15:17:41.786Z",
+      "updated_at": "2026-12-11T15:20:35.400Z",
       "last_error": "",
       "identity": {
         "id": "203610753",
@@ -13270,7 +13270,8 @@
       "event_key": "first:203610753:profile",
       "submission_started_at": "2026-12-11T15:18:44.465Z",
       "operation_id": "148b3476-1745-4ee5-b1f1-d75d03748ff6",
-      "lease_expires_at": 1797004124465
+      "lease_expires_at": 1797004124465,
+      "receipt": "https://archive.li/wip/jlGMK"
     }
   ],
   "reservations": [

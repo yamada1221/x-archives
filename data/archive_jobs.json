@@ -8322,15 +8322,23 @@
       "kind": "profile",
       "artist_id": "mxd61kwfz8b0",
       "registered_handle": "oq0iq",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1917407365990948864",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-07T15:10:55.582Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796920536343,
+      "next_attempt_at": 1797001840148,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:34:36.344Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T15:10:40.148Z",
+      "last_error": "",
+      "identity": {
+        "id": "1917407365990948864",
+        "handle": "Oq0iQ",
+        "name": "ＭＩＴＵＲＵ",
+        "bio": "世界情勢、国内情勢を歴史的視点から見つめています。趣味は詩や論文を書くことです。よろしくお願いします。"
+      },
+      "target_url": "https://x.com/Oq0iQ",
+      "event_key": "first:1917407365990948864:profile"
     },
     {
       "job_id": "eba2f93e-9d52-4475-98a8-d07a9f31a45d",

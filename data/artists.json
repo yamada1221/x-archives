@@ -29473,7 +29473,35 @@
           "reason": "FxTwitter HTTP 404; code=404; message=User not found; fallback: non-JSON public response; HTTP 200; content-type=unknown; body=''; profile page HTTP 200; content-type=text/html; charset=UTF-8; final_url=https://x.com/sp7c0p; contains_username=True; suspended_marker=False; missing_marker=False; bytes=87713; body='<!DOCTYPE html><html lang=\"en\" dir=\"ltr\" data-app-language=\"en\" data-app-env=\"prod\" data-app-version=\"336c6df5df1e398505f32260bb14b4119b0e87c0\"><head><meta char'"
         }
       ],
-      "x_user_id": "2121240288836665344"
+      "x_user_id": "2121240288836665344",
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/FevDV",
+          "target_url": "https://x.com/sp7c0p/with_replies",
+          "requested_target_url": "https://x.com/sp7c0p/with_replies",
+          "status": "done",
+          "job_id": "afa4a026-1531-4815-9fd5-1e934c1b689d",
+          "event_key": "first:2121240288836665344:replies",
+          "x_user_id": "2121240288836665344",
+          "requested_at": "2026-12-11T14:23:37.675Z",
+          "captured_at": "2026-12-11T14:23:48.000Z",
+          "saved_at": "2026-12-11T14:26:35.736Z",
+          "content_verified_at": "2026-12-11T14:26:35.736Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/FevDV",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/sp7c0p/with_replies",
+      "archive_checked_at": "2026-12-11T14:26:35.736Z"
     },
     {
       "id": "mxbcrgy089yi",

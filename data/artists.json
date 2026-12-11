@@ -24766,6 +24766,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/EMBGe",
+          "target_url": "https://x.com/popo_gmsu/with_replies",
+          "requested_target_url": "https://x.com/popo_gmsu/with_replies",
+          "status": "done",
+          "job_id": "d4ff6f68-6e41-440e-b719-10b482d809f7",
+          "event_key": "first:2114672650262110208:replies",
+          "x_user_id": "2114672650262110208",
+          "requested_at": "2026-12-11T15:24:42.088Z",
+          "captured_at": "2026-12-11T15:24:53.000Z",
+          "saved_at": "2026-12-11T15:27:35.821Z",
+          "content_verified_at": "2026-12-11T15:27:35.821Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

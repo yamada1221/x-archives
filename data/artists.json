@@ -29584,13 +29584,33 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/M43Vi",
+          "target_url": "https://x.com/waru_chan7",
+          "requested_target_url": "https://x.com/waru_chan7",
+          "status": "done",
+          "job_id": "b86dbd04-9c73-4fd0-8e6e-f473cf433ebc",
+          "event_key": "first:1533372266607628289:profile",
+          "x_user_id": "1533372266607628289",
+          "requested_at": "2026-12-11T14:34:36.836Z",
+          "captured_at": "2026-12-11T14:34:58.000Z",
+          "saved_at": "2026-12-11T14:39:35.518Z",
+          "content_verified_at": "2026-12-11T14:39:35.518Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/auAvD",
+      "archive_url": "https://archive.li/M43Vi",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/waru_chan7/with_replies",
-      "archive_checked_at": "2026-12-11T14:37:35.233Z"
+      "archive_target_url": "https://x.com/waru_chan7",
+      "archive_checked_at": "2026-12-11T14:39:35.518Z"
     },
     {
       "id": "mxbs7g5b22a5",

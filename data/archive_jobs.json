@@ -13340,13 +13340,13 @@
       "registered_handle": "AAA_Aikawa",
       "target_kind": "replies",
       "expected_x_user_id": "4696671206",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-20T09:10:41.797Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797003040911,
+      "next_attempt_at": 1797003338672,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T15:30:40.911Z",
+      "updated_at": "2026-12-11T15:34:38.672Z",
       "last_error": "",
       "identity": {
         "id": "4696671206",
@@ -13358,7 +13358,8 @@
       "event_key": "first:4696671206:replies",
       "submission_started_at": "2026-12-11T15:32:39.875Z",
       "operation_id": "0f5d83ed-b837-4ca3-9072-4cb6c56f518a",
-      "lease_expires_at": 1797004959875
+      "lease_expires_at": 1797004959875,
+      "receipt": "https://archive.li/wip/K9h4V"
     }
   ],
   "reservations": [

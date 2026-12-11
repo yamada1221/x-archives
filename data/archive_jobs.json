@@ -2559,15 +2559,23 @@
       "kind": "profile",
       "artist_id": "mwmyn4oiofx3",
       "registered_handle": "nekoto_sakana",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1566118134183890945",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-19T21:10:42.766Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796921616873,
+      "next_attempt_at": 1797002918235,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T16:52:36.873Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-11T15:28:38.235Z",
+      "last_error": "",
+      "identity": {
+        "id": "1566118134183890945",
+        "handle": "nekoto_sakana",
+        "name": "山",
+        "bio": ""
+      },
+      "target_url": "https://x.com/nekoto_sakana",
+      "event_key": "first:1566118134183890945:profile"
     },
     {
       "job_id": "bff7dd3f-9bbd-4089-842c-1e25110a683e",

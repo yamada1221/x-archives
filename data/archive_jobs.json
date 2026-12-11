@@ -3039,30 +3039,6 @@
       "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
     },
     {
-      "job_id": "18399bc3-a0e4-4d95-b31b-81259aedc686",
-      "kind": "profile",
-      "artist_id": "xpost2125875481837007107",
-      "registered_handle": "0bx34",
-      "target_kind": "replies",
-      "expected_x_user_id": "1996544874850779136",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-26T21:10:41.996Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1796993796798,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T12:56:36.798Z",
-      "last_error": "",
-      "identity": {
-        "id": "1996544874850779136",
-        "handle": "0Bx34",
-        "name": "ツナマヨ",
-        "bio": ""
-      },
-      "target_url": "https://x.com/0Bx34/with_replies",
-      "event_key": "first:1996544874850779136:replies"
-    },
-    {
       "job_id": "b9f78081-12d6-4d6b-bfe5-f9dc5b8544e2",
       "kind": "profile",
       "artist_id": "xpost2125877615449997434",
@@ -12678,6 +12654,33 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "18399bc3-a0e4-4d95-b31b-81259aedc686",
+      "kind": "profile",
+      "artist_id": "xpost2125875481837007107",
+      "registered_handle": "0bx34",
+      "target_kind": "replies",
+      "expected_x_user_id": "1996544874850779136",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-26T21:10:41.996Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1796993796798,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-11T12:56:36.798Z",
+      "last_error": "",
+      "identity": {
+        "id": "1996544874850779136",
+        "handle": "0Bx34",
+        "name": "ツナマヨ",
+        "bio": ""
+      },
+      "target_url": "https://x.com/0Bx34/with_replies",
+      "event_key": "first:1996544874850779136:replies",
+      "submission_started_at": "2026-12-11T12:58:37.014Z",
+      "operation_id": "a1a25379-664d-476e-92a5-af1962ca033f",
+      "lease_expires_at": 1796995717014
     }
   ],
   "reservations": [
@@ -12779,6 +12782,11 @@
     {
       "job_id": "c0bf7a6b-7071-4559-b175-c6b43140d866",
       "at": 1796993557814,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "18399bc3-a0e4-4d95-b31b-81259aedc686",
+      "at": 1796993917014,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

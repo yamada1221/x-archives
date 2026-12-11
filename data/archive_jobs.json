@@ -13322,13 +13322,13 @@
       "artist_id": "mwmyn4oiofx3",
       "registered_handle": "nekoto_sakana",
       "expected_x_user_id": "1566118134183890945",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-19T21:10:42.766Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797002918235,
+      "next_attempt_at": 1797003159150,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-11T15:28:38.235Z",
+      "updated_at": "2026-12-11T15:31:39.150Z",
       "last_error": "",
       "identity": {
         "id": "1566118134183890945",
@@ -13340,7 +13340,8 @@
       "event_key": "first:1566118134183890945:profile",
       "submission_started_at": "2026-12-11T15:29:39.222Z",
       "operation_id": "11f2800a-916b-4daf-bb9d-b820fd76deca",
-      "lease_expires_at": 1797004779222
+      "lease_expires_at": 1797004779222,
+      "receipt": "https://archive.li/V2SwW"
     }
   ],
   "reservations": [

@@ -432,6 +432,15 @@ test('a new tagged record queues both independent profile and replies jobs witho
   assert.equal(C.completed({x_account:'Example',archives:[{status:'done',target_url:'https://x.com/Example/with_replies'}]}),false);
   assert.equal(C.completed({x_account:'Example',archives:[{status:'done',target_url:'https://x.com/Example/with_replies'}]},'replies'),true);
 });
+test('a legacy replies capture recorded only in archive_url completes the replies target',async()=>{
+  const legacy={...artist(),note:'クソリプ',archive_status:'done',archive_url:'https://archive.li/2026.09.22-060330/https://x.com/Example/with_replies',archive_target_url:'https://x.com/Example/with_replies'};
+  assert.equal(C.completed(legacy,'replies'),true);
+  assert.equal(C.completed(legacy,'profile'),false,'a replies page alone does not complete the profile target');
+  assert.equal(C.completed({...legacy,x_account:'Someone'},'replies'),false,'another handle is not covered');
+  assert.equal(C.completed({...legacy,archives:[{status:'done',url:legacy.archive_url,target_url:legacy.archive_target_url,verified_scope:['profile']}]},'replies'),false,'a narrowed scope is respected');
+  const a=setup([legacy],'archive.today');await a.run(true);
+  assert.deepEqual((await a.state()).jobs.map(j=>j.target_kind||'profile'),['profile']);
+});
 test('reply body must confirm the requested tab and target before separate archive application',()=>{
   const now=Date.now(),j={artist_id:'one',provider:'archive.today',kind:'profile',target_kind:'replies',registered_handle:'Example',expected_x_user_id:'1234567890123456789',
     target_url:'https://x.com/Example/with_replies',identity:{handle:'Example',name:'例',bio:'自己紹介'},submission_started_at:new Date(now).toISOString(),receipt:'https://archive.li/Ab123',event_key:'first:123:replies'};

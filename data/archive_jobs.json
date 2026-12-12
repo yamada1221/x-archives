@@ -14128,13 +14128,13 @@
       "artist_id": "mwufuuh1lt91",
       "registered_handle": "browncat1610801",
       "expected_x_user_id": "1441547267672920066",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-24T09:10:41.721Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797071148144,
+      "next_attempt_at": 1797071685889,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T10:25:48.144Z",
+      "updated_at": "2026-12-12T10:33:45.889Z",
       "last_error": "",
       "identity": {
         "id": "1441547267672920066",
@@ -14146,7 +14146,8 @@
       "event_key": "first:1441547267672920066:profile",
       "submission_started_at": "2026-12-12T10:30:47.701Z",
       "operation_id": "34b39a6d-b914-4d55-8c0d-4d673207bf63",
-      "lease_expires_at": 1797073247701
+      "lease_expires_at": 1797073247701,
+      "receipt": "https://archive.li/mryXk"
     }
   ],
   "reservations": [

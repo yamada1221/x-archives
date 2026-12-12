@@ -13975,13 +13975,13 @@
       "artist_id": "mwunc36u2wn8",
       "registered_handle": "SeishunKnight",
       "expected_x_user_id": "1184296036749070337",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-24T15:10:43.751Z",
       "attempt_count": 1,
       "next_attempt_at": 1797069885537,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T10:03:45.537Z",
+      "updated_at": "2026-12-12T10:05:46.078Z",
       "last_error": "",
       "identity": {
         "id": "1184296036749070337",
@@ -13995,7 +13995,30 @@
       "operation_id": "9a4740f3-d6e7-49ba-a387-8a3c6829489f",
       "lease_expires_at": 1797071387280,
       "receipt_checks": 1,
-      "receipt": "https://archive.li/Kbt2d"
+      "receipt": "https://archive.li/Kbt2d",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-12T10:00:03.000Z",
+        "verified_at": "2026-12-12T10:05:46.078Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/seishunknight",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2131371896449187958",
+          "2129892135348601155",
+          "2129451500275683761",
+          "2128801282819539324",
+          "2128256493879455958",
+          "2127912939198001356",
+          "2127423229463761215",
+          "2127320915071692816"
+        ],
+        "archived_user_id": "1184296036749070337",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "7b811161-6aba-4e19-a591-0f055e47b35b",

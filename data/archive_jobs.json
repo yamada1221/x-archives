@@ -14027,13 +14027,13 @@
       "registered_handle": "SeishunKnight",
       "target_kind": "replies",
       "expected_x_user_id": "1184296036749070337",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-24T15:10:43.751Z",
       "attempt_count": 1,
       "next_attempt_at": 1797069945726,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T10:04:45.726Z",
+      "updated_at": "2026-12-12T10:07:45.862Z",
       "last_error": "",
       "identity": {
         "id": "1184296036749070337",
@@ -14046,7 +14046,29 @@
       "submission_started_at": "2026-12-12T10:02:47.656Z",
       "operation_id": "c3568343-dc39-4746-9f38-78406e5bb744",
       "lease_expires_at": 1797071567656,
-      "receipt": "https://archive.li/wip/Yt07z"
+      "receipt": "https://archive.li/Yt07z",
+      "receipt_history": [
+        "https://archive.li/wip/Yt07z"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-12T10:03:08.000Z",
+        "verified_at": "2026-12-12T10:07:45.862Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/seishunknight/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2131560569652265410",
+          "2131559472061632731",
+          "2131559000059838757"
+        ],
+        "archived_user_id": "1184296036749070337",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

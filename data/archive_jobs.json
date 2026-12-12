@@ -13965,13 +13965,13 @@
       "artist_id": "mwue8yivfoj8",
       "registered_handle": "Frogg45045954",
       "expected_x_user_id": "1343932782376931330",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797069167189,
+      "next_attempt_at": 1797069465855,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:52:47.189Z",
+      "updated_at": "2026-12-12T09:56:45.855Z",
       "last_error": "",
       "identity": {
         "id": "1343932782376931330",
@@ -13983,7 +13983,8 @@
       "event_key": "first:1343932782376931330:profile",
       "submission_started_at": "2026-12-12T09:54:47.195Z",
       "operation_id": "7042fc68-601d-4a8a-8964-39d95f74e025",
-      "lease_expires_at": 1797071087195
+      "lease_expires_at": 1797071087195,
+      "receipt": "https://archive.li/jFJST"
     }
   ],
   "reservations": [

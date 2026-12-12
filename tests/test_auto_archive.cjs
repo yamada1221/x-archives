@@ -1261,6 +1261,18 @@ test('a queued request is set aside without a POST once the account is confirmed
   a.advance(6*C.HOUR);await a.run(true);
   assert.equal((await a.state()).jobs.length,1,'no new request while still suspended');
 });
+test('an unsent review request is canceled at the next scan once its target is saved by hand',async()=>{
+  const a=setup([artist()],'archive.today');await a.run(true);
+  const review={state:'needs_review',last_error:'プロフィール取得は判定不能です',preflight_failures:3};
+  const s=await a.state();Object.assign(s.jobs[0],review);await a.engine.store.set(a.engine.key,s);
+  if(a.docs.get(JOBS))for(const j of a.docs.get(JOBS).jobs||[])Object.assign(j,review);
+  assert.equal((await a.state()).jobs[0].state,'needs_review');
+  Object.assign(a.docs.get(a.config.path).artists[0],{archive_status:'done',archive_url:'https://archive.li/Man01',archive_target_url:'https://x.com/Example',
+    archives:[{url:'https://archive.li/Man01',provider:'archive.today',status:'done',target_url:'https://x.com/Example',verification_method:'manual'}]});
+  a.advance(6*C.HOUR);await a.run(true);
+  const jobs=(await a.state()).jobs;assert.equal(jobs.length,1);assert.equal(jobs[0].state,'canceled');assert.match(jobs[0].last_error,/保存済み/);
+  assert.equal(a.calls.post,0);
+});
 test('a request that was already sent keeps being checked after suspension',async()=>{
   const a=setup();await a.run(true);a.advance();await a.run();assert.equal(a.calls.post,1);
   a.docs.get(a.config.path).artists[0].monitoring=suspendedMonitoring;a.advance();await a.run();

@@ -13698,13 +13698,13 @@
       "registered_handle": "nekoto_sakana",
       "target_kind": "replies",
       "expected_x_user_id": "1566118134183890945",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-19T21:10:42.766Z",
       "attempt_count": 1,
       "next_attempt_at": 1797064810245,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T08:39:10.245Z",
+      "updated_at": "2026-12-12T08:40:10.412Z",
       "last_error": "",
       "identity": {
         "id": "1566118134183890945",
@@ -13717,7 +13717,22 @@
       "submission_started_at": "2026-12-12T08:37:11.474Z",
       "operation_id": "038470c2-cd10-4fc6-a19b-f6ca37968f7e",
       "lease_expires_at": 1797066431474,
-      "receipt": "https://archive.li/TymK4"
+      "receipt": "https://archive.li/TymK4",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-12T08:37:24.000Z",
+        "verified_at": "2026-12-12T08:40:10.412Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/nekoto_sakana/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

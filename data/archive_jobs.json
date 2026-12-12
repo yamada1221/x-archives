@@ -13938,13 +13938,13 @@
       "registered_handle": "96_ameyalaly",
       "target_kind": "replies",
       "expected_x_user_id": "1706275338366701568",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797068867996,
+      "next_attempt_at": 1797069166120,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:47:47.996Z",
+      "updated_at": "2026-12-12T09:51:46.120Z",
       "last_error": "",
       "identity": {
         "id": "1706275338366701568",
@@ -13956,7 +13956,8 @@
       "event_key": "first:1706275338366701568:replies",
       "submission_started_at": "2026-12-12T09:48:47.495Z",
       "operation_id": "262b0abd-19fa-4a43-bdd2-03366777cbb3",
-      "lease_expires_at": 1797070727495
+      "lease_expires_at": 1797070727495,
+      "receipt": "https://archive.li/P10Hu"
     }
   ],
   "reservations": [

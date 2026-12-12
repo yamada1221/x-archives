@@ -20859,7 +20859,26 @@
         "consecutive_unavailable": 0,
         "last_source": "x_public",
         "last_reason": ""
-      }
+      },
+      "x_user_id": "2011390311055106048",
+      "archives": [
+        {
+          "url": "https://archive.li/duNlh",
+          "provider": "archive.today",
+          "status": "done",
+          "content_verified_at": "2026-12-12T08:35:00.000Z",
+          "verification_method": "manual",
+          "target_url": "https://x.com/ms759sk",
+          "x_user_id": "2011390311055106048",
+          "captured_at": "2026-11-11T04:59:45.000Z",
+          "saved_at": "2026-12-12T08:35:00.000Z"
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/duNlh",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/ms759sk",
+      "archive_checked_at": "2026-12-12T08:35:00.000Z"
     },
     {
       "id": "mwc54yxuvkdd",

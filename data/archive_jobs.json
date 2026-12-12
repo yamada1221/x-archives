@@ -14004,13 +14004,13 @@
       "registered_handle": "SeishunKnight",
       "target_kind": "replies",
       "expected_x_user_id": "1184296036749070337",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-24T15:10:43.751Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797069647381,
+      "next_attempt_at": 1797069945726,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T10:00:47.381Z",
+      "updated_at": "2026-12-12T10:04:45.726Z",
       "last_error": "",
       "identity": {
         "id": "1184296036749070337",
@@ -14022,7 +14022,8 @@
       "event_key": "first:1184296036749070337:replies",
       "submission_started_at": "2026-12-12T10:02:47.656Z",
       "operation_id": "c3568343-dc39-4746-9f38-78406e5bb744",
-      "lease_expires_at": 1797071567656
+      "lease_expires_at": 1797071567656,
+      "receipt": "https://archive.li/wip/Yt07z"
     }
   ],
   "reservations": [

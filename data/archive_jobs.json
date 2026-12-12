@@ -13548,9 +13548,9 @@
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797058007558,
+      "next_attempt_at": 1797058125585,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T06:45:47.558Z",
+      "updated_at": "2026-12-12T06:47:45.585Z",
       "last_error": "送信済みの保存結果を再確認しています。保存依頼は出し直しません",
       "identity": {
         "id": "1706275338366701568",
@@ -13564,7 +13564,7 @@
       "operation_id": "bc5b8af8-a321-4062-ba44-c78f000b78ce",
       "lease_expires_at": 1797010657685,
       "receipt_recovery_required": true,
-      "receipt_checks": 1,
+      "receipt_checks": 2,
       "receipt_recovery_started_at": "2026-12-12T06:44:44.817Z"
     }
   ],

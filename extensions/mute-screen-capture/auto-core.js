@@ -106,9 +106,17 @@
       (!c.target || c.target === 'profile') && (!c.provider || c.provider === 'inherit' || provider(c.provider) === provider(selected));
   }
   function completed(a, target = 'profile') {
-    if (target === 'replies') return (a.archives || []).some(e => e?.status === 'done' &&
-      targetURL(e.target_url) === targetURL('https://x.com/' + a.x_account + '/with_replies') &&
-      (!Array.isArray(e.verified_scope) || e.verified_scope.includes('replies')));
+    if (target === 'replies') {
+      const replies = targetURL('https://x.com/' + a.x_account + '/with_replies');
+      const covers = e => !Array.isArray(e?.verified_scope) || e.verified_scope.includes('replies');
+      // A registration saved before the extension may record its replies
+      // capture only in archive_url/archive_target_url. Count that capture of
+      // this handle, so an existing replies save is not requested again.
+      const primary = (a.archives || []).find(e => e?.url === a.archive_url);
+      const legacy = Boolean(replies && a.archive_status === 'done' && a.archive_url &&
+        targetURL(a.archive_target_url) === replies && (!primary || covers(primary)));
+      return legacy || (a.archives || []).some(e => e?.status === 'done' && targetURL(e.target_url) === replies && covers(e));
+    }
     // A result counts only while it belongs to this registration: it captured
     // this handle, or the same numeric account before a rename. After the X
     // account of a registration is changed to someone else, the earlier

@@ -13794,14 +13794,14 @@
       "artist_id": "xpost2125897038982418500",
       "registered_handle": "magical1682",
       "expected_x_user_id": "3257927335",
-      "state": "submission_unknown",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-26T15:10:42.181Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797067821898,
+      "next_attempt_at": 1797067885753,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:30:21.898Z",
-      "last_error": "送信済みの保存結果を再確認しています。保存依頼は出し直しません",
+      "updated_at": "2026-12-12T09:30:25.753Z",
+      "last_error": "",
       "identity": {
         "id": "3257927335",
         "handle": "magical1682",
@@ -13813,10 +13813,10 @@
       "submission_started_at": "2026-12-12T09:13:17.718Z",
       "operation_id": "d63d67a0-613d-427d-94c6-ee955f740646",
       "lease_expires_at": 1797068597718,
-      "receipt_recovery_required": true,
       "receipt_checks": 0,
       "receipt_recovery_started_at": "2026-12-12T09:30:21.898Z",
-      "verification_checks": 0
+      "verification_checks": 0,
+      "receipt": "https://archive.li/AEgAM"
     },
     {
       "job_id": "48bafd1e-afa7-4400-80b9-e94e2b0e8f91",

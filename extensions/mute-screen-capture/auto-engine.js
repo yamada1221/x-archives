@@ -278,7 +278,15 @@
       for (const j of state.jobs.filter(j => j.kind !== 'connection_test' && !j.receipt && !j.submission_started_at &&
         (!C.TERMINAL.has(j.state) || j.state === 'needs_review'))) {
         const a = byId.get(j.artist_id);
-        if (!a || !C.unreachable(a) || !C.sameAccount(a, j)) continue;
+        if (!a || !C.sameAccount(a, j)) continue;
+        if (C.completed(a, j.target_kind || 'profile')) {
+          // A result registered by hand (or by another job) already covers
+          // this target: nothing is left to send or to review.
+          j.state = 'canceled'; j.last_error = '登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました';
+          delete j.resume_state; this.put(state, j); await this.ghost.close(j).catch(() => {});
+          continue;
+        }
+        if (!C.unreachable(a)) continue;
         j.state = 'skipped'; j.last_error = 'Xアカウントの凍結・削除を確認したため、新しく保存できず対象外にしました';
         delete j.resume_state; this.put(state, j); await this.ghost.close(j).catch(() => {});
       }

@@ -27100,7 +27100,35 @@
           "at": "2026-11-30T15:47:47+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=3257927335; screen_name=magical1682"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/7gRCX",
+          "target_url": "https://x.com/magical1682/with_replies",
+          "requested_target_url": "https://x.com/magical1682/with_replies",
+          "status": "done",
+          "job_id": "48bafd1e-afa7-4400-80b9-e94e2b0e8f91",
+          "event_key": "first:3257927335:replies",
+          "x_user_id": "3257927335",
+          "requested_at": "2026-12-12T09:22:11.354Z",
+          "captured_at": "2026-12-12T09:22:25.000Z",
+          "saved_at": "2026-12-12T09:28:46.097Z",
+          "content_verified_at": "2026-12-12T09:28:46.097Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/7gRCX",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/magical1682/with_replies",
+      "archive_checked_at": "2026-12-12T09:28:46.097Z"
     },
     {
       "id": "xpost2125875481837007107",

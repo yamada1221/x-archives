@@ -35,8 +35,7 @@
         return C.classifyProfile(JSON.parse(text), r.status, handle, id);
       } finally { clearTimeout(timer); }
     };
-    try { return await fetchOne(id ? 'id:' + id : handle); }
-    catch (error) { if (id) return fetchOne(handle); throw error; }
+    return C.lookupProfile(fetchOne, handle, id);
   }
   async function engine() {
     const value = await settings(); if (!value?.token) return null;

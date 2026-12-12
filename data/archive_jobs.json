@@ -13794,14 +13794,14 @@
       "artist_id": "xpost2125897038982418500",
       "registered_handle": "magical1682",
       "expected_x_user_id": "3257927335",
-      "state": "submission_unknown",
+      "state": "needs_review",
       "provider": "archive.today",
       "created_at": "2026-11-26T15:10:42.181Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797067028713,
+      "next_attempt_at": 1797067726341,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:16:08.713Z",
-      "last_error": "送信済みの保存結果を保存先の一覧から探しています。保存依頼は出し直しません",
+      "updated_at": "2026-12-12T09:29:45.784Z",
+      "last_error": "送信済みの保存先タブを特定できません。「保存先で確認」で保存一覧を開き、個別の保存結果を選んでください",
       "identity": {
         "id": "3257927335",
         "handle": "magical1682",
@@ -13812,7 +13812,8 @@
       "event_key": "first:3257927335:profile",
       "submission_started_at": "2026-12-12T09:13:17.718Z",
       "operation_id": "d63d67a0-613d-427d-94c6-ee955f740646",
-      "lease_expires_at": 1797068597718
+      "lease_expires_at": 1797068597718,
+      "receipt_recovery_required": true
     },
     {
       "job_id": "48bafd1e-afa7-4400-80b9-e94e2b0e8f91",

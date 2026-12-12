@@ -13765,13 +13765,13 @@
       "registered_handle": "yujitokumei",
       "target_kind": "replies",
       "expected_x_user_id": "1468255098971488256",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-11-25T15:10:42.128Z",
       "attempt_count": 1,
       "next_attempt_at": 1797066795862,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:12:15.862Z",
+      "updated_at": "2026-12-12T09:14:15.257Z",
       "last_error": "",
       "identity": {
         "id": "1468255098971488256",
@@ -13785,7 +13785,26 @@
       "operation_id": "5d941eff-2ea6-4ffc-a680-953b6ba3bf48",
       "lease_expires_at": 1797068357503,
       "receipt_checks": 1,
-      "receipt": "https://archive.li/57uhJ"
+      "receipt": "https://archive.li/57uhJ",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-12T09:09:31.000Z",
+        "verified_at": "2026-12-12T09:14:15.256Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/yujitokumei/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2131617102247379350",
+          "2131404571486622021",
+          "2131331991681560587"
+        ],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     },
     {
       "job_id": "a19611d1-088b-417f-bcfe-816ff9cdd6e9",

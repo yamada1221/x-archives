@@ -13780,13 +13780,13 @@
       "registered_handle": "yujitokumei",
       "target_kind": "replies",
       "expected_x_user_id": "1468255098971488256",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-25T15:10:42.128Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797066436868,
+      "next_attempt_at": 1797066718532,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:07:16.868Z",
+      "updated_at": "2026-12-12T09:10:58.532Z",
       "last_error": "",
       "identity": {
         "id": "1468255098971488256",
@@ -13798,7 +13798,8 @@
       "event_key": "first:1468255098971488256:replies",
       "submission_started_at": "2026-12-12T09:09:17.503Z",
       "operation_id": "5d941eff-2ea6-4ffc-a680-953b6ba3bf48",
-      "lease_expires_at": 1797068357503
+      "lease_expires_at": 1797068357503,
+      "receipt_checks": 1
     }
   ],
   "reservations": [

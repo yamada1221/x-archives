@@ -26224,7 +26224,34 @@
           "at": "2026-11-30T15:47:47+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=1706275338366701568; screen_name=96_ameyalaly"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/kU6I7",
+          "target_url": "https://x.com/96_ameyalaly",
+          "requested_target_url": "https://x.com/96_ameyalaly",
+          "status": "done",
+          "job_id": "5e0cafdc-725d-4810-a782-27921feed459",
+          "event_key": "first:1706275338366701568:profile",
+          "x_user_id": "1706275338366701568",
+          "requested_at": "2026-12-11T17:07:37.685Z",
+          "captured_at": "2026-12-12T08:06:10.000Z",
+          "saved_at": "2026-12-12T08:12:53.558Z",
+          "content_verified_at": "2026-12-12T08:12:53.558Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/kU6I7",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/96_ameyalaly",
+      "archive_checked_at": "2026-12-12T08:12:53.558Z"
     },
     {
       "id": "mwue8yivfoj8",

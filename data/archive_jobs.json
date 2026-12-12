@@ -14102,13 +14102,13 @@
       "registered_handle": "Frogg45045954",
       "target_kind": "replies",
       "expected_x_user_id": "1343932782376931330",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797071027576,
+      "next_attempt_at": 1797071265827,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T10:23:47.576Z",
+      "updated_at": "2026-12-12T10:26:45.827Z",
       "last_error": "",
       "identity": {
         "id": "1343932782376931330",
@@ -14120,7 +14120,8 @@
       "event_key": "first:1343932782376931330:replies",
       "submission_started_at": "2026-12-12T10:24:47.256Z",
       "operation_id": "c3beaef7-1e7f-479c-a2e1-bdae5397bd13",
-      "lease_expires_at": 1797072887256
+      "lease_expires_at": 1797072887256,
+      "receipt": "https://archive.li/wip/2qSXq"
     }
   ],
   "reservations": [

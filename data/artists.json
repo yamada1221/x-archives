@@ -25379,6 +25379,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/TymK4",
+          "target_url": "https://x.com/nekoto_sakana/with_replies",
+          "requested_target_url": "https://x.com/nekoto_sakana/with_replies",
+          "status": "done",
+          "job_id": "bff7dd3f-9bbd-4089-842c-1e25110a683e",
+          "event_key": "first:1566118134183890945:replies",
+          "x_user_id": "1566118134183890945",
+          "requested_at": "2026-12-12T08:37:11.474Z",
+          "captured_at": "2026-12-12T08:37:24.000Z",
+          "saved_at": "2026-12-12T08:40:10.412Z",
+          "content_verified_at": "2026-12-12T08:40:10.412Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

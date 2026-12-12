@@ -87,6 +87,21 @@ class ProfileFetchFlowTests(unittest.TestCase):
             result = asyncio.run(fetch_artist.fetch_x_profile("example_user"))
             self.assertEqual(result["bio"], bio)
 
+    def test_verified_fx_profile_keeps_numeric_user_id(self):
+        self.fx_probe.return_value = {"status": "active", "bio": "", "source": "fxtwitter", "user_id": "1234567890", "username": "example_user"}
+        result = asyncio.run(fetch_artist.fetch_x_profile("example_user"))
+        self.assertEqual(result["user_id"], "1234567890")
+        artist = {"x_account": "example_user"}
+        self.assertTrue(fetch_artist.update_artist_from_profile(artist, result))
+        self.assertEqual(artist["x_user_id"], "1234567890")
+        kept = {"x_account": "example_user", "x_user_id": "999"}
+        fetch_artist.update_artist_from_profile(kept, result)
+        self.assertEqual(kept["x_user_id"], "999", "a stored ID is never replaced")
+        for unverified in [{"display_name": "x", "source": "syndication"}, {"display_name": "x", "user_id": "12a", "source": "fxtwitter"}]:
+            other = {"x_account": "example_user"}
+            fetch_artist.update_artist_from_profile(other, unverified)
+            self.assertNotIn("x_user_id", other)
+
     def test_known_identity_failure_never_uses_unverified_fallback(self):
         with patch.object(fetch_artist, "fetch_x_profile_syndication", new=AsyncMock()) as fallback:
             self.assertIsNone(asyncio.run(fetch_artist.fetch_x_profile("example_user", "123")))

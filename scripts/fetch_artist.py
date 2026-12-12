@@ -189,7 +189,9 @@ def extract_profile_from_html(raw: bytes, username: str) -> dict | None:
 async def fetch_x_profile(username: str, user_id: str = "") -> dict | None:
     evidence = await asyncio.to_thread(probe_profile, username, user_id) if user_id else await asyncio.to_thread(probe_profile, username)
     if evidence["status"] == "active" and any(key in evidence for key in ("bio", "display_name", "avatar_url")):
-        return {key: evidence[key] for key in ("bio", "display_name", "avatar_url", "source") if key in evidence}
+        # Keep FxTwitter's verified numeric ID: without it a later deletion or
+        # rename can never be told apart, and the account stays undecidable.
+        return {key: evidence[key] for key in ("bio", "display_name", "avatar_url", "source", "user_id") if key in evidence}
     if user_id:
         return None  # Do not copy another account's profile from a reused handle.
     profile = await fetch_x_profile_syndication(username)
@@ -286,6 +288,10 @@ def update_artist_from_profile(artist: dict, profile: dict | None) -> bool:
         artist["x_bio"] = bio
         artist["x_bio_fetched_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
         artist["x_bio_source"] = profile.get("source", "unknown")
+    user_id = profile.get("user_id")
+    if not artist.get("x_user_id") and isinstance(user_id, str) and user_id.isascii() and user_id.isdigit():
+        # Only fill a missing ID. A stored ID is never replaced from a handle.
+        artist["x_user_id"] = user_id
     artist["profile_fetched_at"] = dt.date.today().isoformat()
     artist["fetch_status"] = "done"
     artist["profile_source"] = profile.get("source", "unknown")

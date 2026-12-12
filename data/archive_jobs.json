@@ -2797,30 +2797,6 @@
       "last_error": "登録の削除・対象変更・保存済みへの変更を確認したため送信を中止しました"
     },
     {
-      "job_id": "48bafd1e-afa7-4400-80b9-e94e2b0e8f91",
-      "kind": "profile",
-      "artist_id": "xpost2125897038982418500",
-      "registered_handle": "magical1682",
-      "target_kind": "replies",
-      "expected_x_user_id": "3257927335",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-11-26T21:10:41.996Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1797067270921,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:21:10.921Z",
-      "last_error": "",
-      "identity": {
-        "id": "3257927335",
-        "handle": "magical1682",
-        "name": "まじかる☆",
-        "bio": "ラーメンとおもちゃ、時々ゲーム\n80年代の少年マンガ大好きです"
-      },
-      "target_url": "https://x.com/magical1682/with_replies",
-      "event_key": "first:3257927335:replies"
-    },
-    {
       "job_id": "fd4db0a1-fa8c-4519-ab77-e849fb6e1f5f",
       "kind": "profile",
       "artist_id": "xpost2125875481837007107",
@@ -13837,6 +13813,33 @@
       "submission_started_at": "2026-12-12T09:13:17.718Z",
       "operation_id": "d63d67a0-613d-427d-94c6-ee955f740646",
       "lease_expires_at": 1797068597718
+    },
+    {
+      "job_id": "48bafd1e-afa7-4400-80b9-e94e2b0e8f91",
+      "kind": "profile",
+      "artist_id": "xpost2125897038982418500",
+      "registered_handle": "magical1682",
+      "target_kind": "replies",
+      "expected_x_user_id": "3257927335",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-11-26T21:10:41.996Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1797067270921,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-12T09:21:10.921Z",
+      "last_error": "",
+      "identity": {
+        "id": "3257927335",
+        "handle": "magical1682",
+        "name": "まじかる☆",
+        "bio": "ラーメンとおもちゃ、時々ゲーム\n80年代の少年マンガ大好きです"
+      },
+      "target_url": "https://x.com/magical1682/with_replies",
+      "event_key": "first:3257927335:replies",
+      "submission_started_at": "2026-12-12T09:22:11.354Z",
+      "operation_id": "2209a386-66c5-4c09-a168-27349418e482",
+      "lease_expires_at": 1797069131354
     }
   ],
   "reservations": [
@@ -14043,6 +14046,11 @@
     {
       "job_id": "a19611d1-088b-417f-bcfe-816ff9cdd6e9",
       "at": 1797066797718,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "48bafd1e-afa7-4400-80b9-e94e2b0e8f91",
+      "at": 1797067331354,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

@@ -2647,15 +2647,23 @@
       "kind": "profile",
       "artist_id": "mwue8yivfoj8",
       "registered_handle": "Frogg45045954",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "1343932782376931330",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 0,
-      "next_attempt_at": 1796912016890,
+      "next_attempt_at": 1797069167189,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-10T14:12:36.890Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-12T09:52:47.189Z",
+      "last_error": "",
+      "identity": {
+        "id": "1343932782376931330",
+        "handle": "Frogg45045954",
+        "name": "Frogg",
+        "bio": ""
+      },
+      "target_url": "https://x.com/Frogg45045954",
+      "event_key": "first:1343932782376931330:profile"
     },
     {
       "job_id": "bec35b23-dfae-4270-b9e0-a05f02e5c71b",

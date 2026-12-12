@@ -26994,6 +26994,27 @@
           ],
           "posts_verification": "confirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/1IIub",
+          "target_url": "https://x.com/yoshi_zep/with_replies",
+          "requested_target_url": "https://x.com/yoshi_zep/with_replies",
+          "status": "done",
+          "job_id": "69e3d5f1-d25f-41ea-ac19-de419c785a4e",
+          "event_key": "first:3310183410:replies",
+          "x_user_id": "3310183410",
+          "requested_at": "2026-12-12T10:14:47.122Z",
+          "captured_at": "2026-12-12T10:15:02.000Z",
+          "saved_at": "2026-12-12T10:17:46.098Z",
+          "content_verified_at": "2026-12-12T10:17:46.098Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",

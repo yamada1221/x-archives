@@ -148,13 +148,26 @@
     if (job.expected_x_user_id && a.x_user_id) return a.x_user_id === job.expected_x_user_id;
     return a.x_account.toLowerCase() === job.registered_handle.toLowerCase();
   }
+  const PROTECTED_PROFILE = '非公開アカウントのため保存を待機しています';
   function classifyProfile(payload, status, username, id = '') {
     if (status !== 200 || payload?.code !== 200 || payload.reason || !payload.user) throw Error('プロフィール取得は判定不能です');
     const u = payload.user;
     if (typeof u.id !== 'string' || !/^\d+$/.test(u.id) || !handle(u.screen_name)) throw Error('プロフィールの数値IDを確認できません');
     if (id ? id !== u.id : u.screen_name.toLowerCase() !== username.toLowerCase()) throw Error('アカウントの数値ID・ユーザー名が一致しません');
-    if (u.protected === true) throw Error('非公開アカウントのため保存を待機しています');
+    if (u.protected === true) throw Error(PROTECTED_PROFILE);
     return { id: u.id, handle: u.screen_name, name: typeof u.name === 'string' ? u.name : '', bio: typeof u.description === 'string' ? u.description : null };
+  }
+  // Look an account up by its numeric ID first. Retry by handle only when the
+  // ID lookup was inconclusive: a protected result is the account's real state,
+  // and FxTwitter's handle lookup can fail while the ID lookup still works, so
+  // a failing retry must not replace the ID lookup's own reason.
+  async function lookupProfile(fetchOne, handle, id = '') {
+    if (!id) return fetchOne(handle);
+    try { return await fetchOne('id:' + id); }
+    catch (error) {
+      if (error?.message === PROTECTED_PROFILE) throw error;
+      try { return await fetchOne(handle); } catch (_) { throw error; }
+    }
   }
   function validateArtists(doc) {
     if (!doc || !Array.isArray(doc.artists)) throw Error('アカウント一覧の形式が正しくありません');
@@ -244,6 +257,6 @@
   }
   const api = { MINUTE, HOUR, DAY, DEFAULT_PROVIDER, ARCHIVE_HOSTS, ADAPTERS, ADAPTER_VERSION, provider, adapterVersion, providerLabel, homeURL, origins,
     LABELS, TERMINAL, UNKNOWN_RECEIPT_ERRORS, attention, requeueable, jobLabel, submissionHold, norm, handle, config, scope, profileURL, targetURL, submittedTarget, targetCovers, repliesTagged, searchTarget, resultURL, resultProvider, processingURL, receiptTransition,
-    dailyLimit, eligible, completed, sameAccount, suspendedUnsaved, unreachable, classifyProfile, validateArtists, ledger, verify, applyResult };
+    dailyLimit, eligible, completed, sameAccount, suspendedUnsaved, unreachable, classifyProfile, lookupProfile, validateArtists, ledger, verify, applyResult };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.AutoArchiveCore = api;
 })(globalThis);

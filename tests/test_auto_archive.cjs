@@ -432,6 +432,19 @@ test('a new tagged record queues both independent profile and replies jobs witho
   assert.equal(C.completed({x_account:'Example',archives:[{status:'done',target_url:'https://x.com/Example/with_replies'}]}),false);
   assert.equal(C.completed({x_account:'Example',archives:[{status:'done',target_url:'https://x.com/Example/with_replies'}]},'replies'),true);
 });
+test('a protected result by numeric ID is kept instead of a failing handle retry',async()=>{
+  const user={id:'123',screen_name:'Example',name:'E',description:''};
+  const ok=target=>C.classifyProfile({code:200,message:'OK',user:{...user}},200,'Example','123');
+  const notFound=()=>C.classifyProfile({code:404,message:'User not found'},404,'Example','123');
+  const prot=()=>C.classifyProfile({code:200,message:'OK',user:{...user,protected:true}},200,'Example','123');
+  const calls=[];const by=map=>async t=>{calls.push(t);return (t.startsWith('id:')?map.id:map.handle)();};
+  await assert.rejects(C.lookupProfile(by({id:prot,handle:notFound}),'Example','123'),/非公開アカウント/);
+  assert.deepEqual(calls,['id:123'],'a protected result is not retried by handle');
+  calls.length=0;await assert.rejects(C.lookupProfile(by({id:notFound,handle:notFound}),'Example','123'),/判定不能/);
+  assert.deepEqual(calls,['id:123','Example']);
+  assert.equal((await C.lookupProfile(by({id:notFound,handle:ok}),'Example','123')).id,'123','an inconclusive ID lookup still retries by handle');
+  calls.length=0;assert.equal((await C.lookupProfile(by({id:notFound,handle:ok}),'Example','')).id,'123');assert.deepEqual(calls,['Example'],'without an ID only the handle is looked up');
+});
 test('a legacy replies capture recorded only in archive_url completes the replies target',async()=>{
   const legacy={...artist(),note:'クソリプ',archive_status:'done',archive_url:'https://archive.li/2026.09.22-060330/https://x.com/Example/with_replies',archive_target_url:'https://x.com/Example/with_replies'};
   assert.equal(C.completed(legacy,'replies'),true);

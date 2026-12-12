@@ -29328,7 +29328,34 @@
           "at": "2026-12-05T10:17:48+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=105967818; screen_name=iina_kobe"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/ppEHl",
+          "target_url": "https://x.com/iina_kobe",
+          "requested_target_url": "https://x.com/iina_kobe",
+          "status": "done",
+          "job_id": "a3804be7-5cee-4938-86ac-85ca192e9d91",
+          "event_key": "first:105967818:profile",
+          "x_user_id": "105967818",
+          "requested_at": "2026-12-12T08:25:42.446Z",
+          "captured_at": "2026-12-04T12:29:30.000Z",
+          "saved_at": "2026-12-12T08:28:40.915Z",
+          "content_verified_at": "2026-12-12T08:28:40.915Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": true
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/ppEHl",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/iina_kobe",
+      "archive_checked_at": "2026-12-12T08:28:40.915Z"
     },
     {
       "id": "mx7s7l1i5m85",

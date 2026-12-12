@@ -13999,13 +13999,13 @@
       "artist_id": "mwunc36u2wn8",
       "registered_handle": "SeishunKnight",
       "expected_x_user_id": "1184296036749070337",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-24T15:10:43.751Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797069467809,
+      "next_attempt_at": 1797069765840,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T09:57:47.809Z",
+      "updated_at": "2026-12-12T10:01:45.840Z",
       "last_error": "",
       "identity": {
         "id": "1184296036749070337",
@@ -14017,7 +14017,8 @@
       "event_key": "first:1184296036749070337:profile",
       "submission_started_at": "2026-12-12T09:59:47.280Z",
       "operation_id": "9a4740f3-d6e7-49ba-a387-8a3c6829489f",
-      "lease_expires_at": 1797071387280
+      "lease_expires_at": 1797071387280,
+      "receipt_checks": 1
     }
   ],
   "reservations": [

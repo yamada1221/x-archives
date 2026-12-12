@@ -13669,13 +13669,13 @@
       "registered_handle": "reserve_sp",
       "target_kind": "replies",
       "expected_x_user_id": "1598156319818944512",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-03T09:10:46.301Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797064183380,
+      "next_attempt_at": 1797064421488,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T08:29:43.380Z",
+      "updated_at": "2026-12-12T08:32:41.488Z",
       "last_error": "",
       "preflight_failures": 1,
       "resume_state": "queued",
@@ -13689,7 +13689,8 @@
       "event_key": "first:1598156319818944512:replies",
       "submission_started_at": "2026-12-12T08:30:42.345Z",
       "operation_id": "6447fd30-0376-4094-bffb-2462e4940874",
-      "lease_expires_at": 1797066042345
+      "lease_expires_at": 1797066042345,
+      "receipt": "https://archive.li/IfkUa"
     }
   ],
   "reservations": [

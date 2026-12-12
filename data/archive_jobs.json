@@ -13725,14 +13725,14 @@
       "registered_handle": "hpe0hbuh7z17382",
       "target_kind": "replies",
       "expected_x_user_id": "1897703068265046016",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-11-22T09:10:42.307Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797065597001,
+      "next_attempt_at": 1797066075703,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T08:53:17.001Z",
-      "last_error": "",
+      "updated_at": "2026-12-12T08:56:15.703Z",
+      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
       "identity": {
         "id": "1897703068265046016",
         "handle": "hpE0HbUh7Z17382",
@@ -13743,7 +13743,8 @@
       "event_key": "first:1897703068265046016:replies",
       "submission_started_at": "2026-12-12T08:54:17.119Z",
       "operation_id": "5afbf4fc-ce69-48ea-83dc-4bc1be9fa1fa",
-      "lease_expires_at": 1797067457119
+      "lease_expires_at": 1797067457119,
+      "access_wait": "human"
     }
   ],
   "reservations": [

@@ -13544,13 +13544,13 @@
       "artist_id": "mwuab3rwm1yn",
       "registered_handle": "96_ameyalaly",
       "expected_x_user_id": "1706275338366701568",
-      "state": "needs_review",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-11-24T07:49:27.383Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797058125585,
+      "next_attempt_at": 1797063170785,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-12T06:49:46.094Z",
+      "updated_at": "2026-12-12T08:12:50.785Z",
       "last_error": "受付URLを確認できません。保存先の画面で確認してください",
       "identity": {
         "id": "1706275338366701568",
@@ -13563,9 +13563,10 @@
       "submission_started_at": "2026-12-11T17:07:37.685Z",
       "operation_id": "bc5b8af8-a321-4062-ba44-c78f000b78ce",
       "lease_expires_at": 1797010657685,
-      "receipt_recovery_required": true,
       "receipt_checks": 3,
-      "receipt_recovery_started_at": "2026-12-12T06:44:44.817Z"
+      "receipt_recovery_started_at": "2026-12-12T08:12:50.785Z",
+      "receipt": "https://archive.li/kU6I7",
+      "verification_checks": 0
     }
   ],
   "reservations": [

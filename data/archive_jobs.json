@@ -14166,6 +14166,20 @@
         "archived_user_id": "1441547267672920066",
         "reused_existing": true
       }
+    },
+    {
+      "job_id": "c6e42490-4490-4464-98f3-a472e9d40770",
+      "kind": "profile",
+      "artist_id": "mxlcdq5yh3v2",
+      "registered_handle": "tonguetied16",
+      "expected_x_user_id": "971200098",
+      "state": "queued",
+      "provider": "archive.today",
+      "created_at": "2026-12-13T09:11:01.706Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1797153061706,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-13T09:11:01.706Z"
     }
   ],
   "reservations": [

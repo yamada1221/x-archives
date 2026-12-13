@@ -14177,10 +14177,10 @@
       "provider": "archive.today",
       "created_at": "2026-12-13T09:11:01.706Z",
       "attempt_count": 0,
-      "next_attempt_at": 1797153236092,
+      "next_attempt_at": 1797153416667,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-13T09:13:55.092Z",
-      "last_error": "保存依頼の間隔を空けて待機しています"
+      "updated_at": "2026-12-13T09:15:56.667Z",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
     },
     {
       "job_id": "8e87ed62-0997-4e45-9679-9e2951a9603b",

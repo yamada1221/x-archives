@@ -9380,10 +9380,10 @@
       "provider": "archive.today",
       "created_at": "2026-12-07T21:10:57.001Z",
       "attempt_count": 0,
-      "next_attempt_at": 1797173453363,
+      "next_attempt_at": 1797173938608,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-13T14:57:54.035Z",
-      "last_error": "プロフィール取得は判定不能です",
+      "updated_at": "2026-12-13T14:57:58.608Z",
+      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
       "preflight_failures": 3,
       "resume_state": "queued"
     },

@@ -30837,7 +30837,7 @@
     },
     {
       "id": "mxlcdq5yh3v2",
-      "name": "tonguetied16",
+      "name": "りい@男の娘",
       "x_account": "tonguetied16",
       "threads_account": "",
       "threads_share_url": "",
@@ -30849,9 +30849,30 @@
       "added_at": "2026-12-13",
       "fetch_status": "done",
       "threads_fetch_status": "none",
-      "avatar_url": "https://unavatar.io/x/tonguetied16?fallback=false",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2131534863337746432/c-cFNkFz_normal.jpg",
       "profile_fetched_at": "2026-12-13",
-      "profile_source": "unavatar"
+      "profile_source": "fxtwitter",
+      "x_bio": "164cm 44kg 19cm\n男の娘です。おっきいのついてます。",
+      "x_bio_fetched_at": "2026-12-13T04:27:07.810086+00:00",
+      "x_bio_source": "fxtwitter",
+      "x_user_id": "971200098",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-13T04:27:07+00:00",
+        "x_account": "tonguetied16",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=tonguetied16",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/tonguetied16",
+          "error": "HTTPError 403"
+        }
+      }
     }
   ],
   "monitoring_summary": {

@@ -30876,7 +30876,7 @@
     },
     {
       "id": "mxlcug9k0xor",
-      "name": "f_for_franco",
+      "name": "ジェイ",
       "x_account": "f_for_franco",
       "threads_account": "",
       "threads_share_url": "",
@@ -30888,9 +30888,62 @@
       "added_at": "2026-12-13",
       "fetch_status": "done",
       "threads_fetch_status": "none",
-      "avatar_url": "https://unavatar.io/x/f_for_franco?fallback=false",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_normal.jpg",
       "profile_fetched_at": "2026-12-13",
-      "profile_source": "unavatar"
+      "profile_source": "fxtwitter",
+      "x_bio": "187cm 79kg 19cm\nノンケからゲイにさせられました",
+      "x_bio_fetched_at": "2026-12-13T04:40:11.282634+00:00",
+      "x_bio_source": "fxtwitter",
+      "x_user_id": "941309214",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-13T04:40:11+00:00",
+        "x_account": "f_for_franco",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=f_for_franco",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/f_for_franco",
+          "http_status": 200,
+          "content_type": "text/html; charset=UTF-8",
+          "final_url": "https://x.com/f_for_franco",
+          "bytes": 162434,
+          "contains_username": true,
+          "screen_name_marker": false,
+          "profile_image_url_count": 10,
+          "profile_image_candidates": [
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_mini.jpg",
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_normal.jpg",
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_bigger.jpg",
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_x96.jpg",
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_reasonably_small.jpg",
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_200x200.jpg",
+            "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_400x400.jpg",
+            "https://pbs.twimg.com/profile_images/2131534863337746432/c-cFNkFz_normal.jpg",
+            "https://pbs.twimg.com/profile_images/2131534863337746432/c-cFNkFz_mini.jpg",
+            "https://pbs.twimg.com/profile_images/2131534863337746432/c-cFNkFz_bigger.jpg"
+          ],
+          "meta_keys": [
+            "og:image",
+            "og:title",
+            "twitter:image",
+            "twitter:title"
+          ],
+          "og_title_present": true,
+          "og_image_present": true,
+          "twitter_title_present": true,
+          "twitter_image_present": true,
+          "og_title": "Xユーザーのジェイ（@f_for_franco）さん",
+          "og_image": "https://pbs.twimg.com/profile_images/2130496806589247488/xJFjoXiI_400x400.jpg",
+          "twitter_title": "Xユーザーのジェイ（@f_for_franco）さん",
+          "twitter_image": "https://pbs.twimg.com/profile_banners/941309214/1796785050"
+        }
+      }
     }
   ],
   "monitoring_summary": {

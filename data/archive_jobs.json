@@ -14156,14 +14156,22 @@
       "artist_id": "mxlcdq5yh3v2",
       "registered_handle": "tonguetied16",
       "expected_x_user_id": "971200098",
-      "state": "queued",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-13T09:11:01.706Z",
       "attempt_count": 0,
-      "next_attempt_at": 1797153416667,
+      "next_attempt_at": 1797431936721,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-13T09:15:56.667Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-16T14:38:56.721Z",
+      "last_error": "",
+      "identity": {
+        "id": "971200098",
+        "handle": "tonguetied16",
+        "name": "りい@男の娘",
+        "bio": "164cm 44kg 20cm\n男の娘です。おっきいのついてます。\n\nサブ垢→ @kila_cyaan"
+      },
+      "target_url": "https://x.com/tonguetied16",
+      "event_key": "first:971200098:profile"
     },
     {
       "job_id": "8e87ed62-0997-4e45-9679-9e2951a9603b",

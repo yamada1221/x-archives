@@ -30921,7 +30921,34 @@
           "at": "2026-12-13T19:16:28+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=971200098; screen_name=tonguetied16"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/vXDbM",
+          "target_url": "https://x.com/tonguetied16",
+          "requested_target_url": "https://x.com/tonguetied16",
+          "status": "done",
+          "job_id": "c6e42490-4490-4464-98f3-a472e9d40770",
+          "event_key": "first:971200098:profile",
+          "x_user_id": "971200098",
+          "requested_at": "2026-12-16T14:39:55.531Z",
+          "captured_at": "2026-12-16T14:40:33.000Z",
+          "saved_at": "2026-12-16T14:43:54.546Z",
+          "content_verified_at": "2026-12-16T14:43:54.546Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/vXDbM",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/tonguetied16",
+      "archive_checked_at": "2026-12-16T14:43:54.546Z"
     },
     {
       "id": "mxlcug9k0xor",

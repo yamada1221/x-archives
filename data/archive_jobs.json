@@ -14245,13 +14245,13 @@
       "artist_id": "mxlcdq5yh3v2",
       "registered_handle": "tonguetied16",
       "expected_x_user_id": "971200098",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-13T09:11:01.706Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797431936721,
+      "next_attempt_at": 1797432174368,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-16T14:38:56.721Z",
+      "updated_at": "2026-12-16T14:41:54.368Z",
       "last_error": "",
       "identity": {
         "id": "971200098",
@@ -14263,7 +14263,8 @@
       "event_key": "first:971200098:profile",
       "submission_started_at": "2026-12-16T14:39:55.531Z",
       "operation_id": "d034392b-19ac-491e-87be-fbe2e67e6f1f",
-      "lease_expires_at": 1797433795531
+      "lease_expires_at": 1797433795531,
+      "receipt": "https://archive.li/wip/vXDbM"
     }
   ],
   "reservations": [

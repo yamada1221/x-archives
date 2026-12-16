@@ -30010,7 +30010,34 @@
           "at": "2026-12-05T10:17:48+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2093645694523559936; screen_name=tandmbizmain"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/ZdGro",
+          "target_url": "https://x.com/tandmbiznouse",
+          "requested_target_url": "https://x.com/tandmbiznouse",
+          "status": "done",
+          "job_id": "2daaf645-2051-4ca7-9c5d-04ecbe45fc4d",
+          "event_key": "first:2093645694523559936:profile",
+          "x_user_id": "2093645694523559936",
+          "requested_at": "2026-12-16T14:31:55.966Z",
+          "captured_at": "2026-12-16T14:32:18.000Z",
+          "saved_at": "2026-12-16T14:34:54.417Z",
+          "content_verified_at": "2026-12-16T14:34:54.417Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/ZdGro",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/tandmbiznouse",
+      "archive_checked_at": "2026-12-16T14:34:54.417Z"
     },
     {
       "id": "mxaco3w5vkec",

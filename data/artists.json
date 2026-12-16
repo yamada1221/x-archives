@@ -30987,7 +30987,34 @@
           "at": "2026-12-13T19:16:28+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=941309214; screen_name=f_for_franco"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/w26i8",
+          "target_url": "https://x.com/f_for_franco",
+          "requested_target_url": "https://x.com/f_for_franco",
+          "status": "done",
+          "job_id": "8e87ed62-0997-4e45-9679-9e2951a9603b",
+          "event_key": "first:941309214:profile",
+          "x_user_id": "941309214",
+          "requested_at": "2026-12-13T09:12:56.062Z",
+          "captured_at": "2026-12-16T13:05:51.000Z",
+          "saved_at": "2026-12-16T14:30:09.424Z",
+          "content_verified_at": "2026-12-16T14:30:09.424Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/w26i8",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/f_for_franco",
+      "archive_checked_at": "2026-12-16T14:30:09.424Z"
     }
   ],
   "monitoring_summary": {

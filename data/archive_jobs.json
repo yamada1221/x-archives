@@ -14214,13 +14214,13 @@
       "artist_id": "mxa8e274drm2",
       "registered_handle": "tandmbizmain",
       "expected_x_user_id": "2093645694523559936",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-05T15:10:50.555Z",
       "attempt_count": 1,
       "next_attempt_at": 1797431694350,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-16T14:33:54.350Z",
+      "updated_at": "2026-12-16T14:34:54.417Z",
       "last_error": "",
       "preflight_failures": 3,
       "resume_state": "queued",
@@ -14235,7 +14235,24 @@
       "submission_started_at": "2026-12-16T14:31:55.966Z",
       "operation_id": "bd4d59a5-d4b6-48ca-8303-e910c9561dc9",
       "lease_expires_at": 1797433315966,
-      "receipt": "https://archive.li/wip/ZdGro"
+      "receipt": "https://archive.li/ZdGro",
+      "receipt_history": [
+        "https://archive.li/wip/ZdGro"
+      ],
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-16T14:32:18.000Z",
+        "verified_at": "2026-12-16T14:34:54.417Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/tandmbiznouse",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

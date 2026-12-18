@@ -14289,10 +14289,10 @@
       "artist_id": "mxssuzh1gch5",
       "registered_handle": "OHfexh24Yy94125",
       "expected_x_user_id": "1851495823991062530",
-      "state": "opening",
+      "state": "submitting",
       "provider": "archive.today",
       "created_at": "2026-12-18T15:11:02.429Z",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "next_attempt_at": 1797606664063,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-18T15:11:04.063Z",
@@ -14304,18 +14304,16 @@
       },
       "target_url": "https://x.com/OHfexh24Yy94125",
       "event_key": "first:1851495823991062530:profile",
-      "last_error": ""
+      "last_error": "",
+      "submission_started_at": "2026-12-18T15:11:56.309Z",
+      "operation_id": "879d7aaf-2ffb-4bd0-a39e-438c50ea7043",
+      "lease_expires_at": 1797608516309
     }
   ],
   "reservations": [
     {
-      "job_id": "2daaf645-2051-4ca7-9c5d-04ecbe45fc4d",
-      "at": 1797431515966,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
-    {
-      "job_id": "c6e42490-4490-4464-98f3-a472e9d40770",
-      "at": 1797431995531,
+      "job_id": "26f42c8b-9286-4c55-98a4-5e8931a0d077",
+      "at": 1797606716309,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

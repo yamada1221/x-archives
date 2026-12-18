@@ -31075,6 +31075,21 @@
       "archive_provider": "archive.today",
       "archive_target_url": "https://x.com/f_for_franco",
       "archive_checked_at": "2026-12-16T14:30:09.424Z"
+    },
+    {
+      "id": "mxssuzh1gch5",
+      "name": "OHfexh24Yy94125",
+      "x_account": "OHfexh24Yy94125",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-18",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

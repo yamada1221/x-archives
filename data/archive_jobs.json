@@ -14385,13 +14385,13 @@
       "artist_id": "mxx3bq9cal0n",
       "registered_handle": "_saya_523",
       "expected_x_user_id": "3225240530",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-21T15:11:02.428Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797866454121,
+      "next_attempt_at": 1797866514510,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-21T15:19:54.121Z",
+      "updated_at": "2026-12-21T15:22:54.114Z",
       "identity": {
         "id": "3225240530",
         "handle": "_saya_523",
@@ -14404,7 +14404,21 @@
       "submission_started_at": "2026-12-21T15:11:55.898Z",
       "operation_id": "11c14a02-f9a3-4b79-9952-9c385500cdf7",
       "lease_expires_at": 1797867715898,
-      "receipt": "https://archive.li/UHXqC"
+      "receipt": "https://archive.li/UHXqC",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-21T15:18:15.000Z",
+        "verified_at": "2026-12-21T15:22:54.114Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/_saya_523",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

@@ -14378,6 +14378,29 @@
         "archived_user_id": "1087651359552200704",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "3ae7cf3b-883f-4b5e-a84c-7895c83fe332",
+      "kind": "profile",
+      "artist_id": "mxx3bq9cal0n",
+      "registered_handle": "_saya_523",
+      "expected_x_user_id": "3225240530",
+      "state": "opening",
+      "provider": "archive.today",
+      "created_at": "2026-12-21T15:11:02.428Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1797865864781,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-21T15:11:04.781Z",
+      "identity": {
+        "id": "3225240530",
+        "handle": "_saya_523",
+        "name": "紗彩",
+        "bio": "学生起業 ｜25歳｜会社経営｜美容・仕事・猫｜ YouTube https://youtube.com/@saya__523?si=osBDgErYzZh3eOSW\nMy shop⬇️\nhttps://hanakanzashi.shop"
+      },
+      "target_url": "https://x.com/_saya_523",
+      "event_key": "first:3225240530:profile",
+      "last_error": ""
     }
   ],
   "reservations": [

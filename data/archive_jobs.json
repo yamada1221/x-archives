@@ -14385,13 +14385,13 @@
       "artist_id": "mxx3bq9cal0n",
       "registered_handle": "_saya_523",
       "expected_x_user_id": "3225240530",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-12-21T15:11:02.428Z",
       "attempt_count": 1,
-      "next_attempt_at": 1797865864781,
+      "next_attempt_at": 1797866334445,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-21T15:11:04.781Z",
+      "updated_at": "2026-12-21T15:13:54.445Z",
       "identity": {
         "id": "3225240530",
         "handle": "_saya_523",
@@ -14400,10 +14400,11 @@
       },
       "target_url": "https://x.com/_saya_523",
       "event_key": "first:3225240530:profile",
-      "last_error": "",
+      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
       "submission_started_at": "2026-12-21T15:11:55.898Z",
       "operation_id": "11c14a02-f9a3-4b79-9952-9c385500cdf7",
-      "lease_expires_at": 1797867715898
+      "lease_expires_at": 1797867715898,
+      "access_wait": "human"
     }
   ],
   "reservations": [

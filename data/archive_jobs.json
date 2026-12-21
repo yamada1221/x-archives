@@ -14385,10 +14385,10 @@
       "artist_id": "mxx3bq9cal0n",
       "registered_handle": "_saya_523",
       "expected_x_user_id": "3225240530",
-      "state": "opening",
+      "state": "submitting",
       "provider": "archive.today",
       "created_at": "2026-12-21T15:11:02.428Z",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "next_attempt_at": 1797865864781,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-21T15:11:04.781Z",
@@ -14400,13 +14400,16 @@
       },
       "target_url": "https://x.com/_saya_523",
       "event_key": "first:3225240530:profile",
-      "last_error": ""
+      "last_error": "",
+      "submission_started_at": "2026-12-21T15:11:55.898Z",
+      "operation_id": "11c14a02-f9a3-4b79-9952-9c385500cdf7",
+      "lease_expires_at": 1797867715898
     }
   ],
   "reservations": [
     {
-      "job_id": "1f16da38-ca39-44c1-a4ba-d9749da4f94a",
-      "at": 1797696896552,
+      "job_id": "3ae7cf3b-883f-4b5e-a84c-7895c83fe332",
+      "at": 1797865915898,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

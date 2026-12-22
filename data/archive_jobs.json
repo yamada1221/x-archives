@@ -14441,10 +14441,10 @@
       "artist_id": "mxy7j1tiq0fv",
       "registered_handle": "BananaMetal",
       "expected_x_user_id": "2611950198",
-      "state": "opening",
+      "state": "submitting",
       "provider": "archive.today",
       "created_at": "2026-12-22T09:11:02.594Z",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "next_attempt_at": 1797930664232,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-22T09:11:04.232Z",
@@ -14456,13 +14456,21 @@
       },
       "target_url": "https://x.com/BananaMetal",
       "event_key": "first:2611950198:profile",
-      "last_error": ""
+      "last_error": "",
+      "submission_started_at": "2026-12-22T09:13:56.445Z",
+      "operation_id": "5e814f02-e8fb-44cb-b419-7c267f94a7f7",
+      "lease_expires_at": 1797932636445
     }
   ],
   "reservations": [
     {
       "job_id": "3ae7cf3b-883f-4b5e-a84c-7895c83fe332",
       "at": 1797865915898,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "435187fe-a4bd-4b14-bff1-a9da6989f530",
+      "at": 1797930836445,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

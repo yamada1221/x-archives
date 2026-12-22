@@ -14419,6 +14419,21 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
+      "kind": "profile",
+      "artist_id": "mxy7j1tiq0fv",
+      "registered_handle": "BananaMetal",
+      "target_kind": "replies",
+      "expected_x_user_id": "2611950198",
+      "state": "queued",
+      "provider": "archive.today",
+      "created_at": "2026-12-22T09:11:02.594Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1797930662594,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-22T09:11:02.594Z"
     }
   ],
   "reservations": [

@@ -31466,6 +31466,28 @@
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2611950198; screen_name=BananaMetal"
         }
       ]
+    },
+    {
+      "id": "mxynzuqu9fmo",
+      "name": "pikasdemelfc",
+      "x_account": "pikasdemelfc",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "本物？",
+      "tracking_mode": "monitor_only",
+      "works": [
+        {
+          "url": "https://x.com/pikasdemelfc/status/2135322304691523904",
+          "type": "x_post",
+          "memo": "",
+          "saved_at": "2026-12-22"
+        }
+      ],
+      "threads_posts": [],
+      "added_at": "2026-12-22",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

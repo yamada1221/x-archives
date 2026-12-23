@@ -31556,6 +31556,21 @@
           "error": "HTTPError 403"
         }
       }
+    },
+    {
+      "id": "my01wf2wgxwm",
+      "name": "Hugo_Payne",
+      "x_account": "Hugo_Payne",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-23",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

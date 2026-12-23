@@ -14533,13 +14533,13 @@
       "artist_id": "my01wf2wgxwm",
       "registered_handle": "Hugo_Payne",
       "expected_x_user_id": "588424010",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-23T15:11:01.913Z",
       "attempt_count": 1,
       "next_attempt_at": 1798042014466,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-23T16:05:54.466Z",
+      "updated_at": "2026-12-23T16:07:54.058Z",
       "identity": {
         "id": "588424010",
         "handle": "Hugo_Payne",
@@ -14552,7 +14552,21 @@
       "submission_started_at": "2026-12-23T15:11:56.322Z",
       "operation_id": "560884b5-de2f-46a7-ba73-52f867b01c5d",
       "lease_expires_at": 1798040516322,
-      "receipt": "https://archive.li/7lBrf"
+      "receipt": "https://archive.li/7lBrf",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-23T16:02:48.000Z",
+        "verified_at": "2026-12-23T16:07:54.058Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/hugo_payne",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

@@ -14533,13 +14533,13 @@
       "artist_id": "my01wf2wgxwm",
       "registered_handle": "Hugo_Payne",
       "expected_x_user_id": "588424010",
-      "state": "submitting",
+      "state": "submission_unknown",
       "provider": "archive.today",
       "created_at": "2026-12-23T15:11:01.913Z",
       "attempt_count": 1,
-      "next_attempt_at": 1798038664504,
+      "next_attempt_at": 1798039134176,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-23T15:11:04.504Z",
+      "updated_at": "2026-12-23T15:13:54.176Z",
       "identity": {
         "id": "588424010",
         "handle": "Hugo_Payne",
@@ -14548,10 +14548,11 @@
       },
       "target_url": "https://x.com/Hugo_Payne",
       "event_key": "first:588424010:profile",
-      "last_error": "",
+      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
       "submission_started_at": "2026-12-23T15:11:56.322Z",
       "operation_id": "560884b5-de2f-46a7-ba73-52f867b01c5d",
-      "lease_expires_at": 1798040516322
+      "lease_expires_at": 1798040516322,
+      "access_wait": "human"
     }
   ],
   "reservations": [

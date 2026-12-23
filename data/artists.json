@@ -31486,6 +31486,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/6Lo5S",
+          "target_url": "https://x.com/bananametal/with_replies",
+          "requested_target_url": "https://x.com/BananaMetal/with_replies",
+          "status": "done",
+          "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
+          "event_key": "first:2611950198:replies",
+          "x_user_id": "2611950198",
+          "requested_at": "2026-12-23T06:28:56.104Z",
+          "captured_at": "2025-12-17T20:57:31.000Z",
+          "saved_at": "2026-12-23T06:32:54.206Z",
+          "content_verified_at": "2026-12-23T06:32:54.206Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_status": "done",

@@ -14589,10 +14589,10 @@
       "artist_id": "my0gi5s50soi",
       "registered_handle": "ZTMY46164345",
       "expected_x_user_id": "1961644755978522624",
-      "state": "opening",
+      "state": "submitting",
       "provider": "archive.today",
       "created_at": "2026-12-23T21:11:02.101Z",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "next_attempt_at": 1798060264541,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-23T21:11:04.541Z",
@@ -14604,7 +14604,10 @@
       },
       "target_url": "https://x.com/ZTMY46164345",
       "event_key": "first:1961644755978522624:profile",
-      "last_error": ""
+      "last_error": "",
+      "submission_started_at": "2026-12-23T21:11:57.400Z",
+      "operation_id": "f35f3faa-013e-4616-b4f5-46d344d60039",
+      "lease_expires_at": 1798062117400
     }
   ],
   "reservations": [
@@ -14616,6 +14619,11 @@
     {
       "job_id": "c581541d-ba81-436c-8d6f-5774d0a81690",
       "at": 1798038716322,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "32260bfc-cc66-44ef-b435-d8371ff462ad",
+      "at": 1798060317400,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

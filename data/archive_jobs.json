@@ -9363,10 +9363,10 @@
       "provider": "archive.today",
       "created_at": "2026-12-07T21:10:57.001Z",
       "attempt_count": 0,
-      "next_attempt_at": 1797950999688,
+      "next_attempt_at": 1798007396107,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-22T14:48:59.689Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています",
+      "updated_at": "2026-12-23T06:29:55.107Z",
+      "last_error": "保存依頼の間隔を空けて待機しています",
       "preflight_failures": 9,
       "resume_state": "queued"
     },

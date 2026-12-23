@@ -31643,6 +31643,21 @@
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=588424010; screen_name=Hugo_Payne"
         }
       ]
+    },
+    {
+      "id": "my0363ob8n2q",
+      "name": "eceebisus",
+      "x_account": "eceebisus",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-23",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

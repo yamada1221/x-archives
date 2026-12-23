@@ -14421,30 +14421,6 @@
       }
     },
     {
-      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
-      "kind": "profile",
-      "artist_id": "mxy7j1tiq0fv",
-      "registered_handle": "BananaMetal",
-      "target_kind": "replies",
-      "expected_x_user_id": "2611950198",
-      "state": "opening",
-      "provider": "archive.today",
-      "created_at": "2026-12-22T09:11:02.594Z",
-      "attempt_count": 0,
-      "next_attempt_at": 1798007276532,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-23T06:27:56.532Z",
-      "last_error": "",
-      "identity": {
-        "id": "2611950198",
-        "handle": "BananaMetal",
-        "name": "そんなバナナ",
-        "bio": "ぼく悪いバナナじゃないよ！\n\n※直DMは詐欺とみなしブロックします"
-      },
-      "target_url": "https://x.com/BananaMetal/with_replies",
-      "event_key": "first:2611950198:replies"
-    },
-    {
       "job_id": "435187fe-a4bd-4b14-bff1-a9da6989f530",
       "kind": "profile",
       "artist_id": "mxy7j1tiq0fv",
@@ -14484,17 +14460,44 @@
         "archived_user_id": "",
         "reused_existing": false
       }
+    },
+    {
+      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
+      "kind": "profile",
+      "artist_id": "mxy7j1tiq0fv",
+      "registered_handle": "BananaMetal",
+      "target_kind": "replies",
+      "expected_x_user_id": "2611950198",
+      "state": "submitting",
+      "provider": "archive.today",
+      "created_at": "2026-12-22T09:11:02.594Z",
+      "attempt_count": 1,
+      "next_attempt_at": 1798007276532,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-23T06:27:56.532Z",
+      "last_error": "",
+      "identity": {
+        "id": "2611950198",
+        "handle": "BananaMetal",
+        "name": "そんなバナナ",
+        "bio": "ぼく悪いバナナじゃないよ！\n\n※直DMは詐欺とみなしブロックします"
+      },
+      "target_url": "https://x.com/BananaMetal/with_replies",
+      "event_key": "first:2611950198:replies",
+      "submission_started_at": "2026-12-23T06:28:56.104Z",
+      "operation_id": "57f22c96-f8bd-4c66-aa7e-a226818e4e08",
+      "lease_expires_at": 1798009136104
     }
   ],
   "reservations": [
     {
-      "job_id": "3ae7cf3b-883f-4b5e-a84c-7895c83fe332",
-      "at": 1797865915898,
+      "job_id": "435187fe-a4bd-4b14-bff1-a9da6989f530",
+      "at": 1797930836445,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     },
     {
-      "job_id": "435187fe-a4bd-4b14-bff1-a9da6989f530",
-      "at": 1797930836445,
+      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
+      "at": 1798007336104,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

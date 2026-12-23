@@ -14468,13 +14468,13 @@
       "registered_handle": "BananaMetal",
       "target_kind": "replies",
       "expected_x_user_id": "2611950198",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-22T09:11:02.594Z",
       "attempt_count": 1,
       "next_attempt_at": 1798007514387,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-23T06:30:54.387Z",
+      "updated_at": "2026-12-23T06:32:54.206Z",
       "last_error": "",
       "identity": {
         "id": "2611950198",
@@ -14487,7 +14487,28 @@
       "submission_started_at": "2026-12-23T06:28:56.104Z",
       "operation_id": "57f22c96-f8bd-4c66-aa7e-a226818e4e08",
       "lease_expires_at": 1798009136104,
-      "receipt": "https://archive.li/6Lo5S"
+      "receipt": "https://archive.li/6Lo5S",
+      "verification": {
+        "ok": true,
+        "captured_at": "2025-12-17T20:57:31.000Z",
+        "verified_at": "2026-12-23T06:32:54.206Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/bananametal/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2001315622442221805",
+          "2001315322872344850",
+          "2001314960836796835",
+          "2001314679663030686",
+          "2001313750750736873"
+        ],
+        "archived_user_id": "2611950198",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

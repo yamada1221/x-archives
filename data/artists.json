@@ -31642,7 +31642,34 @@
           "at": "2026-12-23T11:39:21+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=588424010; screen_name=Hugo_Payne"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/7lBrf",
+          "target_url": "https://x.com/hugo_payne",
+          "requested_target_url": "https://x.com/Hugo_Payne",
+          "status": "done",
+          "job_id": "c581541d-ba81-436c-8d6f-5774d0a81690",
+          "event_key": "first:588424010:profile",
+          "x_user_id": "588424010",
+          "requested_at": "2026-12-23T15:11:56.322Z",
+          "captured_at": "2026-12-23T16:02:48.000Z",
+          "saved_at": "2026-12-23T16:07:54.058Z",
+          "content_verified_at": "2026-12-23T16:07:54.058Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/7lBrf",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/hugo_payne",
+      "archive_checked_at": "2026-12-23T16:07:54.058Z"
     },
     {
       "id": "my0363ob8n2q",

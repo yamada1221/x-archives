@@ -14530,10 +14530,10 @@
       "artist_id": "my01wf2wgxwm",
       "registered_handle": "Hugo_Payne",
       "expected_x_user_id": "588424010",
-      "state": "opening",
+      "state": "submitting",
       "provider": "archive.today",
       "created_at": "2026-12-23T15:11:01.913Z",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "next_attempt_at": 1798038664504,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-23T15:11:04.504Z",
@@ -14545,18 +14545,21 @@
       },
       "target_url": "https://x.com/Hugo_Payne",
       "event_key": "first:588424010:profile",
-      "last_error": ""
+      "last_error": "",
+      "submission_started_at": "2026-12-23T15:11:56.322Z",
+      "operation_id": "560884b5-de2f-46a7-ba73-52f867b01c5d",
+      "lease_expires_at": 1798040516322
     }
   ],
   "reservations": [
     {
-      "job_id": "435187fe-a4bd-4b14-bff1-a9da6989f530",
-      "at": 1797930836445,
+      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
+      "at": 1798007336104,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     },
     {
-      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
-      "at": 1798007336104,
+      "job_id": "c581541d-ba81-436c-8d6f-5774d0a81690",
+      "at": 1798038716322,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

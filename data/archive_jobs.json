@@ -14575,14 +14575,22 @@
       "registered_handle": "ZTMY46164345",
       "target_kind": "replies",
       "expected_x_user_id": "1961644755978522624",
-      "state": "queued",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-23T21:11:02.102Z",
       "attempt_count": 0,
-      "next_attempt_at": 1798060555564,
+      "next_attempt_at": 1798082216439,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-23T21:14:55.564Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2026-12-24T03:16:56.439Z",
+      "last_error": "",
+      "identity": {
+        "id": "1961644755978522624",
+        "handle": "ZTMY46164345",
+        "name": "サク山さん",
+        "bio": ""
+      },
+      "target_url": "https://x.com/ZTMY46164345/with_replies",
+      "event_key": "first:1961644755978522624:replies"
     },
     {
       "job_id": "32260bfc-cc66-44ef-b435-d8371ff462ad",

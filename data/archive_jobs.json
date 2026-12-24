@@ -14684,10 +14684,10 @@
       "artist_id": "my12fot0c3pp",
       "registered_handle": "juanspera3",
       "expected_x_user_id": "780995114",
-      "state": "opening",
+      "state": "submitting",
       "provider": "archive.today",
       "created_at": "2026-12-24T09:11:02.571Z",
-      "attempt_count": 0,
+      "attempt_count": 1,
       "next_attempt_at": 1798103465287,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-24T09:11:05.287Z",
@@ -14699,15 +14699,13 @@
       },
       "target_url": "https://x.com/juanspera3",
       "event_key": "first:780995114:profile",
-      "last_error": ""
+      "last_error": "",
+      "submission_started_at": "2026-12-24T09:11:55.873Z",
+      "operation_id": "ecda7788-8747-4eba-8685-9ad27ca3b4f8",
+      "lease_expires_at": 1798105315873
     }
   ],
   "reservations": [
-    {
-      "job_id": "a82ae073-0d8e-480b-a459-6e3a2e0a9eab",
-      "at": 1798007336104,
-      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
-    },
     {
       "job_id": "c581541d-ba81-436c-8d6f-5774d0a81690",
       "at": 1798038716322,
@@ -14726,6 +14724,11 @@
     {
       "job_id": "db0e8f34-1cbb-45db-8240-0dc45b362f72",
       "at": 1798082636105,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
+    },
+    {
+      "job_id": "0dcf612d-ebea-4269-8cd2-3897a4b3f64b",
+      "at": 1798103515873,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7"
     }
   ],

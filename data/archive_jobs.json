@@ -14641,13 +14641,13 @@
       "artist_id": "my0363ob8n2q",
       "registered_handle": "eceebisus",
       "expected_x_user_id": "444494386",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-23T15:11:01.914Z",
       "attempt_count": 1,
       "next_attempt_at": 1798082814107,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-24T03:25:54.107Z",
+      "updated_at": "2026-12-24T03:27:54.206Z",
       "preflight_failures": 2,
       "last_error": "",
       "resume_state": "queued",
@@ -14662,7 +14662,21 @@
       "submission_started_at": "2026-12-24T03:23:56.105Z",
       "operation_id": "ac1d15a8-b5fb-4416-8efb-94bf3047e003",
       "lease_expires_at": 1798084436105,
-      "receipt": "https://archive.li/qxs1p"
+      "receipt": "https://archive.li/qxs1p",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-24T03:24:06.000Z",
+        "verified_at": "2026-12-24T03:27:54.206Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/eceebisus",
+        "scope": [
+          "profile"
+        ],
+        "posts_verification": "unconfirmed",
+        "post_ids": [],
+        "archived_user_id": "",
+        "reused_existing": false
+      }
     }
   ],
   "reservations": [

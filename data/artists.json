@@ -31823,7 +31823,7 @@
     },
     {
       "id": "my12fot0c3pp",
-      "name": "juanspera3",
+      "name": "折原です@JP",
       "x_account": "juanspera3",
       "threads_account": "",
       "threads_share_url": "",
@@ -31833,8 +31833,15 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-24",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/2128152094620213248/jJCFngJJ_normal.jpg",
+      "x_bio": "開発者💻エンジニア",
+      "x_bio_fetched_at": "2026-12-24T04:33:03.237284+00:00",
+      "x_bio_source": "fxtwitter",
+      "x_user_id": "780995114",
+      "profile_fetched_at": "2026-12-24",
+      "profile_source": "fxtwitter"
     }
   ],
   "monitoring_summary": {

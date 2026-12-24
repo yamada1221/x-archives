@@ -14641,13 +14641,13 @@
       "artist_id": "my0363ob8n2q",
       "registered_handle": "eceebisus",
       "expected_x_user_id": "444494386",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-23T15:11:01.914Z",
       "attempt_count": 1,
-      "next_attempt_at": 1798082518815,
+      "next_attempt_at": 1798082814107,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-24T03:21:58.815Z",
+      "updated_at": "2026-12-24T03:25:54.107Z",
       "preflight_failures": 2,
       "last_error": "",
       "resume_state": "queued",
@@ -14661,7 +14661,8 @@
       "event_key": "first:444494386:profile",
       "submission_started_at": "2026-12-24T03:23:56.105Z",
       "operation_id": "ac1d15a8-b5fb-4416-8efb-94bf3047e003",
-      "lease_expires_at": 1798084436105
+      "lease_expires_at": 1798084436105,
+      "receipt": "https://archive.li/qxs1p"
     }
   ],
   "reservations": [

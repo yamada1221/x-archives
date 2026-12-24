@@ -31743,7 +31743,34 @@
           "url": "https://x.com/ZTMY46164345",
           "error": "HTTPError 403"
         }
-      }
+      },
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/GJEWb",
+          "target_url": "https://x.com/ztmy46164345",
+          "requested_target_url": "https://x.com/ZTMY46164345",
+          "status": "done",
+          "job_id": "32260bfc-cc66-44ef-b435-d8371ff462ad",
+          "event_key": "first:1961644755978522624:profile",
+          "x_user_id": "1961644755978522624",
+          "requested_at": "2026-12-23T21:11:57.400Z",
+          "captured_at": "2026-12-24T03:10:16.000Z",
+          "saved_at": "2026-12-24T03:16:01.891Z",
+          "content_verified_at": "2026-12-24T03:16:01.891Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/GJEWb",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/ztmy46164345",
+      "archive_checked_at": "2026-12-24T03:16:01.891Z"
     }
   ],
   "monitoring_summary": {

@@ -31704,7 +31704,35 @@
           "url": "https://x.com/eceebisus",
           "error": "HTTPError 403"
         }
-      }
+      },
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/qxs1p",
+          "target_url": "https://x.com/eceebisus",
+          "requested_target_url": "https://x.com/eceebisus",
+          "status": "done",
+          "job_id": "db0e8f34-1cbb-45db-8240-0dc45b362f72",
+          "event_key": "first:444494386:profile",
+          "x_user_id": "444494386",
+          "requested_at": "2026-12-24T03:23:56.105Z",
+          "captured_at": "2026-12-24T03:24:06.000Z",
+          "saved_at": "2026-12-24T03:27:54.206Z",
+          "content_verified_at": "2026-12-24T03:27:54.206Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/qxs1p",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/eceebisus",
+      "archive_checked_at": "2026-12-24T03:27:54.206Z",
+      "x_user_id": "444494386"
     },
     {
       "id": "my0gi5s50soi",

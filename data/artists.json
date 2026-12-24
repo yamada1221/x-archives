@@ -31820,6 +31820,21 @@
       "archive_provider": "archive.today",
       "archive_target_url": "https://x.com/ztmy46164345",
       "archive_checked_at": "2026-12-24T03:16:01.891Z"
+    },
+    {
+      "id": "my12fot0c3pp",
+      "name": "juanspera3",
+      "x_account": "juanspera3",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-24",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

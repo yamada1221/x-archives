@@ -31837,11 +31837,44 @@
       "threads_fetch_status": "none",
       "avatar_url": "https://pbs.twimg.com/profile_images/2128152094620213248/jJCFngJJ_normal.jpg",
       "x_bio": "開発者💻エンジニア",
-      "x_bio_fetched_at": "2026-12-24T04:33:03.237284+00:00",
+      "x_bio_fetched_at": "2026-12-24T04:33:22.999290+00:00",
       "x_bio_source": "fxtwitter",
       "x_user_id": "780995114",
       "profile_fetched_at": "2026-12-24",
-      "profile_source": "fxtwitter"
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-24T04:33:23+00:00",
+        "x_account": "juanspera3",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=juanspera3",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/juanspera3",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://x.com/juanspera3",
+          "bytes": 17122,
+          "contains_username": false,
+          "screen_name_marker": false,
+          "profile_image_url_count": 0,
+          "profile_image_candidates": [],
+          "meta_keys": [],
+          "og_title_present": false,
+          "og_image_present": false,
+          "twitter_title_present": false,
+          "twitter_image_present": false,
+          "og_title": "",
+          "og_image": "",
+          "twitter_title": "",
+          "twitter_image": ""
+        }
+      }
     }
   ],
   "monitoring_summary": {

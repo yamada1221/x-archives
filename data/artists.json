@@ -32451,6 +32451,121 @@
       "avatar_url": "https://unavatar.io/x/MARILIAstranger?fallback=false",
       "profile_fetched_at": "2026-12-24",
       "profile_source": "unavatar"
+    },
+    {
+      "id": "my13673ou6qo",
+      "name": "ちょこ",
+      "x_account": "mayahide185",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-24",
+      "fetch_status": "none",
+      "threads_fetch_status": "none",
+      "x_muted": true,
+      "x_mute_observations": {
+        "yaoroz_clean": {
+          "muted": true,
+          "observed_at": "2026-12-24T04:53:23+00:00",
+          "source": "x_muted_list"
+        }
+      }
+    },
+    {
+      "id": "my13673oudq0",
+      "name": "ハル",
+      "x_account": "jose1998mula",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-24",
+      "fetch_status": "none",
+      "threads_fetch_status": "none",
+      "x_muted": true,
+      "x_mute_observations": {
+        "yaoroz_clean": {
+          "muted": true,
+          "observed_at": "2026-12-24T04:53:23+00:00",
+          "source": "x_muted_list"
+        }
+      }
+    },
+    {
+      "id": "my13673oawmw",
+      "name": "ちょ",
+      "x_account": "duvuguper6551",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-24",
+      "fetch_status": "none",
+      "threads_fetch_status": "none",
+      "x_muted": true,
+      "x_mute_observations": {
+        "yaoroz_clean": {
+          "muted": true,
+          "observed_at": "2026-12-24T04:53:23+00:00",
+          "source": "x_muted_list"
+        }
+      }
+    },
+    {
+      "id": "my13673oip86",
+      "name": "🌿",
+      "x_account": "rioomiya_0915",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-24",
+      "fetch_status": "none",
+      "threads_fetch_status": "none",
+      "x_muted": true,
+      "x_mute_observations": {
+        "yaoroz_clean": {
+          "muted": true,
+          "observed_at": "2026-12-24T04:53:23+00:00",
+          "source": "x_muted_list"
+        }
+      }
+    },
+    {
+      "id": "my13673o5q4u",
+      "name": "ややや　沼らせ／♫",
+      "x_account": "kakeru20140203",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "スパム",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-24",
+      "fetch_status": "none",
+      "threads_fetch_status": "none",
+      "x_muted": true,
+      "x_mute_observations": {
+        "yaoroz_clean": {
+          "muted": true,
+          "observed_at": "2026-12-24T04:53:23+00:00",
+          "source": "x_muted_list"
+        }
+      }
     }
   ],
   "monitoring_summary": {

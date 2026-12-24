@@ -32464,7 +32464,7 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-24",
-      "fetch_status": "none",
+      "fetch_status": "done",
       "threads_fetch_status": "none",
       "x_muted": true,
       "x_mute_observations": {
@@ -32473,7 +32473,10 @@
           "observed_at": "2026-12-24T04:53:23+00:00",
           "source": "x_muted_list"
         }
-      }
+      },
+      "avatar_url": "https://unavatar.io/x/mayahide185?fallback=false",
+      "profile_fetched_at": "2026-12-24",
+      "profile_source": "unavatar"
     },
     {
       "id": "my13673oudq0",
@@ -32487,7 +32490,7 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-24",
-      "fetch_status": "none",
+      "fetch_status": "done",
       "threads_fetch_status": "none",
       "x_muted": true,
       "x_mute_observations": {
@@ -32496,7 +32499,10 @@
           "observed_at": "2026-12-24T04:53:23+00:00",
           "source": "x_muted_list"
         }
-      }
+      },
+      "avatar_url": "https://unavatar.io/x/jose1998mula?fallback=false",
+      "profile_fetched_at": "2026-12-24",
+      "profile_source": "unavatar"
     },
     {
       "id": "my13673oawmw",
@@ -32510,7 +32516,7 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-24",
-      "fetch_status": "none",
+      "fetch_status": "done",
       "threads_fetch_status": "none",
       "x_muted": true,
       "x_mute_observations": {
@@ -32519,7 +32525,10 @@
           "observed_at": "2026-12-24T04:53:23+00:00",
           "source": "x_muted_list"
         }
-      }
+      },
+      "avatar_url": "https://unavatar.io/x/duvuguper6551?fallback=false",
+      "profile_fetched_at": "2026-12-24",
+      "profile_source": "unavatar"
     },
     {
       "id": "my13673oip86",
@@ -32533,7 +32542,7 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-24",
-      "fetch_status": "none",
+      "fetch_status": "done",
       "threads_fetch_status": "none",
       "x_muted": true,
       "x_mute_observations": {
@@ -32542,7 +32551,10 @@
           "observed_at": "2026-12-24T04:53:23+00:00",
           "source": "x_muted_list"
         }
-      }
+      },
+      "avatar_url": "https://unavatar.io/x/rioomiya_0915?fallback=false",
+      "profile_fetched_at": "2026-12-24",
+      "profile_source": "unavatar"
     },
     {
       "id": "my13673o5q4u",
@@ -32556,7 +32568,7 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-24",
-      "fetch_status": "none",
+      "fetch_status": "done",
       "threads_fetch_status": "none",
       "x_muted": true,
       "x_mute_observations": {
@@ -32565,7 +32577,10 @@
           "observed_at": "2026-12-24T04:53:23+00:00",
           "source": "x_muted_list"
         }
-      }
+      },
+      "avatar_url": "https://unavatar.io/x/kakeru20140203?fallback=false",
+      "profile_fetched_at": "2026-12-24",
+      "profile_source": "unavatar"
     }
   ],
   "monitoring_summary": {

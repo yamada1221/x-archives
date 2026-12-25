@@ -14704,6 +14704,20 @@
       "operation_id": "ecda7788-8747-4eba-8685-9ad27ca3b4f8",
       "lease_expires_at": 1798105315873,
       "access_wait": "human"
+    },
+    {
+      "job_id": "f31285a1-614d-4de9-a7b9-ff6f388081eb",
+      "kind": "profile",
+      "artist_id": "my38qhebh2qs",
+      "registered_handle": "sokami51xv",
+      "expected_x_user_id": "2066759368692154368",
+      "state": "queued",
+      "provider": "archive.today",
+      "created_at": "2026-12-25T21:11:02.278Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1798233062278,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-25T21:11:02.278Z"
     }
   ],
   "reservations": [

@@ -33233,7 +33233,23 @@
           "twitter_title": "",
           "twitter_image": ""
         }
-      }
+      },
+      "archives": [
+        {
+          "url": "https://archive.li/2026.12.25-170513/https://x.com/sokami51xv/with_replies",
+          "provider": "archive.today",
+          "status": "done",
+          "content_verified_at": "2026-12-25T17:08:07.189Z",
+          "verification_method": "manual",
+          "target_url": "https://x.com/sokami51xv/with_replies",
+          "saved_at": "2026-12-25T17:08:07.189Z"
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/2026.12.25-170513/https://x.com/sokami51xv/with_replies",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/sokami51xv/with_replies",
+      "archive_checked_at": "2026-12-25T17:08:07.189Z"
     }
   ],
   "monitoring_summary": {

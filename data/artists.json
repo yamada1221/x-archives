@@ -33179,6 +33179,21 @@
         "last_source": "x_public",
         "last_reason": ""
       }
+    },
+    {
+      "id": "my38qhebh2qs",
+      "name": "sokami51xv",
+      "x_account": "sokami51xv",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "汚言 クソリプ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-25",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

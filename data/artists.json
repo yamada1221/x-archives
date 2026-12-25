@@ -33253,7 +33253,7 @@
     },
     {
       "id": "my3aqbw7sn7a",
-      "name": "ayu_littlewing",
+      "name": "あゆゆん♪",
       "x_account": "ayu_littlewing",
       "threads_account": "",
       "threads_share_url": "",
@@ -33270,8 +33270,48 @@
       ],
       "threads_posts": [],
       "added_at": "2026-12-25",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/663372557681192960/uEtkBwC5_normal.jpg",
+      "x_bio": "",
+      "x_bio_fetched_at": "2026-12-25T18:00:55.122259+00:00",
+      "x_bio_source": "fxtwitter",
+      "x_user_id": "458649443",
+      "profile_fetched_at": "2026-12-25",
+      "profile_source": "fxtwitter",
+      "profile_fetch_diagnostic": {
+        "checked_at": "2026-12-25T18:00:55+00:00",
+        "x_account": "ayu_littlewing",
+        "fetch_status_after_attempt": "done",
+        "syndication": {
+          "url": "https://cdn.syndication.twimg.com/widgets/followbutton/info.json?screen_names=ayu_littlewing",
+          "http_status": 200,
+          "content_type": "unknown",
+          "bytes": 0,
+          "json_ok": false,
+          "json_error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+        },
+        "html": {
+          "url": "https://x.com/ayu_littlewing",
+          "http_status": 200,
+          "content_type": "text/html; charset=utf-8",
+          "final_url": "https://x.com/ayu_littlewing",
+          "bytes": 17160,
+          "contains_username": false,
+          "screen_name_marker": false,
+          "profile_image_url_count": 0,
+          "profile_image_candidates": [],
+          "meta_keys": [],
+          "og_title_present": false,
+          "og_image_present": false,
+          "twitter_title_present": false,
+          "twitter_image_present": false,
+          "og_title": "",
+          "og_image": "",
+          "twitter_title": "",
+          "twitter_image": ""
+        }
+      }
     }
   ],
   "monitoring_summary": {

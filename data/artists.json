@@ -33250,6 +33250,28 @@
       "archive_provider": "archive.today",
       "archive_target_url": "https://x.com/sokami51xv/with_replies",
       "archive_checked_at": "2026-12-25T17:08:07.189Z"
+    },
+    {
+      "id": "my3aqbw7sn7a",
+      "name": "ayu_littlewing",
+      "x_account": "ayu_littlewing",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "インプ稼ぎ？(なんの人だったか不明)",
+      "tracking_mode": "monitor_only",
+      "works": [
+        {
+          "url": "https://x.com/ayu_littlewing/status/2136322238999920668",
+          "type": "x_post",
+          "memo": "",
+          "saved_at": "2026-12-25"
+        }
+      ],
+      "threads_posts": [],
+      "added_at": "2026-12-25",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

@@ -33426,8 +33426,15 @@
       "works": [],
       "threads_posts": [],
       "added_at": "2026-12-27",
-      "fetch_status": "pending",
-      "threads_fetch_status": "none"
+      "fetch_status": "done",
+      "threads_fetch_status": "none",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1449888730362236930/lPqURWZW_normal.jpg",
+      "x_bio": "天より闇光の力の目覚めた純日本人、天より言われ闇と光を区別し、ある人の意思を継ぐ源氏の子孫。予言、UFO、予知、神霊、幽体、物事の本質を見抜く第三の目を開眼、心技体を鍛える。見た目は美形。誤字は愛嬌。覚醒時は別人格になります。普段は普通の社会人、預言者の月は水を表す月の星座、アヌンナキD遺伝子継承者",
+      "x_bio_fetched_at": "2026-12-27T04:28:03.368752+00:00",
+      "x_bio_source": "fxtwitter",
+      "x_user_id": "1449826891825774592",
+      "profile_fetched_at": "2026-12-27",
+      "profile_source": "fxtwitter"
     }
   ],
   "monitoring_summary": {

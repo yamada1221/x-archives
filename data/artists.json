@@ -33413,6 +33413,21 @@
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=458649443; screen_name=ayu_littlewing"
         }
       ]
+    },
+    {
+      "id": "my5ckmrs2ilk",
+      "name": "光源氏🇯🇵",
+      "x_account": "hikaruganji",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "陰謀論 / ネトウヨ",
+      "tracking_mode": "monitor_only",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2026-12-27",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

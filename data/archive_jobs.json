@@ -14733,6 +14733,21 @@
       "next_attempt_at": 1798557062072,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
       "updated_at": "2026-12-29T15:11:02.072Z"
+    },
+    {
+      "job_id": "edbee27c-9606-4e30-90d1-951644b5ee1d",
+      "kind": "profile",
+      "artist_id": "my8n1q33nz2d",
+      "registered_handle": "kamineko369",
+      "target_kind": "replies",
+      "expected_x_user_id": "",
+      "state": "queued",
+      "provider": "archive.today",
+      "created_at": "2026-12-29T15:11:02.073Z",
+      "attempt_count": 0,
+      "next_attempt_at": 1798557062073,
+      "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
+      "updated_at": "2026-12-29T15:11:02.073Z"
     }
   ],
   "reservations": [

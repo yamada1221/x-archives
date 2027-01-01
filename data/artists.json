@@ -33596,6 +33596,21 @@
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=2128490574122745856; screen_name=kamineko369"
         }
       ]
+    },
+    {
+      "id": "mydbwmzrya6l",
+      "name": "begbeg2525",
+      "x_account": "begbeg2525",
+      "threads_account": "",
+      "threads_share_url": "",
+      "pixiv_user": "",
+      "note": "クソリプ / ネトウヨ",
+      "tracking_mode": "record",
+      "works": [],
+      "threads_posts": [],
+      "added_at": "2027-01-01",
+      "fetch_status": "pending",
+      "threads_fetch_status": "none"
     }
   ],
   "monitoring_summary": {

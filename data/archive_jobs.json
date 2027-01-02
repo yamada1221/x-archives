@@ -14818,13 +14818,13 @@
       "registered_handle": "kamineko369",
       "target_kind": "replies",
       "expected_x_user_id": "2128490574122745856",
-      "state": "processing",
+      "state": "succeeded",
       "provider": "archive.today",
       "created_at": "2026-12-29T15:11:02.073Z",
       "attempt_count": 1,
       "next_attempt_at": 1798874874144,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2027-01-02T07:26:54.144Z",
+      "updated_at": "2027-01-02T07:29:54.239Z",
       "last_error": "",
       "identity": {
         "id": "2128490574122745856",
@@ -14837,7 +14837,30 @@
       "submission_started_at": "2027-01-02T07:24:55.973Z",
       "operation_id": "5ab9e8f3-f2a4-4e95-bd7b-7d121f6f3d74",
       "lease_expires_at": 1798876495973,
-      "receipt": "https://archive.li/yzFwD"
+      "receipt": "https://archive.li/yzFwD",
+      "verification": {
+        "ok": true,
+        "captured_at": "2026-12-29T11:44:50.000Z",
+        "verified_at": "2027-01-02T07:29:54.239Z",
+        "method": "archived_profile_body",
+        "captured_target_url": "https://x.com/kamineko369/with_replies",
+        "scope": [
+          "profile",
+          "replies"
+        ],
+        "posts_verification": "confirmed",
+        "post_ids": [
+          "2137876275331268611",
+          "2137860087779910122",
+          "2137855417942446255",
+          "2137843067977957743",
+          "2137820369398759448",
+          "2137817490550137241",
+          "2137805378360644048"
+        ],
+        "archived_user_id": "2128490574122745856",
+        "reused_existing": true
+      }
     }
   ],
   "reservations": [

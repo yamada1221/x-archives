@@ -33692,6 +33692,27 @@
           ],
           "posts_verification": "unconfirmed",
           "reused_existing": false
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/yzFwD",
+          "target_url": "https://x.com/kamineko369/with_replies",
+          "requested_target_url": "https://x.com/kamineko369/with_replies",
+          "status": "done",
+          "job_id": "edbee27c-9606-4e30-90d1-951644b5ee1d",
+          "event_key": "first:2128490574122745856:replies",
+          "x_user_id": "2128490574122745856",
+          "requested_at": "2027-01-02T07:24:55.973Z",
+          "captured_at": "2026-12-29T11:44:50.000Z",
+          "saved_at": "2027-01-02T07:29:54.239Z",
+          "content_verified_at": "2027-01-02T07:29:54.239Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile",
+            "replies"
+          ],
+          "posts_verification": "confirmed",
+          "reused_existing": true
         }
       ],
       "archive_status": "done",

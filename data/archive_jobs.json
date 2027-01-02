@@ -14818,13 +14818,13 @@
       "registered_handle": "kamineko369",
       "target_kind": "replies",
       "expected_x_user_id": "2128490574122745856",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-29T15:11:02.073Z",
       "attempt_count": 1,
-      "next_attempt_at": 1798874516566,
+      "next_attempt_at": 1798874874144,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2027-01-02T07:21:56.566Z",
+      "updated_at": "2027-01-02T07:26:54.144Z",
       "last_error": "",
       "identity": {
         "id": "2128490574122745856",
@@ -14836,7 +14836,8 @@
       "event_key": "first:2128490574122745856:replies",
       "submission_started_at": "2027-01-02T07:24:55.973Z",
       "operation_id": "5ab9e8f3-f2a4-4e95-bd7b-7d121f6f3d74",
-      "lease_expires_at": 1798876495973
+      "lease_expires_at": 1798876495973,
+      "receipt": "https://archive.li/yzFwD"
     }
   ],
   "reservations": [

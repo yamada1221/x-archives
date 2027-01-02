@@ -14964,13 +14964,16 @@
       "registered_handle": "158sfs",
       "target_kind": "replies",
       "expected_x_user_id": "",
-      "state": "queued",
+      "state": "retry_wait",
       "provider": "archive.today",
       "created_at": "2027-01-02T15:11:01.887Z",
       "attempt_count": 0,
-      "next_attempt_at": 1798902661887,
+      "next_attempt_at": 1798906499816,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2027-01-02T15:11:01.887Z"
+      "updated_at": "2027-01-02T15:14:59.816Z",
+      "preflight_failures": 1,
+      "last_error": "プロフィール取得は判定不能です",
+      "resume_state": "queued"
     },
     {
       "job_id": "49453ed2-da0c-406e-bc8c-402f9ba5011a",

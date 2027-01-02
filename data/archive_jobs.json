@@ -14789,14 +14789,14 @@
       "artist_id": "my8n1q33nz2d",
       "registered_handle": "kamineko369",
       "expected_x_user_id": "2128490574122745856",
-      "state": "submission_unknown",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-29T15:11:02.072Z",
       "attempt_count": 1,
-      "next_attempt_at": 1798874094186,
+      "next_attempt_at": 1798874514622,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2027-01-02T07:09:54.186Z",
-      "last_error": "保存先の人間確認が必要です。「保存先で確認」で完了してください。完了後は自動で結果を確認します",
+      "updated_at": "2027-01-02T07:20:54.622Z",
+      "last_error": "",
       "identity": {
         "id": "2128490574122745856",
         "handle": "kamineko369",
@@ -14808,7 +14808,7 @@
       "submission_started_at": "2027-01-02T07:07:57.301Z",
       "operation_id": "cddf0586-2a17-4169-bab6-1bfb227ba186",
       "lease_expires_at": 1798875477301,
-      "access_wait": "human"
+      "receipt": "https://archive.li/wip/cQl8x"
     }
   ],
   "reservations": [

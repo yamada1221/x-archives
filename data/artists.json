@@ -33492,9 +33492,58 @@
       "threads_account": "",
       "threads_share_url": "",
       "pixiv_user": "",
-      "note": "陰謀論 / 根拠1 輪島火災レーザー兵器説: https://x.com/hikaruganji/status/1743285550822687191 検証: https://japanese.leadstories.com/hoax-alert/2024/01/fact-check-laser-beam-weapons-did-not-cause-fires-in-maui-hawaii-and-wajima-japan.html / 根拠2 ケムトレイル説: https://x.com/hikaruganji/status/1644907308500275200 検証: https://www.aap.com.au/factcheck/aircraft-chemtrails-conspiracy-is-long-overdue-for-departure / 根拠3 ワクチンで2〜3年で死亡説: https://x.com/hikaruganji/status/1645066425093222400 検証: https://www.snopes.com/fact-check/michael-yeadon-vaccine-death/ / 根拠4 2025年12月大地震予知（補助）: https://x.com/hikaruganji/status/1976772185361662044 検証: https://www.jma.go.jp/jma/kishou/know/jishin/aftershocks/mitoshi_aftershock.html / ※検証記事は説への検証で、このアカウントを名指ししたものではない",
+      "note": "陰謀論",
       "tracking_mode": "monitor_only",
-      "works": [],
+      "works": [
+        {
+          "url": "https://x.com/hikaruganji/status/1743285550822687191",
+          "type": "x_post",
+          "memo": "根拠1 投稿: 輪島火災レーザー兵器説",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://japanese.leadstories.com/hoax-alert/2024/01/fact-check-laser-beam-weapons-did-not-cause-fires-in-maui-hawaii-and-wajima-japan.html",
+          "type": "other",
+          "memo": "根拠1 検証: Lead Stories（説への検証。このアカウントを名指ししたものではない）",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://x.com/hikaruganji/status/1644907308500275200",
+          "type": "x_post",
+          "memo": "根拠2 投稿: ケムトレイル説",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://www.aap.com.au/factcheck/aircraft-chemtrails-conspiracy-is-long-overdue-for-departure",
+          "type": "other",
+          "memo": "根拠2 検証: AAP（説への検証。このアカウントを名指ししたものではない）",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://x.com/hikaruganji/status/1645066425093222400",
+          "type": "x_post",
+          "memo": "根拠3 投稿: ワクチンで2〜3年で死亡説",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://www.snopes.com/fact-check/michael-yeadon-vaccine-death/",
+          "type": "other",
+          "memo": "根拠3 検証: Snopes（説への検証。このアカウントを名指ししたものではない）",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://x.com/hikaruganji/status/1976772185361662044",
+          "type": "x_post",
+          "memo": "根拠4 投稿: 2025年12月大地震予知（補助）",
+          "saved_at": "2027-01-02"
+        },
+        {
+          "url": "https://www.jma.go.jp/jma/kishou/know/jishin/aftershocks/mitoshi_aftershock.html",
+          "type": "other",
+          "memo": "根拠4 検証: 気象庁（説への検証。このアカウントを名指ししたものではない）",
+          "saved_at": "2027-01-02"
+        }
+      ],
       "threads_posts": [],
       "added_at": "2026-12-27",
       "fetch_status": "done",

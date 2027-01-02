@@ -14853,13 +14853,13 @@
       "artist_id": "my38qhebh2qs",
       "registered_handle": "sokami51xv",
       "expected_x_user_id": "2066759368692154368",
-      "state": "submitting",
+      "state": "processing",
       "provider": "archive.today",
       "created_at": "2026-12-25T21:11:02.278Z",
       "attempt_count": 1,
-      "next_attempt_at": 1798875116034,
+      "next_attempt_at": 1798875354571,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2027-01-02T07:31:56.035Z",
+      "updated_at": "2027-01-02T07:34:54.571Z",
       "last_error": "",
       "identity": {
         "id": "2066759368692154368",
@@ -14871,7 +14871,8 @@
       "event_key": "first:2066759368692154368:profile",
       "submission_started_at": "2027-01-02T07:32:55.485Z",
       "operation_id": "a8bf83f3-de7a-4d4e-b242-bac8efca3823",
-      "lease_expires_at": 1798876975485
+      "lease_expires_at": 1798876975485,
+      "receipt": "https://archive.li/zHBYv"
     }
   ],
   "reservations": [

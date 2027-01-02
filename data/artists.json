@@ -31963,7 +31963,34 @@
           "at": "2026-12-24T11:43:26+00:00",
           "reason": "FxTwitter HTTP 200; code=200; message=OK; user_id=780995114; screen_name=juanspera3"
         }
-      ]
+      ],
+      "archives": [
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/0yBwL",
+          "target_url": "https://x.com/juanspera3",
+          "requested_target_url": "https://x.com/juanspera3",
+          "status": "done",
+          "job_id": "0dcf612d-ebea-4269-8cd2-3897a4b3f64b",
+          "event_key": "first:780995114:profile",
+          "x_user_id": "780995114",
+          "requested_at": "2026-12-24T09:11:55.873Z",
+          "captured_at": "2026-12-30T18:25:35.000Z",
+          "saved_at": "2027-01-02T07:05:54.099Z",
+          "content_verified_at": "2027-01-02T07:05:54.099Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
+        }
+      ],
+      "archive_status": "done",
+      "archive_url": "https://archive.li/0yBwL",
+      "archive_provider": "archive.today",
+      "archive_target_url": "https://x.com/juanspera3",
+      "archive_checked_at": "2027-01-02T07:05:54.099Z"
     },
     {
       "id": "my12taibzbe9",

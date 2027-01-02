@@ -14727,14 +14727,22 @@
       "artist_id": "my38qhebh2qs",
       "registered_handle": "sokami51xv",
       "expected_x_user_id": "2066759368692154368",
-      "state": "queued",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-25T21:11:02.278Z",
       "attempt_count": 0,
-      "next_attempt_at": 1798233715284,
+      "next_attempt_at": 1798875116034,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-25T21:20:55.284Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2027-01-02T07:31:56.035Z",
+      "last_error": "",
+      "identity": {
+        "id": "2066759368692154368",
+        "handle": "sokami51xv",
+        "name": "取引",
+        "bio": ""
+      },
+      "target_url": "https://x.com/sokami51xv",
+      "event_key": "first:2066759368692154368:profile"
     },
     {
       "job_id": "09d4e2f8-eccb-4d25-a24e-06ae7764f606",

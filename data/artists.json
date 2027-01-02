@@ -33398,13 +33398,33 @@
           "verification_method": "manual",
           "target_url": "https://x.com/sokami51xv/with_replies",
           "saved_at": "2026-12-25T17:08:07.189Z"
+        },
+        {
+          "provider": "archive.today",
+          "url": "https://archive.li/zHBYv",
+          "target_url": "https://x.com/sokami51xv",
+          "requested_target_url": "https://x.com/sokami51xv",
+          "status": "done",
+          "job_id": "f31285a1-614d-4de9-a7b9-ff6f388081eb",
+          "event_key": "first:2066759368692154368:profile",
+          "x_user_id": "2066759368692154368",
+          "requested_at": "2027-01-02T07:32:55.485Z",
+          "captured_at": "2027-01-02T07:33:07.000Z",
+          "saved_at": "2027-01-02T07:36:54.279Z",
+          "content_verified_at": "2027-01-02T07:36:54.279Z",
+          "verification_method": "archived_profile_body",
+          "verified_scope": [
+            "profile"
+          ],
+          "posts_verification": "unconfirmed",
+          "reused_existing": false
         }
       ],
       "archive_status": "done",
-      "archive_url": "https://archive.li/2026.12.25-170513/https://x.com/sokami51xv/with_replies",
+      "archive_url": "https://archive.li/zHBYv",
       "archive_provider": "archive.today",
-      "archive_target_url": "https://x.com/sokami51xv/with_replies",
-      "archive_checked_at": "2026-12-25T17:08:07.189Z",
+      "archive_target_url": "https://x.com/sokami51xv",
+      "archive_checked_at": "2027-01-02T07:36:54.279Z",
       "monitoring": {
         "status": "active",
         "last_checked_at": "2027-01-01T12:58:04+00:00",

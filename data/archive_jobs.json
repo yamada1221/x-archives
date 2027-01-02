@@ -14741,15 +14741,23 @@
       "kind": "profile",
       "artist_id": "my8n1q33nz2d",
       "registered_handle": "kamineko369",
-      "expected_x_user_id": "",
-      "state": "queued",
+      "expected_x_user_id": "2128490574122745856",
+      "state": "opening",
       "provider": "archive.today",
       "created_at": "2026-12-29T15:11:02.072Z",
       "attempt_count": 0,
-      "next_attempt_at": 1798557415328,
+      "next_attempt_at": 1798873616631,
       "executor_device_id": "3e468c95-0461-4472-99ef-2084c41793c7",
-      "updated_at": "2026-12-29T15:15:55.328Z",
-      "last_error": "保存先の確認が必要な依頼があるため、新規依頼を待機しています"
+      "updated_at": "2027-01-02T07:06:56.631Z",
+      "last_error": "",
+      "identity": {
+        "id": "2128490574122745856",
+        "handle": "kamineko369",
+        "name": "nekokikku",
+        "bio": "最近ソシャゲにウンザリしてきた雑食系底辺PCゲーマー\n「連中は速い！この旧式グラボタイプじゃだめだ！」"
+      },
+      "target_url": "https://x.com/kamineko369",
+      "event_key": "first:2128490574122745856:profile"
     },
     {
       "job_id": "edbee27c-9606-4e30-90d1-951644b5ee1d",
